@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "lastReviewed": "2026-12-05",
+  "opportunities": [
+    {
+      "id": "OP-001",
+      "type": [
+        "funding"
+      ],
+      "status": "open",
+      "statusLabel": "Prazo futuro informado",
+      "title": "Descarbonização dos setores de aço e cimento",
+      "amountLabel": "Até R$ 81 milhões",
+      "amountValueBRL": 81000000,
+      "includeInHeadlineTotal": true,
+      "amountNote": "Montante total previsto para até 15 projetos; não é prêmio individual.",
+      "summary": "Desenvolvimento, validação e demonstração de tecnologias de baixo carbono para reduzir emissões industriais sem comprometer a produtividade.",
+      "deadline": "2027-01-29",
+      "deadlineLabel": "29/01/2027",
+      "eligibility": "Siderúrgicas e cimenteiras com unidades industriais no Brasil ou projetos avançados para implantação de novas fábricas, em parceria com Unidade Embrapii, conforme regulamento.",
+      "institutions": "Embrapii + GIZ/IKI, com parceria institucional do MDIC",
+      "relatedChallenges": [],
+      "relatedThemes": [
+        "Emissões e descarbonização",
+        "Processos industriais"
+      ],
+      "links": [
+        {
+          "label": "Fonte oficial e condições",
+          "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/2026/novembro/chamada-publica-destina-ate-r-81-mi-a-projetos-de-descarbonizacao-dos-setores-de-aco-e-cimento"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "featured": true
+    },
+    {
+      "id": "OP-002",
+      "type": [
+        "funding",
+        "partner"
+      ],
+      "status": "open",
+      "statusLabel": "Pré-propostas até 08/01/2027",
+      "title": "Economia circular de estruturas e ativos industriais",
+      "amountLabel": "R$ 14,4 milhões",
+      "amountValueBRL": 14400000,
+      "includeInHeadlineTotal": true,
+      "amountNote": "R$ 12 milhões Petrobras + R$ 2,4 milhões Embrapii; montante inicial da chamada.",
+      "summary": "Projetos de PD&I para reaproveitar materiais, equipamentos e ativos da indústria de petróleo e gás, reduzindo desperdícios e criando novos usos.",
+      "deadline": "2027-01-08",
+      "deadlineLabel": "08/01/2027 para pré-propostas",
+      "eligibility": "Unidades Embrapii, empresas, startups e organizações em alianças colaborativas, conforme requisitos da chamada.",
+      "institutions": "Petrobras + Embrapii",
+      "relatedChallenges": [
+        "P-074"
+      ],
+      "relatedThemes": [
+        "Resíduos e circularidade",
+        "Ativos industriais"
+      ],
+      "links": [
+        {
+          "label": "Anúncio da chamada",
+          "url": "https://embrapii.org.br/embrapii-e-petrobras-lancam-chamada-de-r-14-milhoes-para-projetos-de-alto-impacto-em-economia-circular/"
+        },
+        {
+          "label": "Chamada e requisitos",
+          "url": "https://embrapii.org.br/chamadas-publicas/chamada-publica-n02-2026-para-projetos-de-alto-impacto-em-economia-circular/"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "featured": true
+    },
+    {
+      "id": "OP-003",
+      "type": [
+        "award"
+      ],
+      "status": "closed",
+      "statusLabel": "Edição 2026 realizada",
+      "title": "Grand Prix de Inovação SENAI",
+      "amountLabel": "Troféus + medalhas",
+      "amountValueBRL": null,
+      "includeInHeadlineTotal": false,
+      "amountNote": "Não foi identificada premiação em dinheiro no anúncio consultado.",
+      "summary": "Competição educacional orientada a problemas reais da indústria, com reconhecimento para equipes participantes.",
+      "deadline": null,
+      "deadlineLabel": "Edição de 2026 encerrada",
+      "eligibility": "Participantes conforme regulamento da edição.",
+      "institutions": "SENAI",
+      "relatedChallenges": [
+        "P-075"
+      ],
+      "relatedThemes": [
+        "Desafios industriais",
+        "Soluções de estudantes"
+      ],
+      "links": [
+        {
+          "label": "Portal da Indústria",
+          "url": "https://www.portaldaindustria.com.br/"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "featured": true
+    },
+    {
+      "id": "OP-004",
+      "type": [
+        "funding"
+      ],
+      "status": "historical",
+      "statusLabel": "Prazo encerrado em 2026",
+      "title": "Biorrefino e rotas biotecnológicas",
+      "amountLabel": "R$ 30 milhões",
+      "amountValueBRL": 30000000,
+      "includeInHeadlineTotal": false,
+      "amountNote": "Valor anunciado para PD&I; não é prêmio individual.",
+      "summary": "Chamada para desenvolver rotas tecnológicas de produção de combustíveis e produtos de base renovável, com potencial para novas rodadas.",
+      "deadline": "2026-05-29",
+      "deadlineLabel": "Prazo de submissão informado: 29/05/2026",
+      "eligibility": "Conforme edital da chamada Petrobras + Finep.",
+      "institutions": "Petrobras + Finep",
+      "relatedChallenges": [
+        "P-006"
+      ],
+      "relatedThemes": [
+        "Biorrefino",
+        "Biomassa",
+        "Biotecnologia"
+      ],
+      "links": [
+        {
+          "label": "Portal Finep",
+          "url": "https://www.finep.gov.br/"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "featured": true
+    }
+  ]
+}

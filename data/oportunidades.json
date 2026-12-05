@@ -1078,7 +1078,12 @@
       "deadlineLabel": "Sem prazo de inscrição divulgado; aguardando o primeiro procedimento concorrencial do Ministério da Fazenda",
       "eligibility": "Projetos de produção de hidrogênio de baixa emissão de carbono e derivados que cumpram certificação (SBCH2), contrapartidas de sustentabilidade, conteúdo nacional e P&D&I, conforme o decreto e o procedimento a ser publicado.",
       "institutions": "Ministério da Fazenda + MME",
-      "relatedChallenges": [],
+      "relatedChallenges": [
+        "P-055",
+        "P-109",
+        "P-250",
+        "P-273"
+      ],
       "relatedThemes": [
         "Hidrogênio de baixa emissão",
         "Amônia",
@@ -1120,7 +1125,11 @@
       "deadlineLabel": "21/09/2026 — encerrado; habilitação divulgada até 05/10/2026 e mérito até 30/12/2026 (cronograma conforme a imprensa; conferir no portal da Finep)",
       "eligibility": "Empresa proponente com receita operacional bruta mínima de R$ 60 milhões no ano anterior, duas coexecutoras e uma ICT; pelo menos 5% do orçamento não reembolsável destinado às ICTs; execução de até 48 meses.",
       "institutions": "MCTI + Finep + FNDCT + Petrobras (verba de PD&I)",
-      "relatedChallenges": [],
+      "relatedChallenges": [
+        "P-239",
+        "P-250",
+        "P-273"
+      ],
       "relatedThemes": [
         "Hidrogênio de baixa emissão",
         "Eletrólise",
@@ -1161,7 +1170,21 @@
       "deadlineLabel": "31/08/2026 — encerrado",
       "eligibility": "Empresas brasileiras de qualquer porte em parceria com pelo menos uma ICT, observados requisitos e contrapartidas do regulamento.",
       "institutions": "MCTI + Finep + FNDCT",
-      "relatedChallenges": [],
+      "relatedChallenges": [
+        "P-074",
+        "P-084",
+        "P-092",
+        "P-093",
+        "P-094",
+        "P-222",
+        "P-223",
+        "P-225",
+        "P-231",
+        "P-252",
+        "P-100",
+        "P-101",
+        "P-105"
+      ],
       "relatedThemes": [
         "Economia circular",
         "Químicos de base renovável",
@@ -1198,7 +1221,11 @@
       "deadlineLabel": "Chamada de credenciamento concluída; contato com o centro para projetos em parceria",
       "eligibility": "Empresas interessadas em projetos de PD&I em hidrogênio podem buscar o centro como ICT parceira, conforme o modelo operacional da Embrapii.",
       "institutions": "Embrapii + MCTI + FNDCT + UFPR",
-      "relatedChallenges": [],
+      "relatedChallenges": [
+        "P-017",
+        "P-055",
+        "P-272"
+      ],
       "relatedThemes": [
         "Hidrogênio de baixa emissão",
         "Parceria com ICT",

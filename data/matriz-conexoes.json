@@ -4,8 +4,8 @@
   "counts": {
     "opportunities": 25,
     "challenges": 273,
-    "mappedOpportunities": 15,
-    "links": 71
+    "mappedOpportunities": 19,
+    "links": 94
   },
   "levels": {
     "direct": "Correspondência direta",
@@ -683,6 +683,225 @@
           "status": "Em andamento",
           "origin": "UFCG (dissertação, 2023)",
           "source": "https://bdtd.ufcg.edu.br/jspui/bitstream/riufcg/32624/1/PEDRO%20AUGUSTO%20SILVA%20DE%20FREITAS%20-%20DISSERTA%c3%87%c3%83O%20%28PPGEQ%29%202023.pdf"
+        }
+      ]
+    },
+    {
+      "opportunityId": "OP-027",
+      "level": "thematic",
+      "rationale": "Hidrogênio de baixa emissão e amônia verde: aderência ao uso de hidrogênio na produção e ao crédito por unidade produzida. Confirmar elegibilidade no procedimento do Ministério da Fazenda.",
+      "challenges": [
+        {
+          "id": "P-055",
+          "title": "Produção, purificação e uso seguro de hidrogênio de baixa emissão",
+          "theme": "Hidrogênio, biomassa e combustíveis",
+          "status": "",
+          "origin": "Catálogo (proposta nossa)",
+          "source": null
+        },
+        {
+          "id": "P-109",
+          "title": "Produzir amônia verde a custo competitivo para fertilizantes no Brasil",
+          "theme": "Hidrogênio, biomassa e combustíveis",
+          "status": "Em andamento",
+          "origin": "MME (2025); neofeed (2026); FAPESP (2026)",
+          "source": "https://www.gov.br/mme/pt-br/assuntos/secretarias/petroleo-gas-natural-e-biocombustiveis/gt-rcnpe-10-2024/subgrupos/subgt05/fact-projetos-2025.pdf"
+        },
+        {
+          "id": "P-250",
+          "title": "Produzir hidrogênio renovável por eletrólise da água com energia solar em planta-piloto (Vale do Açu, RN)",
+          "theme": "Hidrogênio, biomassa e combustíveis",
+          "status": "Em andamento",
+          "origin": "Petrobras com WEG e SENAI",
+          "source": "https://www.pv-magazine-latam.com/2024/10/15/en-brasil-la-primera-planta-de-hidrogeno-de-petrobras-funcionara-con-energia-solar/"
+        },
+        {
+          "id": "P-273",
+          "title": "Produção de amônia com eletrolisadores avançados",
+          "theme": "Hidrogênio, biomassa e combustíveis",
+          "status": "Encerrada",
+          "origin": "ANP – NAVE (Anexo I do edital)",
+          "source": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/arquivos/nave/anexo-i-desafios.pdf"
+        }
+      ]
+    },
+    {
+      "opportunityId": "OP-028",
+      "level": "direct",
+      "rationale": "O desafio P-239 descreve o mesmo edital de eletrolisador nacional.",
+      "challenges": [
+        {
+          "id": "P-239",
+          "title": "Desenvolver um eletrolisador industrial nacional para hidrogênio de baixo carbono (edital Petrobras e Finep de R$ 150 milhões, com mínimo de 50% de conteúdo nacional)",
+          "theme": "Hidrogênio, biomassa e combustíveis",
+          "status": "Encerrada",
+          "origin": "Petrobras e Finep",
+          "source": "https://www.chemanalyst.com/NewsAndDeals/NewsDetails/petrobras-and-finep-launch-initiative-to-advance-domestic-electrolyzer-42936"
+        }
+      ]
+    },
+    {
+      "opportunityId": "OP-028",
+      "level": "thematic",
+      "rationale": "Aderência a eletrólise e produção de hidrogênio, sem equivalência de escopo com o edital.",
+      "challenges": [
+        {
+          "id": "P-250",
+          "title": "Produzir hidrogênio renovável por eletrólise da água com energia solar em planta-piloto (Vale do Açu, RN)",
+          "theme": "Hidrogênio, biomassa e combustíveis",
+          "status": "Em andamento",
+          "origin": "Petrobras com WEG e SENAI",
+          "source": "https://www.pv-magazine-latam.com/2024/10/15/en-brasil-la-primera-planta-de-hidrogeno-de-petrobras-funcionara-con-energia-solar/"
+        },
+        {
+          "id": "P-273",
+          "title": "Produção de amônia com eletrolisadores avançados",
+          "theme": "Hidrogênio, biomassa e combustíveis",
+          "status": "Encerrada",
+          "origin": "ANP – NAVE (Anexo I do edital)",
+          "source": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/arquivos/nave/anexo-i-desafios.pdf"
+        }
+      ]
+    },
+    {
+      "opportunityId": "OP-029",
+      "level": "thematic",
+      "rationale": "Economia circular, reciclagem química e mecânica de plásticos e bioplásticos. Aderência temática a validar; a chamada de 2026 está encerrada.",
+      "challenges": [
+        {
+          "id": "P-074",
+          "title": "Desenvolver tecnologias de economia circular para reaproveitar materiais e equipamentos da indústria de petróleo e gás (R$ 14,4 milhões, Petrobras + Embrapii)",
+          "theme": "Resíduos e circularidade",
+          "status": "Aberto",
+          "origin": "Petrobras + Embrapii (chamada pública)",
+          "source": "https://agenciainfra.com/blog/petrobras-e-embrapii-lancam-chamada-de-r-144-mi-para-economia-circular/"
+        },
+        {
+          "id": "P-084",
+          "title": "Reciclar quimicamente polietileno e polipropileno multicamada (com alumínio) em nafta ou monômeros com viabilidade econômica",
+          "theme": "Resíduos e circularidade",
+          "status": "Aberto",
+          "origin": "Academia (TCC UFPE)",
+          "source": "https://repositorio.ufpe.br/bitstream/123456789/66258/1/TCC%20Thaisa%20Maria%20Nascimento.pdf"
+        },
+        {
+          "id": "P-092",
+          "title": "Reciclar PVC contaminado (aditivos antigos, fibras, multicamadas) com viabilidade técnica e econômica",
+          "theme": "Resíduos e circularidade",
+          "status": "Aberto",
+          "origin": "UFSCar (trabalho 2024); INEOS (projeto Circle)",
+          "source": "https://saneamentobasico.com.br/wp-content/uploads/2024/07/Lais-Bertolino-de-Carvalho-Lanca-1.pdf"
+        },
+        {
+          "id": "P-093",
+          "title": "Ampliar a reciclagem mecânica de plásticos pós-consumo no Brasil",
+          "theme": "Resíduos e circularidade",
+          "status": "Aberto",
+          "origin": "Abiquim (documento ao Senado)",
+          "source": "https://www.abiplast.org.br/wp-content/uploads/2026/09/Indices_Reciclagem2025_PICPlast2026_Divulgacao.pdf"
+        },
+        {
+          "id": "P-094",
+          "title": "Separar alumínio e polietileno de embalagens cartonadas por pirólise com viabilidade de escala",
+          "theme": "Resíduos e circularidade",
+          "status": "Aberto",
+          "origin": "UFES (dissertação, 2013)",
+          "source": "https://repositorio.ufes.br/bitstreams/9e89ab64-693b-4113-829b-34ca60e29f8c/download"
+        },
+        {
+          "id": "P-222",
+          "title": "Despolimerizar PET pós-consumo por hidrólise alcalina com ácido tereftálico de pureza e custo viáveis",
+          "theme": "Resíduos e circularidade",
+          "status": "Em andamento",
+          "origin": "UFSCar (Polímeros, 2008); UCSal (TCC, 2025)",
+          "source": "https://www.redalyc.org/pdf/470/47015847013.pdf"
+        },
+        {
+          "id": "P-223",
+          "title": "Biodespolimerizar PET pós-consumo (enzimas ou microrganismos) para voltar às unidades do polímero",
+          "theme": "Resíduos e circularidade",
+          "status": "Em andamento",
+          "origin": "Petrobras (A Gazeta)",
+          "source": "https://www.agazeta.com.br/brasil/petrobras-desenvolve-tecnologia-para-desintegrar-garrafas-pet-1118"
+        },
+        {
+          "id": "P-225",
+          "title": "Reciclar quimicamente plásticos (pirólise, solvólise, gaseificação) com energia e custo sob controle",
+          "theme": "Resíduos e circularidade",
+          "status": "Em andamento",
+          "origin": "Embrapa Agroenergia (Circular Técnica 17, out/2024)",
+          "source": "https://ainfo.cnptia.embrapa.br/digital/bitstream/doc/1169274/1/Reciclagem-quimica.pdf"
+        },
+        {
+          "id": "P-231",
+          "title": "Usar óleo de pirólise de plásticos mistos (r-Oil) como matéria-prima de craqueamento, com qualidade equivalente à nafta",
+          "theme": "Resíduos e circularidade",
+          "status": "Em andamento",
+          "origin": "Versalis (documento sobre E-SBR, 2022)",
+          "source": "https://versalis.eni.com/assets/documents/versalis/it/news/focus-on/2022/san-paolo/ESBR_PT.pdf"
+        },
+        {
+          "id": "P-252",
+          "title": "Subir a reciclagem de polietileno no Brasil de 2 mil para 60 mil toneladas por ano até 2030 (parceria Dow e Ambipar)",
+          "theme": "Resíduos e circularidade",
+          "status": "Em andamento",
+          "origin": "Dow e Ambipar",
+          "source": "https://esgnews.com/dow-ambipar-partner-to-scale-polyethylene-recycling-in-brazil-to-60000-tons-by-2030/"
+        },
+        {
+          "id": "P-100",
+          "title": "Desenvolver biopolímeros que rodem nas máquinas existentes, com custo competitivo",
+          "theme": "Polímeros e materiais",
+          "status": "Em andamento",
+          "origin": "INPI (resumo executivo sobre bioplásticos, maio 2026)",
+          "source": "https://www.gov.br/inpi/pt-br/inpi-data/estudos/resumo-executivo-bioplasticos_maio-2026.pdf"
+        },
+        {
+          "id": "P-101",
+          "title": "Reduzir a fragilidade e o custo do PHB para uso em mistura com polímeros convencionais",
+          "theme": "Polímeros e materiais",
+          "status": "Aberto",
+          "origin": "PUC-Rio (dissertação)",
+          "source": "https://www.maxwell.vrac.puc-rio.br/7338/7338_2.PDF"
+        },
+        {
+          "id": "P-105",
+          "title": "Usar resíduos agroindustriais (casca de banana, sementes de açaí) como matéria-prima de bioplástico em escala",
+          "theme": "Resíduos e circularidade",
+          "status": "Em andamento",
+          "origin": "FAPESP (Pesquisa, 2026); UFC (TCC, 2021)",
+          "source": "https://revistapesquisa.fapesp.br/madeiras-frutas-e-legumes-formam-os-novos-plasticos/"
+        }
+      ]
+    },
+    {
+      "opportunityId": "OP-030",
+      "level": "thematic",
+      "rationale": "Centro de competência de hidrogênio: aderência a produção, armazenamento e segurança do hidrogênio. O centro é ICT parceira, não financiador de empresas.",
+      "challenges": [
+        {
+          "id": "P-017",
+          "title": "Hidrogênio: produção, armazenamento e transporte",
+          "theme": "Hidrogênio, biomassa e combustíveis",
+          "status": "Encerrada",
+          "origin": "ANP – NAVE (1ª edição)",
+          "source": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/arquivos/nave/nave-institucional-port.pdf"
+        },
+        {
+          "id": "P-055",
+          "title": "Produção, purificação e uso seguro de hidrogênio de baixa emissão",
+          "theme": "Hidrogênio, biomassa e combustíveis",
+          "status": "",
+          "origin": "Catálogo (proposta nossa)",
+          "source": null
+        },
+        {
+          "id": "P-272",
+          "title": "Detecção e captura de hidrogênio natural (branco/geológico)",
+          "theme": "Hidrogênio, biomassa e combustíveis",
+          "status": "Encerrada",
+          "origin": "ANP – NAVE (Anexo I do edital)",
+          "source": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/arquivos/nave/anexo-i-desafios.pdf"
         }
       ]
     }

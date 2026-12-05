@@ -80,3 +80,12 @@ Regras editoriais específicas:
 - O Radar de Soluções da Petrobras é prospecção/conexão com portfólios de PD&I, não chamada com verba garantida.
 - O Projeto InspirAÇÃO tem orçamento de R$ 30,24 milhões exclusivamente para bolsas ATP-B; não classificar como subvenção para desenvolvimento de tecnologia.
 - A cláusula de PD&I da ANP representa um canal estrutural de investimento: contratos podem exigir 1% ou 0,5% da receita bruta conforme modalidade. O Relatório de Gestão da ANP 2025 reportou R$ 3,4 bilhões de obrigação apurada até setembro de 2025 e mais de R$ 8 bilhões associados a 774 projetos iniciados em 2025. Esses valores são contexto do ecossistema, não novas chamadas nem recursos livres a somar ao indicador da vitrine. Fontes: https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/pesquisa-desenvolvimento-inovacao/investimentos-em-pd-i e https://www.gov.br/anp/pt-br/acesso-a-informacao/transparencia/rg/relatorio-gestao-2025.pdf
+
+
+## Quarta rodada — NAVE 2ª edição da ANP (05/12/2026)
+
+Foi incluído OP-023 em status `upcoming`, sem prazo e sem valor numérico. A ANP aprovou o edital em 04/12/2026, mas a notícia institucional consultada não informa orçamento nem calendário de inscrições. O programa prevê 20 desafios em quatro macrotemas, projetos com execução de até 24 meses, segmentação de startups por maturidade tecnológica e prioridade classificatória regional. A 1ª edição repassou mais de R$ 30 milhões a 21 startups; esse dado é histórico e não deve ser atribuído à 2ª edição.
+
+A página passou a distinguir `upcoming` de `open` e a exibir contador de programas em preparação. O contador de inscrições abertas considera somente oportunidades com status `open` e prazo ainda não vencido. Ver também `docs/matriz-conexao-nave-anp.md`.
+
+Fonte: https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/nave-anp-aprova-edital-da-2a-edicao-de-seu-programa-de-empreendedorismo

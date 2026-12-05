@@ -361,6 +361,193 @@
       ],
       "verifiedAt": "2026-12-05",
       "featured": true
+    },
+    {
+      "id": "OP-011",
+      "type": [
+        "funding"
+      ],
+      "status": "historical",
+      "statusLabel": "Seleção em andamento — sem novas inscrições",
+      "title": "FAPERJ Centelha RJ III",
+      "amountLabel": "Até R$ 128 mil por projeto",
+      "amountValueBRL": 8158260,
+      "includeInHeadlineTotal": false,
+      "amountNote": "Orçamento total de subvenção: R$ 8.158.260 para até 47 projetos. Além disso, há bolsas CNPq de R$ 45.580 por projeto. Não confundir orçamento total com valor individual.",
+      "summary": "Apoio não reembolsável à criação de empresas de base tecnológica no Estado do Rio de Janeiro, com capacitação, subvenção econômica e bolsas de fomento tecnológico.",
+      "deadline": "2026-12-17",
+      "deadlineLabel": "Resultado final previsto para 17/12/2026; inscrições encerradas",
+      "eligibility": "Pessoas físicas proponentes e empresas enquadráveis no edital, com residência/sede e requisitos específicos do Estado do Rio de Janeiro.",
+      "institutions": "FAPERJ + MCTI + Finep + CNPq + Confap + Fundação CERTI",
+      "relatedChallenges": [],
+      "relatedThemes": [
+        "Empreendedorismo tecnológico",
+        "Biotecnologia",
+        "Indústria",
+        "Energia",
+        "Materiais"
+      ],
+      "links": [
+        {
+          "label": "Edital e valores detalhados",
+          "url": "https://www.fomentabr.org/call/88"
+        },
+        {
+          "label": "Comunicado oficial FAPERJ",
+          "url": "https://www.faperj.br/?id=1160.7.6"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "featured": true
+    },
+    {
+      "id": "OP-012",
+      "type": [
+        "funding"
+      ],
+      "status": "historical",
+      "statusLabel": "Pré-propostas encerradas; recursos até 16/12",
+      "title": "Programa Mover — Mobilidade Veicular Inteligente (Fundep)",
+      "amountLabel": "Até R$ 15 milhões por chamada",
+      "amountValueBRL": 15000000,
+      "includeInHeadlineTotal": false,
+      "amountNote": "Orçamento total da chamada; projetos entre R$ 4 milhões e R$ 5 milhões. Pré-propostas encerradas em 06/11; etapa atual é recurso da primeira fase, não nova inscrição.",
+      "summary": "Projetos colaborativos entre ICTs e empresas para validar e escalar tecnologias de mobilidade veicular inteligente e cidades inteligentes, com TRL inicial mínimo 5.",
+      "deadline": "2026-12-16",
+      "deadlineLabel": "Recursos da 1ª etapa até 16/12/2026; propostas completas somente para selecionados",
+      "eligibility": "ICT pública ou privada sem fins lucrativos no Brasil, em parceria com empresas do setor automotivo. Propostas completas para proponentes aprovados na primeira etapa.",
+      "institutions": "Fundep/UFMG — Programa Mover, Linha VI",
+      "relatedChallenges": [],
+      "relatedThemes": [
+        "Materiais",
+        "Sensores",
+        "Conectividade",
+        "Automação",
+        "Mobilidade"
+      ],
+      "links": [
+        {
+          "label": "Chamada oficial, orçamento e cronograma",
+          "url": "https://mover.fundep.ufmg.br/linha6/chamada-pdi-01-2026/"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "featured": true
+    },
+    {
+      "id": "OP-013",
+      "type": [
+        "funding"
+      ],
+      "status": "historical",
+      "statusLabel": "Pré-propostas encerradas; propostas completas até 09/12 para enquadrados",
+      "title": "FAPESP PIPE — Jornada Tecnológica Indústria do Futuro",
+      "amountLabel": "R$ 25 milhões no programa; até R$ 500 mil por projeto",
+      "amountValueBRL": 25000000,
+      "includeInHeadlineTotal": false,
+      "amountNote": "Orçamento global da chamada. O limite individual é R$ 500 mil. A fase de pré-propostas terminou em 08/10/2026; somente propostas enquadradas podem enviar projeto completo até 09/12.",
+      "summary": "Subvenção não reembolsável para pesquisa tecnológica em pequenas empresas e startups paulistas, com foco na indústria do futuro e desafios tecnológicos de cadeias produtivas.",
+      "deadline": "2026-12-09",
+      "deadlineLabel": "09/12/2026 — apenas propostas convidadas após enquadramento",
+      "eligibility": "Pequenas empresas com até 250 empregados e sede ou unidade de P&D em São Paulo, com pesquisador responsável sócio e residente no estado, conforme edital.",
+      "institutions": "FAPESP",
+      "relatedChallenges": [],
+      "relatedThemes": [
+        "Indústria 4.0",
+        "Digitalização",
+        "Materiais",
+        "Processos industriais",
+        "Automação"
+      ],
+      "links": [
+        {
+          "label": "Chamada oficial FAPESP",
+          "url": "https://fapesp.br/pipe/jornada-futuro-2026"
+        },
+        {
+          "label": "Notícia FAPESP com resumo financeiro",
+          "url": "https://fapesp.br/pipe/empreendedor/fapesp_destina_r_25_milhoes_ao_desenvolvimento_tecnologico_da_industria_do_futuro/336/"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "featured": true
+    },
+    {
+      "id": "OP-014",
+      "type": [
+        "funding"
+      ],
+      "status": "open",
+      "statusLabel": "Programa de crédito; condições e disponibilidade por operação",
+      "title": "BNDES Mais Inovação — Indústria 4.0 e Bens de Capital Verde",
+      "amountLabel": "R$ 10 bilhões em linhas de crédito",
+      "amountValueBRL": 10000000000,
+      "includeInHeadlineTotal": false,
+      "amountNote": "R$ 7 bilhões para Indústria 4.0 e R$ 3 bilhões para bens de capital verde. Crédito reembolsável; não é subvenção nem prêmio. Pleitos com taxa TR devem ser aprovados até 31/12/2026 e há alerta de elevada demanda.",
+      "summary": "Financiamento para difusão de máquinas e equipamentos da Indústria 4.0 e aquisição de bens de capital voltados a projetos de economia verde.",
+      "deadline": "2026-12-31",
+      "deadlineLabel": "Atenção: aprovação de pleitos com recursos TR até 31/12/2026; consultar agente financeiro e disponibilidade",
+      "eligibility": "Empresas e grupos econômicos elegíveis conforme subprograma, porte, finalidade, valor mínimo e regras do BNDES e agentes financeiros.",
+      "institutions": "BNDES + FAT + Fundo Clima",
+      "relatedChallenges": [],
+      "relatedThemes": [
+        "Indústria 4.0",
+        "Automação",
+        "Digitalização",
+        "Eficiência energética",
+        "Economia verde"
+      ],
+      "links": [
+        {
+          "label": "Anúncio oficial dos R$ 10 bilhões",
+          "url": "https://agenciadenoticias.bndes.gov.br/noticia/BNDES-anuncia-R%24-10-bi-em-linhas-de-credito-para-industria-4.0-e-para-bens-de-capital-verde"
+        },
+        {
+          "label": "Condições do BNDES Mais Inovação",
+          "url": "https://www.bndes.gov.br/wps/portal/site/home/financiamento/produto"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "featured": true
+    },
+    {
+      "id": "OP-015",
+      "type": [
+        "award"
+      ],
+      "status": "closed",
+      "statusLabel": "Edição 2026 premiada em 03/12; sem prêmio em dinheiro",
+      "title": "Prêmio ANP de Inovação Tecnológica 2026",
+      "amountLabel": "Reconhecimento institucional — sem repasse financeiro",
+      "amountValueBRL": null,
+      "includeInHeadlineTotal": false,
+      "amountNote": "Premiação honorífica com troféu e certificado. Os projetos concorrentes somaram mais de R$ 675 milhões em investimentos de PD&I, mas esse valor não é o prêmio.",
+      "summary": "Reconhece projetos de PD&I, trabalhos acadêmicos, projetos do NAVE-ANP e personalidades dos setores de petróleo, gás, biocombustíveis e áreas correlatas.",
+      "deadline": "2026-12-03",
+      "deadlineLabel": "Cerimônia realizada em 03/12/2026; inscrições encerradas em setembro",
+      "eligibility": "Projetos de PD&I financiados pela cláusula de PD&I da ANP, participantes do PRH-ANP, projetos do NAVE-ANP e personalidades elegíveis conforme edital.",
+      "institutions": "ANP",
+      "relatedChallenges": [],
+      "relatedThemes": [
+        "Petróleo e gás",
+        "Refino",
+        "Transição energética",
+        "Indústria 4.0",
+        "IA",
+        "Meio ambiente"
+      ],
+      "links": [
+        {
+          "label": "Resultado oficial e vencedores",
+          "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/conheca-os-vencedores-do-premio-anp-de-inovacao-tecnologica-2026"
+        },
+        {
+          "label": "Edital e regras do prêmio",
+          "url": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/premio-anp-inovacao-tecnologica/premio-anp-de-inovacao-tecnologica-2026"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "featured": true
     }
   ]
 }

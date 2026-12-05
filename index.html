@@ -12,6 +12,13 @@
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <noscript><style>.tabs, .graph-box { display: none !important; } main { grid-template-columns: 1fr !important; } .panel { display: flex !important; }</style></noscript>
+<style>
+.opportunity-banner{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12px 18px;background:linear-gradient(100deg,#173247,#172b36);border-bottom:1px solid #2a5365}
+.opportunity-banner div{display:flex;flex-direction:column;gap:2px}.opportunity-banner strong{font-size:14px}.opportunity-banner span{font-size:12px;color:#a9bdcf}
+.opportunity-banner a{white-space:nowrap;color:#b4dcf5;font-size:13px;font-weight:600;text-decoration:none;border:1px solid #42657d;border-radius:7px;padding:8px 11px}
+.opportunity-banner a:hover{background:#203e54}
+@media(max-width:600px){.opportunity-banner{align-items:flex-start;flex-direction:column}.opportunity-banner a{width:100%;text-align:center}}
+</style>
 </head>
 <body data-view="graph">
 <header>
@@ -28,6 +35,10 @@
  </div>
 </header>
 <noscript><p class="empty">O grafo e os indicadores precisam de JavaScript. A lista completa dos problemas está logo abaixo.</p></noscript>
+<section class="opportunity-banner" aria-label="Radar de Oportunidades">
+ <div><strong>💰 Oportunidades de inovação</strong><span>Financiamentos, prêmios e parcerias ligados a desafios industriais.</span></div>
+ <a href="oportunidades.html">Explorar oportunidades <span aria-hidden="true">→</span></a>
+</section>
 <div class="tabs" role="tablist"><button role="tab" id="tab-indicators" aria-selected="false">Indicadores</button><button role="tab" id="tab-graph" aria-selected="true">Grafo</button><button role="tab" id="tab-list" aria-selected="false">Lista</button></div>
 <main>
  <div class="graph-box"><div id="indicators" class="indicators" aria-label="Indicadores por macroárea"></div><canvas id="graph" role="img" aria-label="Grafo de problemas agrupados por macroárea. Para navegar pelo teclado, use a busca, os filtros e a lista ao lado."></canvas>

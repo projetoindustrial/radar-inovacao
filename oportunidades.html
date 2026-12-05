@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Oportunidades de financiamento, premiação e parcerias ligadas a desafios de inovação industrial.">
+<title>Radar de Oportunidades — desafios que podem valer milhões</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0e1722;--surface:#152232;--line:#2a3d54;--text:#e4ebf3;--muted:#9aacc0;--blue:#7fb4e6;--green:#7fc8a9;--gold:#e0c36f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 "IBM Plex Sans",system-ui,sans-serif}a{color:var(--blue)}.wrap{width:min(1120px,calc(100% - 32px));margin:auto}
+header{padding:24px 0 18px;border-bottom:1px solid var(--line)}.top{display:flex;justify-content:space-between;gap:16px;align-items:center}.brand{font-size:13px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}.back{font-size:13px}
+h1{font-size:clamp(30px,5vw,54px);line-height:1.04;letter-spacing:-.04em;margin:22px 0 12px;max-width:780px}header p{max-width:700px;color:var(--muted);font-size:17px;margin:0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}.stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}.stat b{display:block;font-size:24px}.stat span{color:var(--muted);font-size:12px}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 14px}.toolbar button,.toolbar input{font:inherit;color:var(--text);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 13px}.toolbar input{flex:1;min-width:220px}.toolbar button[aria-pressed=true]{border-color:var(--blue);background:#1b3045}
+h2{font-size:20px;margin:28px 0 12px}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{border:1px solid var(--line);border-radius:14px;background:linear-gradient(160deg,#17283a,var(--surface));padding:20px;display:flex;flex-direction:column;gap:12px}.card[hidden]{display:none}.eyebrow{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:12px;color:var(--muted)}.tag{border:1px solid var(--line);border-radius:999px;padding:3px 9px}.tag.open{color:var(--green);border-color:#426c60}.tag.closed{color:var(--gold);border-color:#786b3e}.amount{font-size:clamp(28px,4vw,38px);font-weight:700;letter-spacing:-.04em;color:var(--green);line-height:1.1}.amount small{display:block;color:var(--muted);font-size:12px;font-weight:400;letter-spacing:0;margin-top:6px}.card h3{font-size:20px;line-height:1.25;margin:0}.card p{margin:0;color:#c2cfdd}.details{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding-top:12px;border-top:1px solid var(--line)}.details div{font-size:13px}.details b{display:block;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.05em}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:6px}.actions a{font-size:13px;font-weight:600}.note{padding:14px 16px;border-left:3px solid var(--gold);background:#1b2632;color:var(--muted);font-size:13px;border-radius:0 8px 8px 0;margin:22px 0}.empty{display:none;color:var(--muted);padding:22px 0}.foot{border-top:1px solid var(--line);margin-top:36px;padding:22px 0 36px;color:var(--muted);font-size:12px}
+@media(max-width:720px){.cards{grid-template-columns:1fr}.stats{gap:8px}.stat{padding:12px}.stat b{font-size:20px}.details{grid-template-columns:1fr 1fr}.top{align-items:flex-start}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="top"><div class="brand">Radar de inovação · nova camada</div><a class="back" href="./">← Voltar ao Radar</a></div>
+<h1>Desafios reais. Oportunidades que podem valer milhões.</h1>
+<p>Encontre recursos para desenvolver soluções, conheça competições e conecte desafios industriais a empresas, startups e centros de pesquisa.</p>
+<div class="stats"><div class="stat"><b>R$ 95,4 mi</b><span>volume anunciado nas duas chamadas em destaque*</span></div><div class="stat"><b>2 chamadas</b><span>com prazo futuro informado</span></div><div class="stat"><b>1 competição</b><span>com premiação não financeira identificada</span></div></div>
+</div></header>
+<main class="wrap">
+<div class="toolbar" role="group" aria-label="Filtrar oportunidades">
+<button type="button" data-filter="all" aria-pressed="true">Todas</button><button type="button" data-filter="funding" aria-pressed="false">💰 Financiamento</button><button type="button" data-filter="award" aria-pressed="false">🏆 Prêmios</button><button type="button" data-filter="partner" aria-pressed="false">🤝 Parcerias</button>
+<input id="search" type="search" placeholder="Buscar por tema, instituição ou desafio" aria-label="Buscar oportunidades">
+</div>
+<h2>Oportunidades em destaque</h2>
+<section class="cards" id="cards" aria-live="polite">
+<article class="card" data-type="funding" data-search="descarbonização aço cimento emissões embrapii giz iki indústria">
+<div class="eyebrow"><span class="tag open">Prazo futuro informado</span><span class="tag">Financiamento não reembolsável</span></div>
+<div class="amount">Até R$ 81 milhões<small>montante total previsto para até 15 projetos — não é prêmio individual</small></div>
+<h3>Descarbonização dos setores de aço e cimento</h3>
+<p>Desenvolvimento, validação e demonstração de tecnologias de baixo carbono para reduzir emissões industriais sem comprometer produtividade.</p>
+<div class="details"><div><b>Prazo</b>29/01/2027</div><div><b>Quem pode participar</b>Siderúrgicas e cimenteiras no Brasil, em parceria com Unidade Embrapii</div><div><b>Instituições</b>Embrapii + GIZ/IKI, com parceria do MDIC</div><div><b>Relação com o Radar</b>Emissões e descarbonização; processos industriais</div></div>
+<div class="actions"><a href="https://www.gov.br/mdic/pt-br/assuntos/noticias/2026/novembro/chamada-publica-destina-ate-r-81-mi-a-projetos-de-descarbonizacao-dos-setores-de-aco-e-cimento" target="_blank" rel="noopener">Fonte oficial e condições ↗</a></div>
+</article>
+<article class="card" data-type="funding partner" data-search="economia circular petrobras embrapii estruturas submarinas materiais ativos resíduos">
+<div class="eyebrow"><span class="tag open">Pré-propostas até 08/01/2027</span><span class="tag">Financiamento colaborativo</span></div>
+<div class="amount">R$ 14,4 milhões<small>R$ 12 mi Petrobras + R$ 2,4 mi Embrapii; montante inicial da chamada</small></div>
+<h3>Economia circular de estruturas e ativos industriais</h3>
+<p>Projetos de PD&I para reaproveitar materiais, equipamentos e ativos da indústria de petróleo e gás, reduzindo desperdícios e criando novos usos.</p>
+<div class="details"><div><b>Prazo</b>08/01/2027 para pré-propostas</div><div><b>Quem pode participar</b>Aliança com empresa/startup e pelo menos duas Unidades Embrapii</div><div><b>Instituições</b>Petrobras + Embrapii</div><div><b>Relação com o Radar</b>Resíduos e circularidade; offshore e submarino</div></div>
+<div class="actions"><a href="https://embrapii.org.br/chamadas-publicas/chamada-publica-n02-2026-para-projetos-de-alto-impacto-em-economia-circular/" target="_blank" rel="noopener">Chamada, requisitos e cronograma ↗</a><a href="https://embrapii.org.br/embrapii-e-petrobras-lancam-chamada-de-r-14-milhoes-para-projetos-de-alto-impacto-em-economia-circular/" target="_blank" rel="noopener">Anúncio ↗</a></div>
+</article>
+<article class="card" data-type="award" data-search="grand prix inovação senai estudantes indústria troféus medalhas competição">
+<div class="eyebrow"><span class="tag closed">Edição 2026 realizada</span><span class="tag">Prêmio e competição</span></div>
+<div class="amount">Troféus + medalhas<small>não foi identificada premiação em dinheiro no anúncio consultado</small></div>
+<h3>Grand Prix de Inovação SENAI</h3>
+<p>Competição educacional orientada a problemas reais da indústria. Bom exemplo de oportunidade de reconhecimento e mobilização de estudantes.</p>
+<div class="details"><div><b>Situação</b>Edição de 2026 encerrada</div><div><b>Público</b>Participantes conforme regulamento da edição</div><div><b>Tipo de reconhecimento</b>Troféus, medalhas e certificados</div><div><b>Relação com o Radar</b>Desafios industriais e soluções de estudantes</div></div>
+<div class="actions"><a href="https://www.portaldaindustria.com.br/" target="_blank" rel="noopener">Portal da Indústria ↗</a></div>
+</article>
+<article class="card" data-type="funding" data-search="biorrefino biotecnologia biocombustíveis petrobras finep edital">
+<div class="eyebrow"><span class="tag closed">Prazo encerrado em 2026</span><span class="tag">Registro histórico</span></div>
+<div class="amount">R$ 30 milhões<small>valor anunciado para PD&I — não é prêmio individual</small></div>
+<h3>Biorrefino e rotas biotecnológicas</h3>
+<p>Exemplo de chamada para desenvolver rotas tecnológicas de produção de combustíveis e produtos de base renovável. Manter no Radar para acompanhar novas rodadas.</p>
+<div class="details"><div><b>Situação</b>Prazo de submissão informado: 29/05/2026</div><div><b>Instituições</b>Petrobras + Finep</div><div><b>Temas</b>Biorrefino, biomassa e biotecnologia</div><div><b>Relação com o Radar</b>P-006 — Biorrefino e rotas biotecnológicas</div></div>
+<div class="actions"><a href="https://www.finep.gov.br/" target="_blank" rel="noopener">Portal Finep ↗</a></div>
+</article>
+</section>
+<p class="empty" id="empty">Nenhuma oportunidade corresponde ao filtro ou à busca.</p>
+<div class="note"><b>Importante:</b> valores apresentados são montantes totais anunciados para chamadas ou carteiras de projetos. Não representam prêmio garantido nem valor que cada participante receberá. Elegibilidade, contrapartidas, modalidade de apoio e prazos devem ser confirmados no regulamento oficial antes de qualquer divulgação ou candidatura.</div>
+<h2>Como usar esta vitrine</h2>
+<p style="color:var(--muted);max-width:780px">Escolha uma oportunidade, confira as regras na fonte oficial e identifique os desafios do Radar que se conectam ao tema. A próxima evolução é permitir que cada oportunidade seja vinculada a vários desafios e que interessados manifestem intenção de participar.</p>
+</main>
+<footer class="wrap foot">Radar de Oportunidades · Protótipo inicial · Conteúdo sujeito à verificação periódica nas fontes oficiais.<br>* Soma ilustrativa dos montantes anunciados para as duas chamadas em destaque; não significa verba disponível para qualquer proponente.</footer>
+<script>
+const buttons=[...document.querySelectorAll("[data-filter]")],cards=[...document.querySelectorAll(".card")],search=document.querySelector("#search"),empty=document.querySelector("#empty");let filter="all";
+function update(){const q=search.value.trim().toLocaleLowerCase("pt-BR");let n=0;cards.forEach(c=>{const types=c.dataset.type.split(" ");const ok=(filter==="all"||types.includes(filter))&&(!q||c.dataset.search.includes(q)||c.textContent.toLocaleLowerCase("pt-BR").includes(q));c.hidden=!ok;if(ok)n++});empty.style.display=n?"none":"block"}
+buttons.forEach(b=>b.addEventListener("click",()=>{filter=b.dataset.filter;buttons.forEach(x=>x.setAttribute("aria-pressed",String(x===b)));update()}));search.addEventListener("input",update);
+</script>
+</body></html>

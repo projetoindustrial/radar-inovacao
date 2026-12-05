@@ -35,3 +35,16 @@ A página `oportunidades.html` carrega os cartões a partir de `data/oportunidad
 
 ## Limitação técnica
 O site estático lê o catálogo JSON, mas não grava alterações feitas por visitantes. A manutenção é feita pelo GitHub. Um cadastro administrativo dentro do Radar exigirá autenticação, API, persistência e histórico de alterações. Nunca exponha token do GitHub ou credenciais no JavaScript do navegador.
+
+
+## Registros adicionados na rodada ampla de dezembro de 2026
+
+O catálogo foi ampliado com:
+- Finep Mais Inovação Brasil — carteira agregada de R$ 3,3 bilhões (13 chamadas). Este registro é informativo e não deve ser somado às chamadas temáticas.
+- Finep COOPERAMAIS Brasil Tecnologias — R$ 120 milhões, com prazo indicado até 30/04/2027.
+- Finep Inovacred 4.0 — projetos de até R$ 30 milhões; financiamento reembolsável, sem inclusão no total de subvenção.
+- Finep Mais Inovação — Tecnologias Digitais — chamada histórica de R$ 300 milhões, com prazo encerrado em 14/10/2026.
+- Prêmio Mulheres Inovadoras — prêmio individual de R$ 120 mil para startups vencedoras; edição 2026 concluída.
+- Prêmio Sebrae Startups — premiações de R$ 10 mil, R$ 40 mil e R$ 250 mil por etapa; edição 2026 concluída.
+
+Não interpretar valores máximos de projeto, orçamentos totais de chamadas, crédito reembolsável e premiações individuais como se fossem a mesma modalidade de recurso. O registro de R$ 3,3 bilhões é um guarda-chuva que contém chamadas temáticas e não deve ser adicionado aos respectivos subtotais.

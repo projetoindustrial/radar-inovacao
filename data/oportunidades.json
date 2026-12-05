@@ -45,11 +45,11 @@
       "amountLabel": "R$ 14,4 milhões",
       "amountValueBRL": 14400000,
       "includeInHeadlineTotal": true,
-      "amountNote": "R$ 12 milhões Petrobras + R$ 2,4 milhões Embrapii; montante inicial da chamada.",
+      "amountNote": "Investimento inicial anunciado de R$ 14,4 milhões: R$ 12 milhões da Petrobras e participação financeira da Embrapii de até 20% do valor total de cada projeto. A divisão depende do orçamento aprovado; os recursos são destinados aos projetos e geridos pelas Unidades Embrapii, não pagos diretamente à empresa.",
       "summary": "Projetos de PD&I para reaproveitar materiais, equipamentos e ativos da indústria de petróleo e gás, reduzindo desperdícios e criando novos usos.",
       "deadline": "2027-01-08",
       "deadlineLabel": "08/01/2027 para pré-propostas",
-      "eligibility": "Unidades Embrapii, empresas, startups e organizações em alianças colaborativas, conforme requisitos da chamada.",
+      "eligibility": "Aliança com pelo menos duas Unidades Embrapii elegíveis e uma empresa ou startup participante, conforme chamada. O projeto deve atender aos requisitos de maturidade tecnológica e demais critérios do edital.",
       "institutions": "Petrobras + Embrapii",
       "relatedChallenges": [
         "P-074"
@@ -60,12 +60,12 @@
       ],
       "links": [
         {
-          "label": "Anúncio da chamada",
-          "url": "https://embrapii.org.br/embrapii-e-petrobras-lancam-chamada-de-r-14-milhoes-para-projetos-de-alto-impacto-em-economia-circular/"
+          "label": "Chamada oficial, regras e cronograma",
+          "url": "https://embrapii.org.br/chamadas-publicas/chamada-publica-n02-2026-para-projetos-de-alto-impacto-em-economia-circular/"
         },
         {
-          "label": "Chamada e requisitos",
-          "url": "https://embrapii.org.br/chamadas-publicas/chamada-publica-n02-2026-para-projetos-de-alto-impacto-em-economia-circular/"
+          "label": "Anúncio do investimento inicial",
+          "url": "https://embrapii.org.br/embrapii-e-petrobras-lancam-chamada-de-r-14-milhoes-para-projetos-de-alto-impacto-em-economia-circular/"
         }
       ],
       "verifiedAt": "2026-12-05",

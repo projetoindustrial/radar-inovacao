@@ -860,6 +860,88 @@
       ],
       "verifiedAt": "2026-12-05",
       "featured": true
+    },
+    {
+      "id": "OP-024",
+      "type": [
+        "funding"
+      ],
+      "status": "open",
+      "statusLabel": "Pré-propostas até 26/01/2027",
+      "title": "FAPESP — PIPE Jornada Tecnológica, 2ª Rodada 2026",
+      "amountLabel": "R$ 50 milhões na chamada — até R$ 500 mil por projeto",
+      "amountValueBRL": 50000000,
+      "includeInHeadlineTotal": true,
+      "amountNote": "Dotação global anunciada de R$ 50 milhões. Limite de R$ 500 mil por projeto, incluindo bolsas. Subvenção não reembolsável; não confundir o teto individual com o orçamento total.",
+      "summary": "Apoio a pequenas empresas paulistas para pesquisa científica e tecnológica inovativa orientada a desafios tecnológicos de interesse da empresa, de clientes ou do mercado. A chamada PIPE Fase 1 permite projetos com duração máxima de 12 meses.",
+      "deadline": "2027-01-26",
+      "deadlineLabel": "26/01/2027 — pré-proposta; propostas completas até 29/03/2027 apenas para enquadradas",
+      "eligibility": "Pequenas empresas sediadas no Estado de São Paulo, com pesquisador responsável sócio da empresa e equipe/infraestrutura adequadas, conforme regras do PIPE.",
+      "institutions": "FAPESP",
+      "relatedChallenges": [],
+      "relatedThemes": [
+        "Materiais e polímeros",
+        "Química e processos",
+        "Descarbonização",
+        "Energia",
+        "Biotecnologia",
+        "Tecnologias industriais"
+      ],
+      "links": [
+        {
+          "label": "Chamada oficial FAPESP",
+          "url": "https://fapesp.br/18515"
+        },
+        {
+          "label": "Resumo oficial FAPESP 2026",
+          "url": "https://fapesp.br/2185/chamadas-de-propostas-2026"
+        },
+        {
+          "label": "Notícia Agência FAPESP com orçamento e teto por projeto",
+          "url": "https://agencia.fapesp.br/index.php/fapesp-lanca-segunda-rodada-da-chamada-pipe-jornada-tecnologica/59652"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "featured": true
+    },
+    {
+      "id": "OP-025",
+      "type": [
+        "partner"
+      ],
+      "status": "open",
+      "statusLabel": "Propostas até 11/12/2026",
+      "title": "CNPq/CAPES — Programa MAI/DAI 2026: mestrado e doutorado em parceria com empresas",
+      "amountLabel": "Bolsas de mestrado e doutorado — sem orçamento global informado no resumo oficial",
+      "amountValueBRL": null,
+      "includeInHeadlineTotal": false,
+      "amountNote": "A chamada apoia formação e pesquisa acadêmica em parceria com empresas. Não é subvenção direta ou verba livre para a empresa; o orçamento total não foi incluído no indicador financeiro.",
+      "summary": "Estimula pesquisas de mestrado e doutorado em universidades em parceria com empresas, aproximando problemas empresariais de projetos acadêmicos de inovação. Pode ser uma rota para estruturar pesquisa aplicada e formação de especialistas em temas da indústria química e petroquímica.",
+      "deadline": "2026-12-11",
+      "deadlineLabel": "11/12/2026 — submissão de propostas pela instituição executora",
+      "eligibility": "Instituições de ensino superior e programas de pós-graduação elegíveis submetem as propostas; empresas participam como parceiras institucionais, conforme chamada e anexos.",
+      "institutions": "CNPq + CAPES",
+      "relatedChallenges": [],
+      "relatedThemes": [
+        "Pesquisa aplicada",
+        "Materiais",
+        "Processos químicos",
+        "Biotecnologia",
+        "Energia",
+        "Digitalização industrial"
+      ],
+      "links": [
+        {
+          "label": "Chamada oficial CNPq/CAPES",
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/chamada-publica-cnpq-N-30-2026"
+        },
+        {
+          "label": "Página de referência da CAPES",
+          "url": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/formacao-de-recursos-humanos-em-areas-estrategicas/parceria-capes-cnpq/programa-de-mestrado-e-doutorado-academico-para-inovacao-mai-dai"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "featured": true
     }
   ]
 }

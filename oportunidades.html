@@ -23,7 +23,7 @@ h2{font-size:20px;margin:28px 0 12px}.cards{display:grid;grid-template-columns:r
 <div class="top"><div class="brand">Radar de inovação · nova camada</div><a class="back" href="./">← Voltar ao Radar</a></div>
 <h1>Desafios reais. Oportunidades que podem valer milhões.</h1>
 <p>Encontre recursos para desenvolver soluções, conheça competições e conecte desafios industriais a empresas, startups e centros de pesquisa.</p>
-<div class="stats"><div class="stat"><b>R$ 95,4 mi</b><span>volume anunciado nas duas chamadas em destaque*</span></div><div class="stat"><b>2 chamadas</b><span>com prazo futuro informado</span></div><div class="stat"><b>1 competição</b><span>com premiação não financeira identificada</span></div></div>
+<div class="stats"><div class="stat"><b id="total-volume">—</b><span>volume anunciado nas oportunidades em destaque*</span></div><div class="stat"><b id="open-count">—</b><span>chamadas com prazo futuro informado</span></div><div class="stat"><b id="award-count">—</b><span>competições com premiação cadastrada</span></div></div>
 </div></header>
 <main class="wrap">
 <div class="toolbar" role="group" aria-label="Filtrar oportunidades">
@@ -31,40 +31,7 @@ h2{font-size:20px;margin:28px 0 12px}.cards{display:grid;grid-template-columns:r
 <input id="search" type="search" placeholder="Buscar por tema, instituição ou desafio" aria-label="Buscar oportunidades">
 </div>
 <h2>Oportunidades em destaque</h2>
-<section class="cards" id="cards" aria-live="polite">
-<article class="card" data-type="funding" data-search="descarbonização aço cimento emissões embrapii giz iki indústria">
-<div class="eyebrow"><span class="tag open">Prazo futuro informado</span><span class="tag">Financiamento não reembolsável</span></div>
-<div class="amount">Até R$ 81 milhões<small>montante total previsto para até 15 projetos — não é prêmio individual</small></div>
-<h3>Descarbonização dos setores de aço e cimento</h3>
-<p>Desenvolvimento, validação e demonstração de tecnologias de baixo carbono para reduzir emissões industriais sem comprometer produtividade.</p>
-<div class="details"><div><b>Prazo</b>29/01/2027</div><div><b>Quem pode participar</b>Siderúrgicas e cimenteiras no Brasil, em parceria com Unidade Embrapii</div><div><b>Instituições</b>Embrapii + GIZ/IKI, com parceria do MDIC</div><div><b>Relação com o Radar</b>Emissões e descarbonização; processos industriais</div></div>
-<div class="actions"><a href="https://www.gov.br/mdic/pt-br/assuntos/noticias/2026/novembro/chamada-publica-destina-ate-r-81-mi-a-projetos-de-descarbonizacao-dos-setores-de-aco-e-cimento" target="_blank" rel="noopener">Fonte oficial e condições ↗</a></div>
-</article>
-<article class="card" data-type="funding partner" data-search="economia circular petrobras embrapii estruturas submarinas materiais ativos resíduos">
-<div class="eyebrow"><span class="tag open">Pré-propostas até 08/01/2027</span><span class="tag">Financiamento colaborativo</span></div>
-<div class="amount">R$ 14,4 milhões<small>R$ 12 mi Petrobras + R$ 2,4 mi Embrapii; montante inicial da chamada</small></div>
-<h3>Economia circular de estruturas e ativos industriais</h3>
-<p>Projetos de PD&I para reaproveitar materiais, equipamentos e ativos da indústria de petróleo e gás, reduzindo desperdícios e criando novos usos.</p>
-<div class="details"><div><b>Prazo</b>08/01/2027 para pré-propostas</div><div><b>Quem pode participar</b>Aliança com empresa/startup e pelo menos duas Unidades Embrapii</div><div><b>Instituições</b>Petrobras + Embrapii</div><div><b>Relação com o Radar</b>Resíduos e circularidade; offshore e submarino</div></div>
-<div class="actions"><a href="https://embrapii.org.br/chamadas-publicas/chamada-publica-n02-2026-para-projetos-de-alto-impacto-em-economia-circular/" target="_blank" rel="noopener">Chamada, requisitos e cronograma ↗</a><a href="https://embrapii.org.br/embrapii-e-petrobras-lancam-chamada-de-r-14-milhoes-para-projetos-de-alto-impacto-em-economia-circular/" target="_blank" rel="noopener">Anúncio ↗</a></div>
-</article>
-<article class="card" data-type="award" data-search="grand prix inovação senai estudantes indústria troféus medalhas competição">
-<div class="eyebrow"><span class="tag closed">Edição 2026 realizada</span><span class="tag">Prêmio e competição</span></div>
-<div class="amount">Troféus + medalhas<small>não foi identificada premiação em dinheiro no anúncio consultado</small></div>
-<h3>Grand Prix de Inovação SENAI</h3>
-<p>Competição educacional orientada a problemas reais da indústria. Bom exemplo de oportunidade de reconhecimento e mobilização de estudantes.</p>
-<div class="details"><div><b>Situação</b>Edição de 2026 encerrada</div><div><b>Público</b>Participantes conforme regulamento da edição</div><div><b>Tipo de reconhecimento</b>Troféus, medalhas e certificados</div><div><b>Relação com o Radar</b>Desafios industriais e soluções de estudantes</div></div>
-<div class="actions"><a href="https://www.portaldaindustria.com.br/" target="_blank" rel="noopener">Portal da Indústria ↗</a></div>
-</article>
-<article class="card" data-type="funding" data-search="biorrefino biotecnologia biocombustíveis petrobras finep edital">
-<div class="eyebrow"><span class="tag closed">Prazo encerrado em 2026</span><span class="tag">Registro histórico</span></div>
-<div class="amount">R$ 30 milhões<small>valor anunciado para PD&I — não é prêmio individual</small></div>
-<h3>Biorrefino e rotas biotecnológicas</h3>
-<p>Exemplo de chamada para desenvolver rotas tecnológicas de produção de combustíveis e produtos de base renovável. Manter no Radar para acompanhar novas rodadas.</p>
-<div class="details"><div><b>Situação</b>Prazo de submissão informado: 29/05/2026</div><div><b>Instituições</b>Petrobras + Finep</div><div><b>Temas</b>Biorrefino, biomassa e biotecnologia</div><div><b>Relação com o Radar</b>P-006 — Biorrefino e rotas biotecnológicas</div></div>
-<div class="actions"><a href="https://www.finep.gov.br/" target="_blank" rel="noopener">Portal Finep ↗</a></div>
-</article>
-</section>
+<section class="cards" id="cards" aria-live="polite"><p class="empty" id="loading">Carregando oportunidades…</p></section>
 <p class="empty" id="empty">Nenhuma oportunidade corresponde ao filtro ou à busca.</p>
 <div class="note"><b>Importante:</b> valores apresentados são montantes totais anunciados para chamadas ou carteiras de projetos. Não representam prêmio garantido nem valor que cada participante receberá. Elegibilidade, contrapartidas, modalidade de apoio e prazos devem ser confirmados no regulamento oficial antes de qualquer divulgação ou candidatura.</div>
 <h2>Como usar esta vitrine</h2>
@@ -72,8 +39,57 @@ h2{font-size:20px;margin:28px 0 12px}.cards{display:grid;grid-template-columns:r
 </main>
 <footer class="wrap foot">Radar de Oportunidades · Protótipo inicial · Conteúdo sujeito à verificação periódica nas fontes oficiais.<br>* Soma ilustrativa dos montantes anunciados para as duas chamadas em destaque; não significa verba disponível para qualquer proponente.</footer>
 <script>
-const buttons=[...document.querySelectorAll("[data-filter]")],cards=[...document.querySelectorAll(".card")],search=document.querySelector("#search"),empty=document.querySelector("#empty");let filter="all";
-function update(){const q=search.value.trim().toLocaleLowerCase("pt-BR");let n=0;cards.forEach(c=>{const types=c.dataset.type.split(" ");const ok=(filter==="all"||types.includes(filter))&&(!q||c.dataset.search.includes(q)||c.textContent.toLocaleLowerCase("pt-BR").includes(q));c.hidden=!ok;if(ok)n++});empty.style.display=n?"none":"block"}
-buttons.forEach(b=>b.addEventListener("click",()=>{filter=b.dataset.filter;buttons.forEach(x=>x.setAttribute("aria-pressed",String(x===b)));update()}));search.addEventListener("input",update);
+const buttons=[...document.querySelectorAll("[data-filter]")];
+const search=document.querySelector("#search");
+const cardsRoot=document.querySelector("#cards");
+const empty=document.querySelector("#empty");
+let filter="all", opportunities=[];
+const money=n=>new Intl.NumberFormat("pt-BR",{style:"currency",currency:"BRL",maximumFractionDigits:1,notation:"compact"}).format(n);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const typeNames={funding:"Financiamento",award:"Prêmio e competição",partner:"Parceria"};
+function card(o){
+ const statusClass=o.status==="open"?"open":"closed";
+ const typeTags=o.type.map(t=>'<span class="tag">'+esc(typeNames[t]||t)+'</span>').join("");
+ const links=o.links.map(l=>'<a href="'+esc(l.url)+'" target="_blank" rel="noopener">'+esc(l.label)+' ↗</a>').join("");
+ const themes=o.relatedThemes?.join("; ")||"A confirmar";
+ const related=o.relatedChallenges?.length?o.relatedChallenges.join(", "):"Aderência temática a validar";
+ return '<article class="card" data-type="'+esc(o.type.join(" "))+'" data-status="'+esc(o.status)+'">'+
+ '<div class="eyebrow"><span class="tag '+statusClass+'">'+esc(o.statusLabel)+'</span>'+typeTags+'</div>'+
+ '<div class="amount">'+esc(o.amountLabel)+'<small>'+esc(o.amountNote)+'</small></div>'+
+ '<h3>'+esc(o.title)+'</h3><p>'+esc(o.summary)+'</p>'+
+ '<div class="details"><div><b>Prazo</b>'+esc(o.deadlineLabel||"Não informado")+'</div>'+
+ '<div><b>Quem pode participar</b>'+esc(o.eligibility)+'</div>'+
+ '<div><b>Instituições</b>'+esc(o.institutions)+'</div>'+
+ '<div><b>Relação com o Radar</b>'+esc(related+" · "+themes)+'</div></div>'+
+ '<div class="actions">'+links+'</div></article>';
+}
+function update(){
+ const q=search.value.trim().toLocaleLowerCase("pt-BR");let n=0;
+ [...cardsRoot.querySelectorAll(".card")].forEach(c=>{
+  const ok=(filter==="all"||c.dataset.type.split(" ").includes(filter))&&(!q||c.textContent.toLocaleLowerCase("pt-BR").includes(q));
+  c.hidden=!ok;if(ok)n++;
+ });
+ empty.style.display=n?"none":"block";
+}
+async function load(){
+ try{
+  const response=await fetch("./data/oportunidades.json",{cache:"no-store"});
+  if(!response.ok)throw new Error("Não foi possível carregar o catálogo");
+  const data=await response.json();opportunities=data.opportunities||[];
+  cardsRoot.innerHTML=opportunities.map(card).join("");
+  const featured=opportunities.filter(o=>o.featured&&o.includeInHeadlineTotal&&Number.isFinite(o.amountValueBRL));
+  const total=featured.reduce((sum,o)=>sum+o.amountValueBRL,0);
+  document.querySelector("#total-volume").textContent=money(total);
+  document.querySelector("#open-count").textContent=opportunities.filter(o=>o.status==="open"&&o.deadline).length;
+  document.querySelector("#award-count").textContent=opportunities.filter(o=>o.type.includes("award")).length;
+  update();
+ }catch(error){
+  cardsRoot.innerHTML='<p class="note">Não foi possível carregar os dados das oportunidades. Atualize a página ou tente novamente mais tarde.</p>';
+  console.error(error);
+ }
+}
+buttons.forEach(b=>b.addEventListener("click",()=>{filter=b.dataset.filter;buttons.forEach(x=>x.setAttribute("aria-pressed",String(x===b)));update()}));
+search.addEventListener("input",update);
+load();
 </script>
 </body></html>

@@ -6,12 +6,12 @@
  * -> posiciona cada problema em espiral ao redor do seu núcleo -> desenha no canvas.
  * Filtros, lista, detalhe e link direto (#P-093) usam o mesmo estado (selectedId e filters).
  *
- * Formato de cada item em data.json (nomes curtos para o arquivo ficar pequeno):
- *   id, t=título, o=quem colocou, s=situação, m=macroárea, g=tema, a=aderência,
- *   l=link da fonte, d=data da fonte (texto livre), pz=prazo (AAAA-MM-DD, opcional),
- *   p=ids relacionados, ds=fichas DS.
- *   Atenção: o campo s mistura situação (Aberto, Em andamento, Encerrada, Resolvido) com tipo de
- *   origem (Demanda, Solução de estudante...). normalize() separa os dois em status e origin.
+ * Formato de cada item em data.json (versao 2; nomes curtos para o arquivo ficar pequeno):
+ *   id, t=título, o=quem colocou, situacao (Aberto, Em andamento, Encerrada, Resolvido),
+ *   origem (Demanda, Solução de estudante, Ideia nossa, Pesquisa ou método, Sem status),
+ *   m=macroárea, g=tema, a=aderência, l=link da fonte, d=data da fonte (texto livre),
+ *   prazo e verificado_em (AAAA-MM-DD, opcionais), p=ids relacionados, ds=fichas DS.
+ *   Cada item tem situacao OU origem; sem situacao o app mostra "Sem situação" (ponto apagado).
  */
 
 // ---------- Constantes ----------
@@ -22,9 +22,10 @@ const FALLBACK_COLOR = "#8c99a6";
 const CLOSED_STATUSES = new Set(["Encerrada", "Resolvido"]); // desenhados como anel vazado
 const OPEN_STATUSES = new Set(["Aberto", "Em andamento"]);   // desenhados como ponto cheio
 const NO_STATUS = "Sem situação";
+const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
 const DEADLINE_WINDOW_DAYS = 30;   // KPI "prazo próximo"
-// Qualquer outro valor em "s" (Demanda, Solução de estudante, Ideia nossa, Pesquisa ou método,
-// Sem status) é tipo de origem, não situação: desenhado apagado, para não parecer "aberto".
+// Item sem situacao (só origem: Demanda, Solução de estudante...) é desenhado apagado,
+// para não parecer "aberto".
 const statusRank = item => OPEN_STATUSES.has(item.status) ? 0 : CLOSED_STATUSES.has(item.status) ? 2 : 1;
 
 // Nomes curtos dos núcleos para telas estreitas.
@@ -86,9 +87,10 @@ function normalize(raw) {
     id: raw.id,
     title: raw.t,
     org: raw.o || "",
-    status: OPEN_STATUSES.has(raw.s) || CLOSED_STATUSES.has(raw.s) ? raw.s : NO_STATUS,
-    origin: OPEN_STATUSES.has(raw.s) || CLOSED_STATUSES.has(raw.s) ? "" : (raw.s || ""),   // tipo de origem
-    deadline: /^\d{4}-\d{2}-\d{2}$/.test(raw.pz || "") ? raw.pz : "",
+    status: OPEN_STATUSES.has(raw.situacao) || CLOSED_STATUSES.has(raw.situacao) ? raw.situacao : NO_STATUS,
+    origin: raw.origem || "",   // tipo de origem
+    deadline: ISO_DATE.test(raw.prazo || "") ? raw.prazo : "",
+    verifiedAt: ISO_DATE.test(raw.verificado_em || "") ? raw.verificado_em : "",
     macro: raw.m || "Sem macroárea",
     theme: raw.g || "",
     adherence: raw.a || "",
@@ -449,7 +451,7 @@ function detailHtml(item) {
   return `<div class="detail"><button id="back">← Voltar à lista</button>
     <h2>${escapeHtml(item.title)}</h2>
     <dl>${field("Código", item.id)}${field("Quem colocou", item.org)}${field("Situação", item.status)}${item.origin ? field("Tipo de origem", item.origin) : ""}
-    ${field("Data da fonte", item.date)}${item.deadline ? field("Prazo", deadlineText(item)) : ""}${field("Macroárea", item.macro)}${field("Tema", item.theme)}
+    ${field("Data da fonte", item.date)}${item.deadline ? field("Prazo", deadlineText(item)) : ""}${item.verifiedAt ? field("Verificado em", formatDate(item.verifiedAt)) : ""}${field("Macroárea", item.macro)}${field("Tema", item.theme)}
     ${field("Aderência", item.adherence)}${item.ds.length ? field("Fichas DS", item.ds.join(", ")) : ""}</dl>
     ${item.link
       ? `<p><a href="${escapeHtml(item.link)}" target="_blank" rel="noopener noreferrer">Abrir a fonte original</a></p>`

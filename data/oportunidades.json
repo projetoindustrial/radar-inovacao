@@ -26,7 +26,11 @@
       ],
       "links": [
         {
-          "label": "Fonte oficial e condições",
+          "label": "Chamada oficial Embrapii",
+          "url": "https://embrapii.org.br/chamadas-publicas/chamada-interna-no-03-para-projetos-de-alto-impacto-em-descarbonizacao-do-setor-de-aco-e-cimento-giz/"
+        },
+        {
+          "label": "Resumo oficial do MDIC",
           "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/2026/novembro/chamada-publica-destina-ate-r-81-mi-a-projetos-de-descarbonizacao-dos-setores-de-aco-e-cimento"
         }
       ],
@@ -79,14 +83,14 @@
       "status": "closed",
       "statusLabel": "Edição 2026 realizada",
       "title": "Grand Prix de Inovação SENAI",
-      "amountLabel": "Troféus + medalhas",
+      "amountLabel": "Troféus, medalhas + prêmio surpresa",
       "amountValueBRL": null,
       "includeInHeadlineTotal": false,
-      "amountNote": "Não foi identificada premiação em dinheiro no anúncio consultado.",
+      "amountNote": "Prêmio surpresa para o 1º lugar de cada temática, oferecido pela indústria parceira; sem valor monetário divulgado.",
       "summary": "Competição educacional orientada a problemas reais da indústria, com reconhecimento para equipes participantes.",
       "deadline": null,
       "deadlineLabel": "Edição de 2026 encerrada",
-      "eligibility": "Participantes conforme regulamento da edição.",
+      "eligibility": "Estudantes a partir de 15 anos, regularmente matriculados; equipes de 4 a 5 estudantes, conforme regras da edição 2026.",
       "institutions": "SENAI",
       "relatedChallenges": [
         "P-075"
@@ -97,8 +101,12 @@
       ],
       "links": [
         {
-          "label": "Portal da Indústria",
-          "url": "https://www.portaldaindustria.com.br/"
+          "label": "Página oficial do Grand Prix SENAI 2026",
+          "url": "https://senai.portaldaindustria.com.br/gp-senai-de-inovacao"
+        },
+        {
+          "label": "Notícia oficial sobre a edição 2026",
+          "url": "https://noticias.portaldaindustria.com.br/noticias/educacao/quer-criar-solucoes-para-a-industria-senai-abre-inscricoes-para-o-grand-prix-de-inovacao-2026/"
         }
       ],
       "verifiedAt": "2026-12-05",

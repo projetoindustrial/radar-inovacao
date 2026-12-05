@@ -60,3 +60,23 @@ Novos registros adicionados:
 - Prêmio ANP de Inovação Tecnológica: reconhecimento honorífico, sem repasse financeiro. Os mais de R$ 675 milhões citados correspondem ao valor dos investimentos dos projetos inscritos, não ao prêmio.
 
 Atenção: status "historical" pode incluir chamadas com etapas posteriores ainda em curso para proponentes previamente habilitados. A descrição do prazo deve deixar claro se a etapa é de nova submissão, recurso ou proposta completa restrita a selecionados.
+
+
+## Terceira rodada — Petrobras, ANP e CNPq (05/12/2026)
+
+Foram incluídos sete registros:
+- OP-016 Petrobras — Sistema de Estabilização e Rotação de Cargas Suspensas: pré-propostas até 10/12/2026; automação, sensores, controle e segurança de içamento. Valor não divulgado.
+- OP-017 Petrobras — Manufatura Aditiva Metálica para Peças Críticas: pré-propostas até 17/12/2026; ciclo digital e industrial de fornecimento para ativos offshore e industriais. Valor não divulgado.
+- OP-018 Petrobras — CTPP: limpeza de dutos submarinos com PIG propelido por flexitubo: pré-propostas até 18/12/2026; desenvolvimento até protótipo e teste em ambiente real. Valor não divulgado.
+- OP-019 Petrobras — Remoção offshore de Bend Stiffener: pré-propostas até 17/12/2026; ferramentas de remoção rápida e de menor custo. Valor não divulgado.
+- OP-020 Petrobras — Prevenção de quedas de IBC e FIBC: pré-propostas até 23/12/2026; dispositivos e sistemas de içamento e contenção. Valor não divulgado.
+- OP-021 Petrobras — Radar de Soluções, Ciclo 4: captação de soluções de startups com componente de PD&I e aderência aos portfólios tecnológicos; prazo indicado 31/12/2026. Não é orçamento garantido.
+- OP-022 CNPq/Petrobras — Projeto InspirAÇÃO: R$ 30,24 milhões globais para bolsas ATP-B; inscrições até 08/12/2026; público-alvo ICTs e IES. Não é verba de custeio ou capital para projetos industriais.
+
+Regras editoriais específicas:
+- O tipo "partner" também abrange desafios tecnológicos corporativos e mecanismos de conexão/teste, não apenas cooperação formal.
+- Não atribuir valor financeiro a desafios Petrobras quando a fonte não informa orçamento. Usar "valor não divulgado" e deixar amountValueBRL nulo.
+- Distinguir aquisição de solução (teste em ambiente real e possível contratação posterior) de cooperação tecnológica (desenvolvimento conjunto com ICT/empresa).
+- O Radar de Soluções da Petrobras é prospecção/conexão com portfólios de PD&I, não chamada com verba garantida.
+- O Projeto InspirAÇÃO tem orçamento de R$ 30,24 milhões exclusivamente para bolsas ATP-B; não classificar como subvenção para desenvolvimento de tecnologia.
+- A cláusula de PD&I da ANP representa um canal estrutural de investimento: contratos podem exigir 1% ou 0,5% da receita bruta conforme modalidade. O Relatório de Gestão da ANP 2025 reportou R$ 3,4 bilhões de obrigação apurada até setembro de 2025 e mais de R$ 8 bilhões associados a 774 projetos iniciados em 2025. Esses valores são contexto do ecossistema, não novas chamadas nem recursos livres a somar ao indicador da vitrine. Fontes: https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/pesquisa-desenvolvimento-inovacao/investimentos-em-pd-i e https://www.gov.br/anp/pt-br/acesso-a-informacao/transparencia/rg/relatorio-gestao-2025.pdf

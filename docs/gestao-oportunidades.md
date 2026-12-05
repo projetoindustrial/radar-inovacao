@@ -48,3 +48,15 @@ O catálogo foi ampliado com:
 - Prêmio Sebrae Startups — premiações de R$ 10 mil, R$ 40 mil e R$ 250 mil por etapa; edição 2026 concluída.
 
 Não interpretar valores máximos de projeto, orçamentos totais de chamadas, crédito reembolsável e premiações individuais como se fossem a mesma modalidade de recurso. O registro de R$ 3,3 bilhões é um guarda-chuva que contém chamadas temáticas e não deve ser adicionado aos respectivos subtotais.
+
+
+## Segunda rodada — dezembro de 2026
+
+Novos registros adicionados:
+- FAPERJ Centelha RJ III: R$ 8.158.260 de subvenção global para até 47 projetos, com teto de R$ 128 mil por projeto e bolsas CNPq de R$ 45.580 por projeto. Seleção em andamento; sem novas inscrições.
+- Mover/Fundep — Mobilidade Veicular Inteligente: até R$ 15 milhões na chamada, com projetos de R$ 4–5 milhões. Pré-propostas encerradas; recursos da primeira etapa até 16/12/2026 e propostas completas apenas para selecionados.
+- FAPESP PIPE Indústria do Futuro: R$ 25 milhões globais e até R$ 500 mil por projeto. Pré-propostas encerradas; propostas completas até 09/12/2026 apenas para enquadrados.
+- BNDES Mais Inovação: R$ 10 bilhões em crédito reembolsável, sendo R$ 7 bilhões para Indústria 4.0 e R$ 3 bilhões para bens de capital verde. Não somar ao total de subvenção. A aprovação de pleitos com recursos TR deve ocorrer até 31/12/2026, sujeita à disponibilidade.
+- Prêmio ANP de Inovação Tecnológica: reconhecimento honorífico, sem repasse financeiro. Os mais de R$ 675 milhões citados correspondem ao valor dos investimentos dos projetos inscritos, não ao prêmio.
+
+Atenção: status "historical" pode incluir chamadas com etapas posteriores ainda em curso para proponentes previamente habilitados. A descrição do prazo deve deixar claro se a etapa é de nova submissão, recurso ou proposta completa restrita a selecionados.

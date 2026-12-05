@@ -16,8 +16,9 @@
 
 // ---------- Constantes ----------
 
-const PALETTE = ["#6fa8dc", "#e0a96d", "#7fc8a9", "#c58fd0", "#e07f7f", "#8fb7e8",
-                 "#d9c36b", "#79c2c9", "#b39ddb", "#a3c46d", "#e59db8", "#8c99a6"];
+// 12 cores distintas para as macroáreas; "Outros setores" usa sempre o cinza (FALLBACK_COLOR).
+const PALETTE = ["#6fa8dc", "#e0a96d", "#7fc8a9", "#c58fd0", "#e07f7f", "#d9c36b",
+                 "#79c2c9", "#a3c46d", "#e59db8", "#8e8fe0", "#c7926b", "#a0b4d6"];
 const FALLBACK_COLOR = "#8c99a6";
 const CLOSED_STATUSES = new Set(["Encerrada", "Resolvido"]); // desenhados como anel vazado
 const OPEN_STATUSES = new Set(["Aberto", "Em andamento"]);   // desenhados como ponto cheio
@@ -160,10 +161,11 @@ const clusterRadius = count => 22 + 8.5 * Math.sqrt(count);
 function buildHubs() {
   const names = valuesByFrequency("macro");
   names.sort((a, b) => /Outros/.test(a) - /Outros/.test(b));   // "Outros setores" por último
-  hubs = names.map((name, index) => ({
+  let nextColor = 0;
+  hubs = names.map(name => ({
     name,
     count: items.filter(item => item.macro === name).length,
-    color: PALETTE[index % PALETTE.length],
+    color: /Outros/.test(name) ? FALLBACK_COLOR : PALETTE[nextColor++ % PALETTE.length],
   }));
 }
 

@@ -101,6 +101,7 @@ function normalize(raw) {
     related: raw.p || [],
     relationTypes: raw.pt || {},   // só os tipos diferentes de "similar"
     ds: raw.ds || [],
+    needsCheck: raw.confirmar === true,   // sem fonte pública para checar
   };
 }
 
@@ -214,7 +215,7 @@ function matchesFilters(item, ignore = "") {   // ignore="macro": usado pelas ba
   return (ignore === "macro" || !filters.macro || item.macro === filters.macro)
     && (!filters.adherence || item.adherence === filters.adherence)
     && (!filters.status || item.status === filters.status || item.origin === filters.status)
-    && (!text || [item.title, item.org, item.id, item.theme].join(" ").toLowerCase().includes(text));
+    && (!text || [item.title, item.org, item.id, item.theme, item.needsCheck ? "a confirmar" : ""].join(" ").toLowerCase().includes(text));
 }
 
 function applyFilters() {
@@ -447,7 +448,7 @@ function rowHtml(item) {
   return `<button class="row${item.id === selectedId ? " selected" : ""}" data-id="${escapeHtml(item.id)}">
     <b>${escapeHtml(item.title)}</b>
     <div class="meta"><span><i class="dot" style="background:${color}"></i>${escapeHtml(item.macro)}</span>
-    <span>${escapeHtml(item.origin || item.status)}</span><span>${escapeHtml(item.id)}</span></div></button>`;
+    <span>${escapeHtml(item.origin || item.status)}</span>${item.needsCheck ? '<span class="tag-check">a confirmar</span>' : ""}<span>${escapeHtml(item.id)}</span></div></button>`;
 }
 
 // Relações do item, agrupadas pelo rótulo que descreve o vínculo. "similar" e "complementa" valem nos
@@ -481,7 +482,7 @@ function detailHtml(item) {
   const field = (label, value) => `<dt>${label}</dt><dd>${escapeHtml(value || "—")}</dd>`;
   return `<div class="detail"><button id="back">← Voltar à lista</button>
     <h2>${escapeHtml(item.title)}</h2>
-    <dl>${field("Código", item.id)}${field("Quem colocou", item.org)}${field("Situação", item.status)}${item.origin ? field("Tipo de origem", item.origin) : ""}
+    <dl>${field("Código", item.id)}${field("Quem colocou", item.org)}${field("Situação", item.status)}${item.origin ? field("Tipo de origem", item.origin) : ""}${item.needsCheck ? field("Verificação", "A confirmar: ideia dos documentos-base próprios, sem fonte pública para verificar") : ""}
     ${field("Data da fonte", item.date)}${item.deadline ? field("Prazo", deadlineText(item)) : ""}${item.verifiedAt ? field("Verificado em", formatDate(item.verifiedAt)) : ""}${field("Macroárea", item.macro)}${field("Tema", item.theme)}
     ${field("Aderência", item.adherence)}${item.ds.length ? field("Fichas DS", item.ds.join(", ")) : ""}</dl>
     ${item.link

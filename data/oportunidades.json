@@ -145,6 +145,222 @@
       ],
       "verifiedAt": "2026-12-05",
       "featured": true
+    },
+    {
+      "id": "OP-005",
+      "type": [
+        "funding"
+      ],
+      "status": "historical",
+      "statusLabel": "Carteira anunciada em 2026 — 13 chamadas",
+      "title": "Finep Mais Inovação Brasil — carteira de subvenção da Rodada 2",
+      "amountLabel": "R$ 3,3 bilhões",
+      "amountValueBRL": 3300000000,
+      "includeInHeadlineTotal": false,
+      "amountNote": "Carteira agregada de 13 chamadas públicas, não uma chamada única. Não somar novamente com chamadas temáticas que a compõem.",
+      "summary": "Pacote de recursos não reembolsáveis para projetos de empresas em parceria com ICTs, organizado em prioridades da Nova Indústria Brasil, desafios tecnológicos e chamadas transversais.",
+      "deadline": null,
+      "deadlineLabel": "Prazos variam por chamada; consultar cada edital",
+      "eligibility": "Empresas brasileiras e ICTs, conforme a chamada temática e seu regulamento.",
+      "institutions": "MCTI + Finep + FNDCT",
+      "relatedChallenges": [],
+      "relatedThemes": [
+        "Transição energética",
+        "Economia circular",
+        "Transformação mineral",
+        "Tecnologias digitais",
+        "Mobilidade",
+        "Agroindústria",
+        "Saúde",
+        "Semicondutores"
+      ],
+      "links": [
+        {
+          "label": "Anúncio oficial do pacote",
+          "url": "https://www.finep.gov.br/w/7099-mcti-e-finep-anunciam-r-3-3-bi-em-recursos-nao-reembolsaveis-para-impulsionar-projetos-da-nova-industria-brasil"
+        },
+        {
+          "label": "Distribuição dos recursos por tema (apresentação Finep)",
+          "url": "https://www.finep.gov.br/documents/20117/206285/26_02_2026_Transformacao_Mineral_Apresentacao.pdf/bdc45ab2-7f4a-b35e-8eef-b5bcfac50634"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "featured": true
+    },
+    {
+      "id": "OP-006",
+      "type": [
+        "funding"
+      ],
+      "status": "open",
+      "statusLabel": "Inscrições até 30/04/2027",
+      "title": "Finep COOPERAMAIS Brasil Tecnologias — Empresas",
+      "amountLabel": "R$ 120 milhões",
+      "amountValueBRL": 120000000,
+      "includeInHeadlineTotal": true,
+      "amountNote": "Orçamento total da chamada de subvenção econômica; não é valor por empresa ou projeto.",
+      "summary": "Apoio ao desenvolvimento de produtos e processos inovadores na agroindústria, com foco em segurança alimentar e cooperação entre empresas e cooperativas da agricultura familiar.",
+      "deadline": "2027-04-30",
+      "deadlineLabel": "30/04/2027 às 17h",
+      "eligibility": "Empresas em parceria com cooperativas cadastradas no CAF, com no mínimo 70% de agricultores familiares associados, conforme edital.",
+      "institutions": "MCTI + Finep + FNDCT",
+      "relatedChallenges": [],
+      "relatedThemes": [
+        "Agroindústria",
+        "Biotecnologia",
+        "Processos industriais",
+        "Economia circular"
+      ],
+      "links": [
+        {
+          "label": "Edital e inscrição na Finep",
+          "url": "https://www.finep.gov.br/l/1060720"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "featured": true
+    },
+    {
+      "id": "OP-007",
+      "type": [
+        "funding"
+      ],
+      "status": "open",
+      "statusLabel": "Linha de crédito disponível — fluxo contínuo",
+      "title": "Finep Inovacred 4.0",
+      "amountLabel": "Projetos de até R$ 30 milhões",
+      "amountValueBRL": 30000000,
+      "includeInHeadlineTotal": false,
+      "amountNote": "Limite de valor do projeto/PEI informado pela Finep. É financiamento reembolsável, não subvenção nem prêmio.",
+      "summary": "Financiamento para implantação de soluções de digitalização e tecnologias habilitadoras da Indústria 4.0 em linhas de produção.",
+      "deadline": null,
+      "deadlineLabel": "Fluxo contínuo via agentes financeiros credenciados",
+      "eligibility": "Empresas brasileiras; condições e enquadramento dependem do porte, agente financeiro e projeto.",
+      "institutions": "Finep + agentes financeiros credenciados",
+      "relatedChallenges": [],
+      "relatedThemes": [
+        "Indústria 4.0",
+        "Automação",
+        "Digitalização industrial",
+        "Inteligência artificial"
+      ],
+      "links": [
+        {
+          "label": "Catálogo oficial de oportunidades Finep",
+          "url": "https://www.finep.gov.br/oportunidades"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "featured": true
+    },
+    {
+      "id": "OP-008",
+      "type": [
+        "funding"
+      ],
+      "status": "historical",
+      "statusLabel": "Inscrições encerradas — 2026",
+      "title": "Finep Mais Inovação Brasil — Tecnologias Digitais",
+      "amountLabel": "R$ 300 milhões",
+      "amountValueBRL": 300000000,
+      "includeInHeadlineTotal": false,
+      "amountNote": "Orçamento total da chamada de subvenção; inscrições encerradas em 14/10/2026.",
+      "summary": "Subvenção econômica para desenvolvimento de produtos e processos inovadores em tecnologias digitais, com integração entre empresas e ICTs.",
+      "deadline": "2026-10-14",
+      "deadlineLabel": "14/10/2026 às 17h — encerrado",
+      "eligibility": "Empresas brasileiras, observados os requisitos e contrapartidas do regulamento.",
+      "institutions": "MCTI + Finep + FNDCT",
+      "relatedChallenges": [],
+      "relatedThemes": [
+        "Tecnologias digitais",
+        "IA",
+        "Automação",
+        "Indústria 4.0"
+      ],
+      "links": [
+        {
+          "label": "Página oficial da chamada e documentos",
+          "url": "https://www.finep.gov.br/l/755485"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "featured": true
+    },
+    {
+      "id": "OP-009",
+      "type": [
+        "award"
+      ],
+      "status": "historical",
+      "statusLabel": "Premiação 2026 concluída",
+      "title": "Prêmio Mulheres Inovadoras — Finep, 7ª edição",
+      "amountLabel": "R$ 120 mil por startup vencedora",
+      "amountValueBRL": 120000,
+      "includeInHeadlineTotal": false,
+      "amountNote": "Premiação individual divulgada pela Finep para as dez startups vencedoras; não somar como orçamento de edital.",
+      "summary": "Programa de aceleração e reconhecimento para startups lideradas por mulheres, com temas que incluem Nova Indústria Brasil, energia renovável, bioeconomia, resíduos, biotecnologia, IA e nanotecnologia.",
+      "deadline": "2026-05-11",
+      "deadlineLabel": "Inscrições encerradas em 11/05/2026; vencedoras anunciadas em 25/11/2026",
+      "eligibility": "Startups lideradas por mulheres, conforme critérios de estágio, equipe e elegibilidade do edital.",
+      "institutions": "Finep + MCTI",
+      "relatedChallenges": [],
+      "relatedThemes": [
+        "Nova Indústria Brasil",
+        "Energia",
+        "Biotecnologia",
+        "Resíduos",
+        "Nanotecnologia"
+      ],
+      "links": [
+        {
+          "label": "Resultado e premiação das vencedoras",
+          "url": "https://www.finep.gov.br/w/finep-e-mcti-premiam-as-vencedoras-da-7%C2%AA-edicao-do-mulheres-inovadoras"
+        },
+        {
+          "label": "Página oficial do programa e regras",
+          "url": "https://www.finep.gov.br/l/755727"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "featured": true
+    },
+    {
+      "id": "OP-010",
+      "type": [
+        "award"
+      ],
+      "status": "historical",
+      "statusLabel": "Premiação 2026 concluída",
+      "title": "Prêmio Sebrae Startups 2026 — Neoindustrialização e Produtividade Industrial",
+      "amountLabel": "Até R$ 250 mil para a campeã nacional",
+      "amountValueBRL": 250000,
+      "includeInHeadlineTotal": false,
+      "amountNote": "Premiações por etapa: R$ 10 mil para Top 30; R$ 40 mil para cada campeã de categoria; R$ 250 mil para a campeã nacional. Não somar os níveis como se fossem pagos à mesma startup.",
+      "summary": "Competição nacional de startups com categoria específica para neoindustrialização e produtividade industrial, incluindo automação, robótica, Indústria 4.0 e soluções industriais.",
+      "deadline": "2026-05-09",
+      "deadlineLabel": "Inscrições encerradas em maio; final realizada em agosto de 2026",
+      "eligibility": "Startups com CNPJ ativo, receita anual de até R$ 4,8 milhões e demais condições do regulamento.",
+      "institutions": "Sebrae",
+      "relatedChallenges": [],
+      "relatedThemes": [
+        "Neoindustrialização",
+        "Produtividade industrial",
+        "Robótica",
+        "Indústria 4.0",
+        "Cleantech"
+      ],
+      "links": [
+        {
+          "label": "Página oficial e premiações por etapa",
+          "url": "https://programas.sebraestartups.com.br/in/premiosebraestartups2026"
+        },
+        {
+          "label": "Notícia do Sebrae sobre o prêmio",
+          "url": "https://agenciasebrae.com.br/inovacao-e-tecnologia/premio-sebrae-startups-2026-abre-inscricoes-campea-nacional-recebera-r-250-mil/"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "featured": true
     }
   ]
 }

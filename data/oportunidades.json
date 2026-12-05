@@ -1022,6 +1022,200 @@
       ],
       "verifiedAt": "2026-12-05",
       "featured": true
+    },
+    {
+      "id": "OP-026",
+      "type": [
+        "funding"
+      ],
+      "status": "upcoming",
+      "statusLabel": "Regulamentado em 02/12/2026 — vigência a partir de 01/01/2027; edital da modalidade investimento ainda não localizado",
+      "title": "Presiq — Programa Especial de Sustentabilidade da Indústria Química",
+      "amountLabel": "Até R$ 3 bilhões por ano em créditos financeiros — teto de R$ 50 milhões por ano por projeto (modalidade investimento)",
+      "amountValueBRL": null,
+      "includeInHeadlineTotal": false,
+      "amountNote": "Crédito financeiro usado por compensação ou ressarcimento, não subvenção nem prêmio. Na modalidade investimento o crédito fica limitado ao valor efetivamente investido e pode ser aprovado por até dois anos para o mesmo projeto (até R$ 50 milhões em cada ano). Não somar ao indicador de subvenção.",
+      "summary": "Programa federal de créditos financeiros para empresas da indústria química com compromissos de sustentabilidade, inovação e manutenção de empregos. Tem duas modalidades: industrial e investimento (ampliação ou modernização da capacidade instalada, com projetos selecionados por edital do MDIC).",
+      "deadline": null,
+      "deadlineLabel": "Vigência de 01/01/2027 a 31/12/2031. Habilitação em duas etapas (pré-habilitação no MDIC e habilitação na Receita Federal). Edital de seleção de projetos de investimento: aguardando publicação",
+      "eligibility": "Empresas da indústria química tributadas pelo lucro real, com situação regular nos tributos federais, quadro de empregados igual ou superior ao de 01/01/2025, medidas ligadas a pelo menos três diretrizes da lei e investimento em P&D&I comprovado (parceria com ICT, centro de P&D próprio, fundo de inovação ou gasto próprio). Contrapartida: no mínimo 8% (industrial) ou 10% (investimento) dos créditos usufruídos aplicados em P&D.",
+      "institutions": "MDIC + Receita Federal",
+      "relatedChallenges": [],
+      "relatedThemes": [
+        "Descarbonização",
+        "Resíduos e circularidade",
+        "Hidrogênio e biomassa",
+        "Polímeros e materiais",
+        "Modernização de plantas"
+      ],
+      "links": [
+        {
+          "label": "Decreto nº 13.196/2026 (regulamentação)",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D13196.htm"
+        },
+        {
+          "label": "Lei nº 15.294/2025 (instituição do Presiq)",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15294.htm"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "featured": true
+    },
+    {
+      "id": "OP-027",
+      "type": [
+        "funding"
+      ],
+      "status": "upcoming",
+      "statusLabel": "Regulamentado pelo Decreto nº 13.096/2026 — procedimento concorrencial do PHBC em estruturação",
+      "title": "PHBC — Programa de Desenvolvimento do Hidrogênio de Baixa Emissão de Carbono",
+      "amountLabel": "Teto de R$ 18,3 bilhões em créditos fiscais, de 2030 a 2034",
+      "amountValueBRL": null,
+      "includeInHeadlineTotal": false,
+      "amountNote": "Crédito fiscal (CSLL) concedido sobre a comercialização de hidrogênio de baixa emissão e derivados produzidos no Brasil; não é subvenção nem recurso para a fase de desenvolvimento. O teto é do programa, não valor garantido por projeto. A concessão depende de projeto vencedor, certificação do hidrogênio e produção efetiva.",
+      "summary": "Programa que distribui créditos fiscais por procedimento concorrencial conduzido pelo Ministério da Fazenda, com critério de menor valor de crédito por unidade produzida e preferência para empreendimentos em que o hidrogênio é usado no próprio processo industrial.",
+      "deadline": null,
+      "deadlineLabel": "Sem prazo de inscrição divulgado; aguardando o primeiro procedimento concorrencial do Ministério da Fazenda",
+      "eligibility": "Projetos de produção de hidrogênio de baixa emissão de carbono e derivados que cumpram certificação (SBCH2), contrapartidas de sustentabilidade, conteúdo nacional e P&D&I, conforme o decreto e o procedimento a ser publicado.",
+      "institutions": "Ministério da Fazenda + MME",
+      "relatedChallenges": [],
+      "relatedThemes": [
+        "Hidrogênio de baixa emissão",
+        "Amônia",
+        "Descarbonização",
+        "Uso cativo de hidrogênio na indústria"
+      ],
+      "links": [
+        {
+          "label": "Decreto nº 13.096/2026",
+          "url": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13096.htm"
+        },
+        {
+          "label": "Lei nº 14.990/2024 (instituição do PHBC)",
+          "url": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14990.htm"
+        },
+        {
+          "label": "Agência Gov: regulamentação e disputa pelos créditos",
+          "url": "https://agenciagov.ebc.com.br/noticias/202609/decreto-do-hidrogenio-e-publicado-e-marca-nova-etapa-em-regulamentacao"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "featured": true
+    },
+    {
+      "id": "OP-028",
+      "type": [
+        "funding",
+        "partner"
+      ],
+      "status": "historical",
+      "statusLabel": "Envio de propostas encerrado em 21/09/2026 — resultado final previsto até 30/12/2026",
+      "title": "Finep + Petrobras — Desafio Tecnológico: Eletrolisador Nacional de porte industrial",
+      "amountLabel": "R$ 150 milhões (R$ 75 milhões Finep/FNDCT + R$ 75 milhões Petrobras)",
+      "amountValueBRL": 150000000,
+      "includeInHeadlineTotal": false,
+      "amountNote": "Recursos não reembolsáveis, com propostas entre R$ 50 milhões e R$ 150 milhões e contrapartida mínima de 25%. Este valor já está contido na carteira de R$ 3,3 bilhões do Mais Inovação (OP-005); não somar.",
+      "summary": "Desenvolvimento de eletrolisador nacional para centrais de centenas de megawatts, com pureza mínima de 97%, disponibilidade operacional de pelo menos 95% e custo nivelado do hidrogênio competitivo. Aceita as rotas alcalina, PEM e óxido sólido. Exige no mínimo 50% de conteúdo nacional; a Petrobras poderá adquirir unidades.",
+      "deadline": "2026-09-21",
+      "deadlineLabel": "21/09/2026 — encerrado; habilitação divulgada até 05/10/2026 e mérito até 30/12/2026 (cronograma conforme a imprensa; conferir no portal da Finep)",
+      "eligibility": "Empresa proponente com receita operacional bruta mínima de R$ 60 milhões no ano anterior, duas coexecutoras e uma ICT; pelo menos 5% do orçamento não reembolsável destinado às ICTs; execução de até 48 meses.",
+      "institutions": "MCTI + Finep + FNDCT + Petrobras (verba de PD&I)",
+      "relatedChallenges": [],
+      "relatedThemes": [
+        "Hidrogênio de baixa emissão",
+        "Eletrólise",
+        "Descarbonização",
+        "Equipamentos nacionais"
+      ],
+      "links": [
+        {
+          "label": "Agência Gov: lançamento do edital",
+          "url": "https://agenciagov.ebc.com.br/noticias/202606/brasil-lanca-desafio-tecnologico-de-r-150-milhoes-para-construir-eletrolisador-e-produzir-hidrogenio-de-baixa-emissao-de-carbono"
+        },
+        {
+          "label": "Agência Brasil: Petrobras e Finep lançam edital",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-06/petrobras-e-finep-lancam-edital-para-desenvolvimento-de-eletrolisador"
+        },
+        {
+          "label": "Movimento Econômico: requisitos e cronograma",
+          "url": "https://movimentoeconomico.com.br/economia/combustivel/2026/06/16/petrobras-e-finep-abrem-edital-de-r-150-milhoes-para-eletrolisador-industrial/"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "featured": false
+    },
+    {
+      "id": "OP-029",
+      "type": [
+        "funding"
+      ],
+      "status": "historical",
+      "statusLabel": "Inscrições encerradas em 31/08/2026 — referência para próximas rodadas",
+      "title": "Finep Mais Inovação Brasil — Economia Circular e Cidades Sustentáveis",
+      "amountLabel": "R$ 150 milhões",
+      "amountValueBRL": 150000000,
+      "includeInHeadlineTotal": false,
+      "amountNote": "Orçamento total da chamada de subvenção: R$ 105 milhões em ampla concorrência e R$ 45 milhões para projetos nas regiões Norte, Nordeste e Centro-Oeste. Já está contido na carteira de R$ 3,3 bilhões do Mais Inovação (OP-005); não somar.",
+      "summary": "Subvenção econômica para projetos de empresas em parceria com ICTs nas linhas de economia circular, químicos de base renovável, água e esgoto, e moradia e espaços públicos sustentáveis.",
+      "deadline": "2026-08-31",
+      "deadlineLabel": "31/08/2026 — encerrado",
+      "eligibility": "Empresas brasileiras de qualquer porte em parceria com pelo menos uma ICT, observados requisitos e contrapartidas do regulamento.",
+      "institutions": "MCTI + Finep + FNDCT",
+      "relatedChallenges": [],
+      "relatedThemes": [
+        "Economia circular",
+        "Químicos de base renovável",
+        "Reciclagem",
+        "Bioeconomia"
+      ],
+      "links": [
+        {
+          "label": "Agência Gov: anúncio da rodada de R$ 3,3 bilhões",
+          "url": "https://agenciagov.ebc.com.br/noticias/202602/governo-do-brasil-anuncia-r-3-3-bi-para-projetos-alinhados-a-nova-industria-brasil"
+        },
+        {
+          "label": "Seu Dinheiro: prazo e divisão do orçamento",
+          "url": "https://www.seudinheiro.com/2026/seu-negocio/governo-disponibiliza-r-150-milhoes-para-empresas-de-todos-os-portes-realizarem-projetos-sustentaveis-como-receber-giov/"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "featured": false
+    },
+    {
+      "id": "OP-030",
+      "type": [
+        "partner"
+      ],
+      "status": "historical",
+      "statusLabel": "Chamada concluída — UFPR selecionada em jul/2026; centro disponível como parceiro ICT",
+      "title": "Embrapii — Centro de Competência em Hidrogênio de Baixa Emissão de Carbono (UFPR)",
+      "amountLabel": "R$ 60 milhões do FNDCT para o centro",
+      "amountValueBRL": 60000000,
+      "includeInHeadlineTotal": false,
+      "amountNote": "O valor financia a estruturação do centro de pesquisa por 48 meses; não é verba de subvenção para empresas. Interessa como ICT parceira em projetos de hidrogênio (produção, armazenamento, transporte, segurança e aplicações industriais).",
+      "summary": "Centro de Competência Embrapii credenciado pela Chamada nº 02/2025, sediado na UFPR, com linhas em produção de hidrogênio de baixa emissão a partir de fontes sustentáveis, armazenamento, transporte, segurança e aplicações em setores intensivos em carbono.",
+      "deadline": null,
+      "deadlineLabel": "Chamada de credenciamento concluída; contato com o centro para projetos em parceria",
+      "eligibility": "Empresas interessadas em projetos de PD&I em hidrogênio podem buscar o centro como ICT parceira, conforme o modelo operacional da Embrapii.",
+      "institutions": "Embrapii + MCTI + FNDCT + UFPR",
+      "relatedChallenges": [],
+      "relatedThemes": [
+        "Hidrogênio de baixa emissão",
+        "Parceria com ICT",
+        "Armazenamento e transporte de hidrogênio"
+      ],
+      "links": [
+        {
+          "label": "Chamada Embrapii nº 02/2025 (PDF oficial)",
+          "url": "https://embrapii.org.br/wp-content/uploads/2025/10/Chamada-Centro-Competencia-02_2025-Hidrogenio-de-Baixa-Emissao-de-Carbono-Rev00.pdf"
+        },
+        {
+          "label": "Embrapii e UFPR estruturam o centro",
+          "url": "https://cenarioenergia.com.br/2026/07/02/embrapii-e-ufpr-estruturam-centro-de-competencia-em-hidrogenio-com-aporte-de-r-60-milhoes/"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "featured": false
     }
   ]
 }

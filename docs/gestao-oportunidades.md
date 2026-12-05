@@ -104,3 +104,15 @@ Fontes oficiais: https://fapesp.br/18515 e https://www.gov.br/cnpq/pt-br/chamada
 Foi criada a matriz dinâmica em `data/matriz-conexoes.json` e a visualização `conexoes.html`, cruzando as 25 oportunidades cadastradas com os 273 desafios de `data.json`. O cruzamento registra correspondências diretas, aderências temáticas e referências históricas separadamente. IDs foram adicionados ao campo `relatedChallenges` das oportunidades mapeadas para manter interoperabilidade.
 
 **Cuidado editorial:** uma relação temática não comprova elegibilidade, aprovação, parceria ou equivalência de escopo. A referência histórica ao NAVE 1 não deve ser confundida com os 20 desafios da edição 2. A matriz deve ser revista quando os editais completos e novos desafios forem publicados.
+
+
+## Sexta rodada — pacotes por macroárea (05/12/2026)
+
+Foram incluídos cinco registros a partir dos pacotes de Emissões e descarbonização, Resíduos e circularidade, Hidrogênio e biomassa e Materiais avançados, depois de conferidos em fonte oficial ou de imprensa:
+- OP-026 Presiq: regulamentado pelo Decreto nº 13.196/2026 (assinado em 02/12/2026). Status `upcoming` porque a vigência começa em 01/01/2027 e o edital de seleção da modalidade investimento não foi localizado. Crédito financeiro (compensação ou ressarcimento), não subvenção; teto de R$ 50 milhões por ano por projeto, até dois anos; exige lucro real, pré-habilitação no MDIC e habilitação na Receita Federal. Não entra no indicador de volume.
+- OP-027 PHBC: teto de R$ 18,3 bilhões em créditos fiscais (CSLL) de 2030 a 2034, regulamentado pelo Decreto nº 13.096/2026. Status `upcoming`: o procedimento concorrencial do Ministério da Fazenda ainda está em estruturação. Não entra no indicador de volume.
+- OP-028 Eletrolisador Nacional (Finep + Petrobras, R$ 150 milhões): propostas encerradas em 21/09/2026; resultado final previsto até 30/12/2026. Já está contido na carteira de OP-005. O cronograma vem de cobertura de imprensa; conferir no portal da Finep.
+- OP-029 Finep Economia Circular e Cidades Sustentáveis (R$ 150 milhões): encerrada em 31/08/2026; já contida em OP-005.
+- OP-030 Centro de Competência Embrapii em Hidrogênio (UFPR): R$ 60 milhões do FNDCT para estruturar o centro, não para empresas; registrado como parceiro ICT.
+
+Os cinco registros ainda não têm desafios associados (`relatedChallenges` vazio) e não constam em `data/matriz-conexoes.json`; a associação deve ser validada por uma pessoa. Os intervalos de payback e ROI dos pacotes não foram publicados porque não trazem fonte primária.

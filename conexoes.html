@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Conexões entre oportunidades e desafios | Radar de Inovação</title>
+<style>
+:root{color-scheme:dark;--bg:#101719;--panel:#182326;--line:#314246;--text:#edf4f2;--muted:#aab9b6;--accent:#75c9ae;--blue:#8ebfe2;--gold:#dfc27a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,sans-serif}main{max-width:1120px;margin:auto;padding:28px 20px 64px}a{color:var(--accent)}header{margin-bottom:28px}h1{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.1;margin:.5rem 0}h2{font-size:1.2rem;margin:0 0 10px}.muted,small{color:var(--muted)}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0}.stat,.match{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:16px}.stat b{display:block;font-size:1.7rem}.filters{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.filters input,.filters select{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:9px;padding:11px;font:inherit}.filters input{flex:1;min-width:220px}.match{margin:12px 0}.match-head{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.pill{border:1px solid var(--line);border-radius:999px;padding:3px 9px;font-size:.78rem;color:var(--muted)}.pill.direct{color:var(--accent);border-color:#477f70}.pill.thematic{color:var(--blue);border-color:#456b83}.pill.historical_reference{color:var(--gold);border-color:#77693f}.challenge{padding:11px 0;border-top:1px solid var(--line)}.challenge:first-of-type{margin-top:12px}.challenge strong{display:block}.challenge small{display:block}.rationale{color:var(--muted);margin:10px 0 4px}.empty{padding:24px;text-align:center;color:var(--muted)}footer{margin-top:30px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}@media(max-width:650px){.stats{grid-template-columns:1fr 1fr}main{padding:20px 14px 48px}}
+</style></head><body><main>
+<header><a href="./oportunidades.html">← Voltar à vitrine de oportunidades</a><h1>Conexões entre oportunidades e desafios</h1><p class="muted">Triagem editorial das oportunidades cadastradas contra os desafios do Radar. Use as conexões como ponto de partida para avaliação técnica, não como garantia de elegibilidade ou financiamento.</p></header>
+<section class="stats"><div class="stat"><b id="op-count">—</b><span class="muted">oportunidades com conexões mapeadas</span></div><div class="stat"><b id="challenge-count">—</b><span class="muted">desafios analisados</span></div><div class="stat"><b id="link-count">—</b><span class="muted">relações registradas</span></div></section>
+<div class="filters"><input id="q" type="search" placeholder="Buscar oportunidade, desafio, tema ou ID"><select id="level"><option value="all">Todos os níveis de aderência</option><option value="direct">Correspondência direta</option><option value="thematic">Aderência temática</option><option value="historical_reference">Referência histórica</option></select></div>
+<div id="results" aria-live="polite"></div>
+<footer><p><b>Critérios:</b> correspondência direta exige identidade clara de escopo; aderência temática significa potencial de conexão que precisa de validação; referência histórica aponta desafios de edições anteriores e não equivale a uma chamada vigente.</p><p>Dados: <a href="./data/matriz-conexoes.json">matriz de conexões</a> · <a href="./data/oportunidades.json">oportunidades</a> · <a href="./data.json">desafios</a>.</p></footer>
+</main>
+<script>
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const names={direct:"Correspondência direta",thematic:"Aderência temática",historical_reference:"Referência histórica"};
+let matches=[];
+function render(){
+ const q=document.querySelector("#q").value.trim().toLocaleLowerCase("pt-BR");
+ const level=document.querySelector("#level").value;
+ const shown=matches.filter(m=>(level==="all"||m.level===level)&&(!q||[m.opportunityId,m.opportunityTitle,m.rationale,...m.challenges.flatMap(c=>[c.id,c.title,c.theme])].join(" ").toLocaleLowerCase("pt-BR").includes(q)));
+ document.querySelector("#results").innerHTML=shown.length?shown.map(m=>'<article class="match"><div class="match-head"><span class="pill '+m.level+'">'+names[m.level]+'</span><b>'+esc(m.opportunityId)+' · '+esc(m.opportunityTitle)+'</b></div><p class="rationale">'+esc(m.rationale)+'</p>'+m.challenges.map(c=>'<div class="challenge"><strong>'+esc(c.id)+' — '+esc(c.title)+'</strong><small>'+esc(c.theme)+(c.status?' · '+esc(c.status):'')+(c.origin?' · '+esc(c.origin):'')+'</small>'+(c.source?'<a href="'+esc(c.source)+'" target="_blank" rel="noopener">Fonte do desafio ↗</a>':'')+'</div>').join("")+'</article>').join(""):'<p class="empty">Nenhuma conexão corresponde à busca.</p>';
+}
+async function load(){
+ try{
+ const [mr,or,cr]=await Promise.all([fetch("./data/matriz-conexoes.json"),fetch("./data/oportunidades.json"),fetch("./data.json")]);
+ if(!mr.ok||!or.ok||!cr.ok)throw Error("Falha ao carregar dados");
+ const [matrix,opps,challenges]=await Promise.all([mr.json(),or.json(),cr.json()]);
+ const oppById=Object.fromEntries(opps.opportunities.map(o=>[o.id,o]));
+ const challengeById=Object.fromEntries(challenges.itens.map(c=>[c.id,c]));
+ matches=matrix.matches.map(m=>({...m,opportunityTitle:oppById[m.opportunityId]?.title||m.opportunityId,challenges:m.challenges.map(c=>({...c,...(challengeById[c.id]?{title:challengeById[c.id].t,theme:challengeById[c.id].m,status:challengeById[c.id].situacao,origin:challengeById[c.id].o,source:challengeById[c.id].l}: {})}))}));
+ document.querySelector("#op-count").textContent=matches.length;
+ document.querySelector("#challenge-count").textContent=matrix.counts.challenges;
+ document.querySelector("#link-count").textContent=matrix.counts.links;
+ render();
+ }catch(e){document.querySelector("#results").textContent="Não foi possível carregar a matriz de conexões. Atualize a página mais tarde."}
+}
+document.querySelector("#q").addEventListener("input",render);document.querySelector("#level").addEventListener("change",render);load();
+</script></body></html>

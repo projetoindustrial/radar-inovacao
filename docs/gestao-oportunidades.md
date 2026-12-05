@@ -11,7 +11,7 @@ A página `oportunidades.html` carrega os cartões a partir de `data/oportunidad
 ## Campos
 - `id`: identificador único.
 - `type`: `funding`, `award` e/ou `partner`.
-- `status`: `open`, `closed` ou `historical`.
+- `status`: `open`, `closed`, `historical` ou `upcoming` (anunciada/aprovada, mas ainda sem inscrições confirmadas).
 - `amountLabel`: valor ou descrição do reconhecimento.
 - `amountValueBRL`: valor numérico em reais ou `null`.
 - `includeInHeadlineTotal`: define se o montante entra no indicador agregado.

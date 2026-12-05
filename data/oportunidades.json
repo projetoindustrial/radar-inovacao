@@ -814,6 +814,52 @@
       ],
       "verifiedAt": "2026-12-05",
       "featured": true
+    },
+    {
+      "id": "OP-023",
+      "type": [
+        "partner"
+      ],
+      "status": "upcoming",
+      "statusLabel": "Edital aprovado pela ANP em 04/12/2026 — publicação e inscrições a confirmar",
+      "title": "ANP — NAVE 2ª edição: empreendedorismo e desafios tecnológicos do setor de energia",
+      "amountLabel": "Investimentos via cláusula de PD&I — orçamento da edição a confirmar",
+      "amountValueBRL": null,
+      "includeInHeadlineTotal": false,
+      "amountNote": "A ANP aprovou o edital em 04/12/2026, mas a notícia institucional consultada não informa orçamento da 2ª edição nem prazo de inscrição. Não confundir com os mais de R$ 30 milhões repassados na 1ª edição.",
+      "summary": "Programa que conecta empresas de energia, startups e ICTs a 20 desafios tecnológicos em quatro macrotemas: exploração, produção, refino e descomissionamento; gás natural e segurança energética; combustíveis de baixo carbono e descarbonização; confiabilidade, segurança operacional e proteção ambiental. A 2ª edição prevê projetos de até 24 meses, segmentação por maturidade tecnológica e prioridade classificatória regional.",
+      "deadline": null,
+      "deadlineLabel": "Aguardando publicação do edital completo e calendário de inscrições",
+      "eligibility": "Startups, empresas de energia e ICTs, conforme critérios de elegibilidade e maturidade tecnológica do edital completo. A notícia da ANP prevê segmentação de startups por maturidade.",
+      "institutions": "ANP + IBP (entidade gestora prevista)",
+      "relatedChallenges": [],
+      "relatedThemes": [
+        "Offshore e descomissionamento",
+        "Refino e processos",
+        "Gás natural",
+        "Armazenamento de energia",
+        "Combustíveis de baixo carbono",
+        "Descarbonização",
+        "Segurança operacional",
+        "Integridade de ativos",
+        "Proteção ambiental"
+      ],
+      "links": [
+        {
+          "label": "Notícia oficial da ANP sobre a 2ª edição",
+          "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/nave-anp-aprova-edital-da-2a-edicao-de-seu-programa-de-empreendedorismo"
+        },
+        {
+          "label": "Dados abertos da cláusula de PD&I",
+          "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/dados-abertos-pesquisa-e-desenvolvimento-e-inovacao-pd-i"
+        },
+        {
+          "label": "Painel de instituições credenciadas para PD&I",
+          "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/paineis-dinamicos-da-anp/paineis-dinamicos-sobre-exploracao-e-producao-de-petroleo-e-gas/painel-de-credenciamento"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "featured": true
     }
   ]
 }

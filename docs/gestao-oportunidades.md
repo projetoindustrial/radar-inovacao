@@ -89,3 +89,11 @@ Foi incluído OP-023 em status `upcoming`, sem prazo e sem valor numérico. A AN
 A página passou a distinguir `upcoming` de `open` e a exibir contador de programas em preparação. O contador de inscrições abertas considera somente oportunidades com status `open` e prazo ainda não vencido. Ver também `docs/matriz-conexao-nave-anp.md`.
 
 Fonte: https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/nave-anp-aprova-edital-da-2a-edicao-de-seu-programa-de-empreendedorismo
+
+
+## Quinta rodada — FAPESP PIPE e CNPq/CAPES MAI/DAI (05/12/2026)
+
+- OP-024 FAPESP PIPE Jornada Tecnológica, 2ª Rodada 2026: dotação global de R$ 50 milhões, teto de R$ 500 mil por projeto, pré-propostas até 26/01/2027 e propostas completas até 29/03/2027 somente para enquadradas. Subvenção não reembolsável para pequenas empresas paulistas; o montante global foi incluído no indicador de oportunidades em destaque.
+- OP-025 CNPq/CAPES MAI/DAI 2026: propostas até 11/12/2026 para pesquisas de mestrado e doutorado em parceria com empresas. Foi classificado como parceria/formação, sem valor numérico no indicador, pois os recursos são bolsas e não verba livre para a empresa.
+
+Fontes oficiais: https://fapesp.br/18515 e https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/chamada-publica-cnpq-N-30-2026

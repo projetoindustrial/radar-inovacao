@@ -6,7 +6,7 @@ Mapa interativo de problemas e desafios da indústria química e petroquímica: 
 - Funciona sem JavaScript: a lista completa já vem no HTML (indexável e legível por leitores de tela). Indicadores e grafo são complementos.
 - Abas: **Indicadores** (tela inicial no celular), **Grafo** (tela inicial no computador) e **Lista** (no computador a lista fica sempre ao lado).
 - Link direto por problema: https://projetoindustrial.github.io/radar-inovacao/#P-093
-- Dados: `data.json`, gerado a partir da Lista de Problemas rev8.7 por um script mantido no repositório privado de trabalho.
+- Dados: `data.json`, gerado a partir da Lista de Problemas (a revisão aparece no cabeçalho do site) por um script mantido no repositório privado de trabalho.
 - Sem dependências além da fonte IBM Plex Sans (Google Fonts). Sem rastreamento.
 
 ## Formato de cada item (`data.json`, versão 2)

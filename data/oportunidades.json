@@ -548,6 +548,272 @@
       ],
       "verifiedAt": "2026-12-05",
       "featured": true
+    },
+    {
+      "id": "OP-016",
+      "type": [
+        "partner"
+      ],
+      "status": "open",
+      "statusLabel": "Aberto — pré-propostas",
+      "title": "Petrobras — Sistema de Estabilização e Rotação de Cargas Suspensas",
+      "amountLabel": "Apoio a teste em ambiente real — valor não divulgado",
+      "amountValueBRL": null,
+      "includeInHeadlineTotal": false,
+      "amountNote": "A Petrobras descreve o mecanismo de apoio, mas não divulga o orçamento desta oportunidade. Não estimar valor.",
+      "summary": "Desenvolver sistema automatizado acoplado a guindaste, com sensores e algoritmos de controle para estabilizar cargas suspensas e permitir rotação remota de 360°, reduzindo intervenção manual e riscos operacionais.",
+      "deadline": "2026-12-10",
+      "deadlineLabel": "10/12/2026 — pré-propostas",
+      "eligibility": "Empresas, ICTs, startups e fornecedores de tecnologia, conforme requisitos do desafio.",
+      "institutions": "Petrobras — Conexões para Inovação, módulo Aquisição de Soluções",
+      "relatedChallenges": [],
+      "relatedThemes": [
+        "Automação",
+        "Sensores",
+        "Segurança operacional",
+        "Logística offshore"
+      ],
+      "links": [
+        {
+          "label": "Detalhes do desafio e prazo",
+          "url": "https://www.fomentabr.org/call/721"
+        },
+        {
+          "label": "Portal oficial Conexões para Inovação",
+          "url": "https://conexoes-inovacao.petrobras.com.br/"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "featured": true
+    },
+    {
+      "id": "OP-017",
+      "type": [
+        "partner"
+      ],
+      "status": "open",
+      "statusLabel": "Aberto — pré-propostas",
+      "title": "Petrobras — Manufatura Aditiva Metálica para Peças Críticas",
+      "amountLabel": "Oportunidade de validação e fornecimento — valor não divulgado",
+      "amountValueBRL": null,
+      "includeInHeadlineTotal": false,
+      "amountNote": "Não há orçamento público informado para o desafio. A solução precisa cobrir o ciclo digital e industrial completo, não apenas imprimir a peça.",
+      "summary": "Buscar soluções de manufatura aditiva metálica para suprimento de peças críticas em ativos offshore e industriais, incluindo qualificação, rastreabilidade e cadeia digital de fornecimento.",
+      "deadline": "2026-12-17",
+      "deadlineLabel": "17/12/2026 — pré-propostas",
+      "eligibility": "Empresas, startups e fornecedores de tecnologia com capacidade de fornecimento e qualificação de componentes críticos.",
+      "institutions": "Petrobras — Conexões para Inovação, módulo Aquisição de Soluções",
+      "relatedChallenges": [],
+      "relatedThemes": [
+        "Manufatura aditiva",
+        "Materiais avançados",
+        "Integridade de ativos",
+        "Digitalização industrial"
+      ],
+      "links": [
+        {
+          "label": "Detalhes do desafio e prazo",
+          "url": "https://www.fomentabr.org/call/726"
+        },
+        {
+          "label": "Portal oficial Conexões para Inovação",
+          "url": "https://conexoes-inovacao.petrobras.com.br/"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "featured": true
+    },
+    {
+      "id": "OP-018",
+      "type": [
+        "partner"
+      ],
+      "status": "open",
+      "statusLabel": "Aberto — pré-propostas",
+      "title": "Petrobras — CTPP: limpeza de dutos submarinos com PIG propelido por flexitubo",
+      "amountLabel": "Cooperação tecnológica — valor não divulgado",
+      "amountValueBRL": null,
+      "includeInHeadlineTotal": false,
+      "amountNote": "O desafio prevê desenvolvimento até protótipo, com testes em bancada e em ambiente real da Petrobras. Valor financeiro não publicado.",
+      "summary": "Desenvolver PIG vazado propelido pneumaticamente por nitrogênio ou por motor hidráulico alimentado via flexitubo para limpar dutos submarinos em descomissionamento, reduzindo dependência de sondas e custo operacional.",
+      "deadline": "2026-12-18",
+      "deadlineLabel": "18/12/2026 — pré-propostas",
+      "eligibility": "Empresas e ICTs aptas a desenvolver e testar protótipos para aplicação offshore.",
+      "institutions": "Petrobras — Conexões para Inovação, módulo Cooperações Tecnológicas",
+      "relatedChallenges": [],
+      "relatedThemes": [
+        "Dutos",
+        "Descomissionamento",
+        "Robótica",
+        "Equipamentos submarinos",
+        "Eficiência operacional"
+      ],
+      "links": [
+        {
+          "label": "Submissão no sistema SIGITEC",
+          "url": "https://sigitec-competitividade.petrobras.com.br/v2/public/opportunity/2223"
+        },
+        {
+          "label": "Detalhes do desafio",
+          "url": "https://www.fomentabr.org/call/438"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "featured": true
+    },
+    {
+      "id": "OP-019",
+      "type": [
+        "partner"
+      ],
+      "status": "open",
+      "statusLabel": "Aberto — pré-propostas",
+      "title": "Petrobras — Remoção offshore de Bend Stiffener em plataformas",
+      "amountLabel": "Aquisição de solução — valor não divulgado",
+      "amountValueBRL": null,
+      "includeInHeadlineTotal": false,
+      "amountNote": "A chamada não informa valor de contratação ou apoio. Escopo divulgado: ferramentas específicas para remoção rápida e de baixo custo.",
+      "summary": "Desenvolver ferramentas e métodos para remover Bend Stiffener em plataformas offshore com maior rapidez e menor custo, desafio de manutenção e intervenção em sistemas submarinos.",
+      "deadline": "2026-12-17",
+      "deadlineLabel": "17/12/2026 — pré-propostas",
+      "eligibility": "Empresas, startups e fornecedores de soluções tecnológicas, conforme regras da oportunidade.",
+      "institutions": "Petrobras — Conexões para Inovação, módulo Aquisição de Soluções",
+      "relatedChallenges": [],
+      "relatedThemes": [
+        "Equipamentos offshore",
+        "Manutenção",
+        "Integridade de ativos",
+        "Ferramentas especiais"
+      ],
+      "links": [
+        {
+          "label": "Detalhes do desafio e prazo",
+          "url": "https://www.fomentabr.org/call/727"
+        },
+        {
+          "label": "Portal oficial Conexões para Inovação",
+          "url": "https://conexoes-inovacao.petrobras.com.br/"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "featured": true
+    },
+    {
+      "id": "OP-020",
+      "type": [
+        "partner"
+      ],
+      "status": "open",
+      "statusLabel": "Aberto — pré-propostas",
+      "title": "Petrobras — Prevenção de quedas de IBC e FIBC",
+      "amountLabel": "Aquisição de solução — valor não divulgado",
+      "amountValueBRL": null,
+      "includeInHeadlineTotal": false,
+      "amountNote": "O desafio não informa orçamento ou valor por projeto. A solução deve melhorar içamento, contenção secundária e distribuição de esforços.",
+      "summary": "Soluções de dispositivos, sistemas ou interfaces de içamento para prevenir quedas de contentores IBC e FIBC, aumentar a segurança no manuseio e transporte e reduzir riscos de alta severidade.",
+      "deadline": "2026-12-23",
+      "deadlineLabel": "23/12/2026 — pré-propostas",
+      "eligibility": "Empresas, startups e fornecedores de tecnologia com soluções de movimentação de cargas e segurança industrial.",
+      "institutions": "Petrobras — Conexões para Inovação, módulo Aquisição de Soluções",
+      "relatedChallenges": [],
+      "relatedThemes": [
+        "Segurança de processo",
+        "Movimentação de materiais",
+        "Estruturas metálicas",
+        "Materiais de alta resistência"
+      ],
+      "links": [
+        {
+          "label": "Detalhes do desafio",
+          "url": "https://www.fomentabr.org/call/729"
+        },
+        {
+          "label": "Portal oficial Conexões para Inovação",
+          "url": "https://conexoes-inovacao.petrobras.com.br/"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "featured": true
+    },
+    {
+      "id": "OP-021",
+      "type": [
+        "partner"
+      ],
+      "status": "open",
+      "statusLabel": "Aberto — captação de soluções",
+      "title": "Petrobras — Radar de Soluções, Ciclo 4 (4º trimestre de 2026)",
+      "amountLabel": "Conexão com portfólios de PD&I — sem valor fixo divulgado",
+      "amountValueBRL": null,
+      "includeInHeadlineTotal": false,
+      "amountNote": "Não é edital com orçamento garantido. É mecanismo de prospecção e conexão de startups com portfólios de pesquisa e desenvolvimento da Petrobras.",
+      "summary": "Chamada contínua para startups e empresas apresentarem soluções que envolvam PD&I e possam se conectar aos portfólios tecnológicos da Petrobras. Produtos comerciais sem componente de pesquisa e desenvolvimento não se enquadram.",
+      "deadline": "2026-12-31",
+      "deadlineLabel": "31/12/2026 — prazo informado para o ciclo 4",
+      "eligibility": "Empresas e startups com solução que envolva PD&I e aderência aos portfólios tecnológicos da Petrobras.",
+      "institutions": "Petrobras — Conexões para Inovação, módulo Startups",
+      "relatedChallenges": [],
+      "relatedThemes": [
+        "Descarbonização",
+        "Sistemas de produção",
+        "Digitalização",
+        "Energia de baixo carbono",
+        "Integridade de ativos"
+      ],
+      "links": [
+        {
+          "label": "Formulário de manifestação de interesse",
+          "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=QWJvW1ea5EuOUB36cueaVytCJMYsKe5IoBMoOlBsklZURU5IWkFOTTJWQlQ1Rlk1ODhDUkpTSktSWi4u"
+        },
+        {
+          "label": "Página institucional do programa",
+          "url": "https://petrobras.com.br/inovacao-e-tecnologia/inovacao-aberta"
+        },
+        {
+          "label": "Detalhes do ciclo e critérios",
+          "url": "https://www.fomentabr.org/call/418"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "featured": true
+    },
+    {
+      "id": "OP-022",
+      "type": [
+        "funding"
+      ],
+      "status": "open",
+      "statusLabel": "Inscrições abertas",
+      "title": "CNPq/Petrobras — Projeto InspirAÇÃO",
+      "amountLabel": "R$ 30,24 milhões",
+      "amountValueBRL": 30240000,
+      "includeInHeadlineTotal": false,
+      "amountNote": "Orçamento global da chamada, destinado exclusivamente a bolsas ATP-B. Não é verba de custeio ou capital para desenvolvimento de produto.",
+      "summary": "Apoio a ICTs e instituições de ensino superior para ampliar a participação de jovens mulheres negras na indústria de energia, com bolsas de apoio técnico em extensão e atividades de ciência, energia, sustentabilidade e tecnologias sociais.",
+      "deadline": "2026-12-08",
+      "deadlineLabel": "08/12/2026",
+      "eligibility": "Instituições Científicas, Tecnológicas e de Inovação (ICTs) e Instituições de Ensino Superior (IES) elegíveis, com projetos articulados com escolas públicas em territórios priorizados.",
+      "institutions": "CNPq + Petrobras/Cenpes",
+      "relatedChallenges": [],
+      "relatedThemes": [
+        "Formação de talentos",
+        "Energia",
+        "Petróleo e gás",
+        "Sustentabilidade",
+        "Tecnologias sociais"
+      ],
+      "links": [
+        {
+          "label": "Chamada oficial CNPq",
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamada-publica-cnpq-N-31-2026"
+        },
+        {
+          "label": "FAQ oficial com orçamento e bolsas",
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/FAQ_chamada31_2026_2830387.pdf"
+        }
+      ],
+      "verifiedAt": "2026-12-05",
+      "featured": true
     }
   ]
 }

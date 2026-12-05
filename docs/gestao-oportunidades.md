@@ -97,3 +97,10 @@ Fonte: https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunic
 - OP-025 CNPq/CAPES MAI/DAI 2026: propostas até 11/12/2026 para pesquisas de mestrado e doutorado em parceria com empresas. Foi classificado como parceria/formação, sem valor numérico no indicador, pois os recursos são bolsas e não verba livre para a empresa.
 
 Fontes oficiais: https://fapesp.br/18515 e https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/chamada-publica-cnpq-N-30-2026
+
+
+## Matriz de conexões oportunidades–desafios (05/12/2026)
+
+Foi criada a matriz dinâmica em `data/matriz-conexoes.json` e a visualização `conexoes.html`, cruzando as 25 oportunidades cadastradas com os 273 desafios de `data.json`. O cruzamento registra correspondências diretas, aderências temáticas e referências históricas separadamente. IDs foram adicionados ao campo `relatedChallenges` das oportunidades mapeadas para manter interoperabilidade.
+
+**Cuidado editorial:** uma relação temática não comprova elegibilidade, aprovação, parceria ou equivalência de escopo. A referência histórica ao NAVE 1 não deve ser confundida com os 20 desafios da edição 2. A matriz deve ser revista quando os editais completos e novos desafios forem publicados.

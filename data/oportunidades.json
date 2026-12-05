@@ -19,7 +19,12 @@
       "deadlineLabel": "29/01/2027",
       "eligibility": "Siderúrgicas e cimenteiras com unidades industriais no Brasil ou projetos avançados para implantação de novas fábricas, em parceria com Unidade Embrapii, conforme regulamento.",
       "institutions": "Embrapii + GIZ/IKI, com parceria institucional do MDIC",
-      "relatedChallenges": [],
+      "relatedChallenges": [
+        "P-029",
+        "P-030",
+        "P-056",
+        "P-057"
+      ],
       "relatedThemes": [
         "Emissões e descarbonização",
         "Processos industriais"
@@ -237,7 +242,11 @@
       "deadlineLabel": "Fluxo contínuo via agentes financeiros credenciados",
       "eligibility": "Empresas brasileiras; condições e enquadramento dependem do porte, agente financeiro e projeto.",
       "institutions": "Finep + agentes financeiros credenciados",
-      "relatedChallenges": [],
+      "relatedChallenges": [
+        "P-005",
+        "P-103",
+        "P-268"
+      ],
       "relatedThemes": [
         "Indústria 4.0",
         "Automação",
@@ -489,7 +498,12 @@
       "deadlineLabel": "Atenção: aprovação de pleitos com recursos TR até 31/12/2026; consultar agente financeiro e disponibilidade",
       "eligibility": "Empresas e grupos econômicos elegíveis conforme subprograma, porte, finalidade, valor mínimo e regras do BNDES e agentes financeiros.",
       "institutions": "BNDES + FAT + Fundo Clima",
-      "relatedChallenges": [],
+      "relatedChallenges": [
+        "P-085",
+        "P-102",
+        "P-103",
+        "P-216"
+      ],
       "relatedThemes": [
         "Indústria 4.0",
         "Automação",
@@ -566,7 +580,9 @@
       "deadlineLabel": "10/12/2026 — pré-propostas",
       "eligibility": "Empresas, ICTs, startups e fornecedores de tecnologia, conforme requisitos do desafio.",
       "institutions": "Petrobras — Conexões para Inovação, módulo Aquisição de Soluções",
-      "relatedChallenges": [],
+      "relatedChallenges": [
+        "P-234"
+      ],
       "relatedThemes": [
         "Automação",
         "Sensores",
@@ -603,7 +619,9 @@
       "deadlineLabel": "17/12/2026 — pré-propostas",
       "eligibility": "Empresas, startups e fornecedores de tecnologia com capacidade de fornecimento e qualificação de componentes críticos.",
       "institutions": "Petrobras — Conexões para Inovação, módulo Aquisição de Soluções",
-      "relatedChallenges": [],
+      "relatedChallenges": [
+        "P-064"
+      ],
       "relatedThemes": [
         "Manufatura aditiva",
         "Materiais avançados",
@@ -640,7 +658,12 @@
       "deadlineLabel": "18/12/2026 — pré-propostas",
       "eligibility": "Empresas e ICTs aptas a desenvolver e testar protótipos para aplicação offshore.",
       "institutions": "Petrobras — Conexões para Inovação, módulo Cooperações Tecnológicas",
-      "relatedChallenges": [],
+      "relatedChallenges": [
+        "P-010",
+        "P-032",
+        "P-065",
+        "P-237"
+      ],
       "relatedThemes": [
         "Dutos",
         "Descomissionamento",
@@ -678,7 +701,9 @@
       "deadlineLabel": "17/12/2026 — pré-propostas",
       "eligibility": "Empresas, startups e fornecedores de soluções tecnológicas, conforme regras da oportunidade.",
       "institutions": "Petrobras — Conexões para Inovação, módulo Aquisição de Soluções",
-      "relatedChallenges": [],
+      "relatedChallenges": [
+        "P-065"
+      ],
       "relatedThemes": [
         "Equipamentos offshore",
         "Manutenção",
@@ -715,7 +740,11 @@
       "deadlineLabel": "23/12/2026 — pré-propostas",
       "eligibility": "Empresas, startups e fornecedores de tecnologia com soluções de movimentação de cargas e segurança industrial.",
       "institutions": "Petrobras — Conexões para Inovação, módulo Aquisição de Soluções",
-      "relatedChallenges": [],
+      "relatedChallenges": [
+        "P-048",
+        "P-121",
+        "P-234"
+      ],
       "relatedThemes": [
         "Segurança de processo",
         "Movimentação de materiais",
@@ -752,7 +781,9 @@
       "deadlineLabel": "31/12/2026 — prazo informado para o ciclo 4",
       "eligibility": "Empresas e startups com solução que envolva PD&I e aderência aos portfólios tecnológicos da Petrobras.",
       "institutions": "Petrobras — Conexões para Inovação, módulo Startups",
-      "relatedChallenges": [],
+      "relatedChallenges": [
+        "P-278"
+      ],
       "relatedThemes": [
         "Descarbonização",
         "Sistemas de produção",
@@ -832,7 +863,29 @@
       "deadlineLabel": "Aguardando publicação do edital completo e calendário de inscrições",
       "eligibility": "Startups, empresas de energia e ICTs, conforme critérios de elegibilidade e maturidade tecnológica do edital completo. A notícia da ANP prevê segmentação de startups por maturidade.",
       "institutions": "ANP + IBP (entidade gestora prevista)",
-      "relatedChallenges": [],
+      "relatedChallenges": [
+        "P-010",
+        "P-011",
+        "P-012",
+        "P-013",
+        "P-014",
+        "P-015",
+        "P-016",
+        "P-017",
+        "P-018",
+        "P-019",
+        "P-020",
+        "P-021",
+        "P-022",
+        "P-023",
+        "P-024",
+        "P-025",
+        "P-026",
+        "P-027",
+        "P-028",
+        "P-029",
+        "P-030"
+      ],
       "relatedThemes": [
         "Offshore e descomissionamento",
         "Refino e processos",
@@ -878,7 +931,22 @@
       "deadlineLabel": "26/01/2027 — pré-proposta; propostas completas até 29/03/2027 apenas para enquadradas",
       "eligibility": "Pequenas empresas sediadas no Estado de São Paulo, com pesquisador responsável sócio da empresa e equipe/infraestrutura adequadas, conforme regras do PIPE.",
       "institutions": "FAPESP",
-      "relatedChallenges": [],
+      "relatedChallenges": [
+        "P-053",
+        "P-054",
+        "P-057",
+        "P-060",
+        "P-061",
+        "P-084",
+        "P-089",
+        "P-092",
+        "P-093",
+        "P-102",
+        "P-105",
+        "P-216",
+        "P-225",
+        "P-257"
+      ],
       "relatedThemes": [
         "Materiais e polímeros",
         "Química e processos",
@@ -921,7 +989,19 @@
       "deadlineLabel": "11/12/2026 — submissão de propostas pela instituição executora",
       "eligibility": "Instituições de ensino superior e programas de pós-graduação elegíveis submetem as propostas; empresas participam como parceiras institucionais, conforme chamada e anexos.",
       "institutions": "CNPq + CAPES",
-      "relatedChallenges": [],
+      "relatedChallenges": [
+        "P-013",
+        "P-023",
+        "P-053",
+        "P-054",
+        "P-057",
+        "P-060",
+        "P-084",
+        "P-089",
+        "P-102",
+        "P-103",
+        "P-216"
+      ],
       "relatedThemes": [
         "Pesquisa aplicada",
         "Materiais",

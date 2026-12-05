@@ -84,8 +84,10 @@ async function loadOpportunities(){
   cardsRoot.innerHTML=items.map(renderCard).join("");
   const total=items.filter(item=>item.featured&&item.includeInHeadlineTotal&&Number.isFinite(item.amountValueBRL)).reduce((sum,item)=>sum+item.amountValueBRL,0);
   document.querySelector("#total-volume").textContent=money(total);
-  const today=new Date();today.setHours(0,0,0,0);\n  document.querySelector("#open-count").textContent=items.filter(item=>item.status==="open"&&item.deadline&&new Date(item.deadline+"T23:59:59")>=today).length;
-  document.querySelector("#award-count").textContent=items.filter(item=>item.type.includes("award")).length;\n  document.querySelector("#upcoming-count").textContent=items.filter(item=>item.status==="upcoming").length;
+  const today=new Date();today.setHours(0,0,0,0);
+  document.querySelector("#open-count").textContent=items.filter(item=>item.status==="open"&&item.deadline&&new Date(item.deadline+"T23:59:59")>=today).length;
+  document.querySelector("#award-count").textContent=items.filter(item=>item.type.includes("award")).length;
+  document.querySelector("#upcoming-count").textContent=items.filter(item=>item.status==="upcoming").length;
   update();
  }catch(error){
   cardsRoot.innerHTML='<p class="note">Não foi possível carregar as oportunidades. Tente atualizar a página mais tarde.</p>';

@@ -8,7 +8,10 @@
  *
  * Formato de cada item em data.json (nomes curtos para o arquivo ficar pequeno):
  *   id, t=título, o=quem colocou, s=situação, m=macroárea, g=tema, a=aderência,
- *   l=link da fonte, d=data da fonte, p=ids relacionados, ds=fichas DS.
+ *   l=link da fonte, d=data da fonte (texto livre), pz=prazo (AAAA-MM-DD, opcional),
+ *   p=ids relacionados, ds=fichas DS.
+ *   Atenção: o campo s mistura situação (Aberto, Em andamento, Encerrada, Resolvido) com tipo de
+ *   origem (Demanda, Solução de estudante...). normalize() separa os dois em status e origin.
  */
 
 // ---------- Constantes ----------
@@ -17,6 +20,22 @@ const PALETTE = ["#6fa8dc", "#e0a96d", "#7fc8a9", "#c58fd0", "#e07f7f", "#8fb7e8
                  "#d9c36b", "#79c2c9", "#b39ddb", "#a3c46d", "#e59db8", "#8c99a6"];
 const FALLBACK_COLOR = "#8c99a6";
 const CLOSED_STATUSES = new Set(["Encerrada", "Resolvido"]); // desenhados como anel vazado
+const OPEN_STATUSES = new Set(["Aberto", "Em andamento"]);   // desenhados como ponto cheio
+const NO_STATUS = "Sem situação";
+const DEADLINE_WINDOW_DAYS = 30;   // KPI "prazo próximo"
+// Qualquer outro valor em "s" (Demanda, Solução de estudante, Ideia nossa, Pesquisa ou método,
+// Sem status) é tipo de origem, não situação: desenhado apagado, para não parecer "aberto".
+const statusRank = item => OPEN_STATUSES.has(item.status) ? 0 : CLOSED_STATUSES.has(item.status) ? 2 : 1;
+
+// Nomes curtos dos núcleos para telas estreitas.
+const SHORT_NAMES = {
+  "Resíduos e circularidade": "Resíduos", "Outros setores (fora do tema)": "Outros",
+  "Química, catálise e processos": "Química", "Emissões e descarbonização": "Emissões",
+  "Água e efluentes": "Água", "Segurança de processo": "Segurança", "Offshore e submarino": "Offshore",
+  "Polímeros e materiais": "Polímeros", "Integridade, corrosão e manutenção": "Integridade",
+  "Digital, dados e automação": "Digital", "Hidrogênio, biomassa e combustíveis": "Hidrogênio",
+  "Energia e utilidades": "Energia", "Mercado, política e educação": "Mercado"
+};
 const ADHERENCE_LEVELS = ["Alta", "Média", "Baixa", "Fora do setor"];
 
 const RING_RADIUS = 360;      // distância dos núcleos ao centro do mapa (unidades do mapa)
@@ -50,6 +69,8 @@ const el = {
   macro: $("#filter-macro"),
   adherence: $("#filter-adherence"),
   status: $("#filter-status"),
+  indicators: $("#indicators"),
+  tabIndicators: $("#tab-indicators"),
   tabGraph: $("#tab-graph"),
   tabList: $("#tab-list"),
 };
@@ -65,7 +86,9 @@ function normalize(raw) {
     id: raw.id,
     title: raw.t,
     org: raw.o || "",
-    status: raw.s || "Sem status",
+    status: OPEN_STATUSES.has(raw.s) || CLOSED_STATUSES.has(raw.s) ? raw.s : NO_STATUS,
+    origin: OPEN_STATUSES.has(raw.s) || CLOSED_STATUSES.has(raw.s) ? "" : (raw.s || ""),   // tipo de origem
+    deadline: /^\d{4}-\d{2}-\d{2}$/.test(raw.pz || "") ? raw.pz : "",
     macro: raw.m || "Sem macroárea",
     theme: raw.g || "",
     adherence: raw.a || "",
@@ -94,7 +117,7 @@ function start() {
   buildHubs();
   fillSelect(el.macro, "Todas as macroáreas", hubs.map(hub => hub.name));
   fillSelect(el.adherence, "Toda aderência", ADHERENCE_LEVELS);
-  fillSelect(el.status, "Toda situação", valuesByFrequency("status"));
+  fillStatusSelect();
   layoutGraph();
   bindControls();
   fitView();
@@ -102,6 +125,7 @@ function start() {
   const hashId = decodeURIComponent(location.hash.slice(1));   // link direto: #P-093
   if (itemsById[hashId]) selectedId = hashId;
 
+  showTab(isMobile() ? "indicators" : "graph");   // no celular o resumo vem primeiro
   drawGraph();
   renderPanel();
   if (selectedId && isMobile()) el.tabList.click();
@@ -116,6 +140,15 @@ function valuesByFrequency(key) {
 function fillSelect(select, placeholder, values) {
   select.innerHTML = `<option value="">${placeholder}</option>` +
     values.map(value => `<option>${escapeHtml(value)}</option>`).join("");
+}
+
+/* Um único seletor: situação (de verdade) e tipo de origem, em grupos separados. */
+function fillStatusSelect() {
+  const group = (label, values) => values.length
+    ? `<optgroup label="${label}">${values.map(value => `<option>${escapeHtml(value)}</option>`).join("")}</optgroup>` : "";
+  el.status.innerHTML = '<option value="">Toda situação</option>'
+    + group("Situação", valuesByFrequency("status"))
+    + group("Tipo de origem", valuesByFrequency("origin").filter(Boolean));
 }
 
 // ---------- Núcleos e posicionamento ----------
@@ -148,7 +181,7 @@ function layoutGraph() {
 
   const placedPerHub = {};
   const nodesById = {};
-  const openFirst = (a, b) => (CLOSED_STATUSES.has(a.status) - CLOSED_STATUSES.has(b.status)) || a.id.localeCompare(b.id);
+  const openFirst = (a, b) => (statusRank(a) - statusRank(b)) || a.id.localeCompare(b.id);
 
   nodes = [...items].sort(openFirst).map(item => {
     const hub = hubsByName[item.macro];
@@ -169,17 +202,18 @@ function layoutGraph() {
 
 // ---------- Filtros ----------
 
-function matchesFilters(item) {
+function matchesFilters(item, ignore = "") {   // ignore="macro": usado pelas barras por macroárea
   const text = filters.text.toLowerCase();
-  return (!filters.macro || item.macro === filters.macro)
+  return (ignore === "macro" || !filters.macro || item.macro === filters.macro)
     && (!filters.adherence || item.adherence === filters.adherence)
-    && (!filters.status || item.status === filters.status)
+    && (!filters.status || item.status === filters.status || item.origin === filters.status)
     && (!text || [item.title, item.org, item.id, item.theme].join(" ").toLowerCase().includes(text));
 }
 
 function applyFilters() {
   if (selectedId && !matchesFilters(itemsById[selectedId])) selectedId = null;
   renderPanel();
+  renderIndicators();
   drawGraph();
 }
 
@@ -221,7 +255,9 @@ function strokeEdge(a, b) {
 function drawEdges() {
   ctx.lineWidth = 1;
   ctx.strokeStyle = "rgba(143,163,184,.16)";
-  edges.forEach(([a, b]) => { if (matchesFilters(a.item) && matchesFilters(b.item)) strokeEdge(a, b); });
+  if (canvasWidth > NARROW_CANVAS) {   // no celular as linhas só aparecem para o ponto selecionado
+    edges.forEach(([a, b]) => { if (matchesFilters(a.item) && matchesFilters(b.item)) strokeEdge(a, b); });
+  }
 
   if (!selectedId) return;   // relações do problema selecionado ficam em destaque
   ctx.lineWidth = 1.6;
@@ -233,7 +269,8 @@ function drawEdges() {
 function drawNodes() {
   const radius = nodeRadius();
   nodes.forEach(node => {
-    ctx.globalAlpha = matchesFilters(node.item) ? 1 : 0.13;
+    const rank = statusRank(node.item);
+    ctx.globalAlpha = matchesFilters(node.item) ? (rank === 1 ? 0.4 : 1) : 0.13;
     ctx.beginPath();
     ctx.arc(toScreenX(node.x), toScreenY(node.y), radius, 0, 7);
     if (CLOSED_STATUSES.has(node.item.status)) {   // encerrado ou resolvido: anel vazado
@@ -241,7 +278,7 @@ function drawNodes() {
       ctx.lineWidth = 1.4;
       ctx.stroke();
       ctx.lineWidth = 1;
-    } else {                                       // em aberto: ponto cheio
+    } else {                                       // aberto (ou sem situação, mais apagado): ponto cheio
       ctx.fillStyle = node.color;
       ctx.fill();
     }
@@ -251,7 +288,7 @@ function drawNodes() {
 
 function drawHubs() {
   const radius = hubRadius();
-  const showLabels = canvasWidth > NARROW_CANVAS || view.scale > 0.6;
+  const showLabels = true;   // no celular usa nomes curtos (ver drawHubLabel)
   hubs.forEach(hub => {
     const x = toScreenX(hub.x);
     const y = toScreenY(hub.y);
@@ -275,13 +312,23 @@ function drawHubs() {
 
 /* O rótulo fica fora do núcleo, na direção radial, para não cobrir os pontos. */
 function drawHubLabel(hub) {
+  const narrow = canvasWidth <= NARROW_CANVAS;
   const distance = hub.clusterRadius + 10;
-  const label = hub.name.replace(/ \(fora do tema\)/, "").replace("Integridade, corrosão e manutenção", "Integridade e corrosão");
+  const label = narrow && SHORT_NAMES[hub.name] ? SHORT_NAMES[hub.name]
+    : hub.name.replace(/ \(fora do tema\)/, "").replace("Integridade, corrosão e manutenção", "Integridade e corrosão");
   ctx.fillStyle = "#e4ebf3";
-  ctx.font = `500 ${Math.max(10, 12 * view.scale)}px "IBM Plex Sans", sans-serif`;
+  ctx.font = `500 ${narrow ? 10 : Math.max(10, 12 * view.scale)}px "IBM Plex Sans", sans-serif`;
   ctx.textAlign = hub.dirX > 0.35 ? "left" : hub.dirX < -0.35 ? "right" : "center";
   ctx.textBaseline = hub.dirY > 0.35 ? "top" : hub.dirY < -0.35 ? "bottom" : "middle";
-  ctx.fillText(label, toScreenX(hub.x + hub.dirX * distance), toScreenY(hub.y + hub.dirY * distance));
+  let x = toScreenX(hub.x + hub.dirX * distance);
+  const y = toScreenY(hub.y + hub.dirY * distance);
+  if (narrow) {   // mantém o rótulo dentro da tela
+    const width = ctx.measureText(label).width;
+    const left = ctx.textAlign === "left" ? x : ctx.textAlign === "right" ? x - width : x - width / 2;
+    if (left < 4) x += 4 - left;
+    else if (left + width > canvasWidth - 4) x -= left + width - (canvasWidth - 4);
+  }
+  ctx.fillText(label, x, y);
 }
 
 function drawSelectionRing() {
@@ -322,6 +369,7 @@ function toggleMacroFilter(name) {
   el.macro.value = filters.macro;
   selectedId = null;
   renderPanel();
+  renderIndicators();
   drawGraph();
 }
 
@@ -392,7 +440,7 @@ function rowHtml(item) {
   return `<button class="row${item.id === selectedId ? " selected" : ""}" data-id="${escapeHtml(item.id)}">
     <b>${escapeHtml(item.title)}</b>
     <div class="meta"><span><i class="dot" style="background:${color}"></i>${escapeHtml(item.macro)}</span>
-    <span>${escapeHtml(item.status)}</span><span>${escapeHtml(item.id)}</span></div></button>`;
+    <span>${escapeHtml(item.origin || item.status)}</span><span>${escapeHtml(item.id)}</span></div></button>`;
 }
 
 function detailHtml(item) {
@@ -400,8 +448,8 @@ function detailHtml(item) {
   const field = (label, value) => `<dt>${label}</dt><dd>${escapeHtml(value || "—")}</dd>`;
   return `<div class="detail"><button id="back">← Voltar à lista</button>
     <h2>${escapeHtml(item.title)}</h2>
-    <dl>${field("Código", item.id)}${field("Quem colocou", item.org)}${field("Situação", item.status)}
-    ${field("Data da fonte", item.date)}${field("Macroárea", item.macro)}${field("Tema", item.theme)}
+    <dl>${field("Código", item.id)}${field("Quem colocou", item.org)}${field("Situação", item.status)}${item.origin ? field("Tipo de origem", item.origin) : ""}
+    ${field("Data da fonte", item.date)}${item.deadline ? field("Prazo", deadlineText(item)) : ""}${field("Macroárea", item.macro)}${field("Tema", item.theme)}
     ${field("Aderência", item.adherence)}${item.ds.length ? field("Fichas DS", item.ds.join(", ")) : ""}</dl>
     ${item.link
       ? `<p><a href="${escapeHtml(item.link)}" target="_blank" rel="noopener noreferrer">Abrir a fonte original</a></p>`
@@ -431,12 +479,76 @@ function renderPanel() {
   if (back) back.onclick = () => { selectedId = null; renderPanel(); drawGraph(); };
 }
 
+// ---------- Indicadores ----------
+
+const DAY_MS = 86400000;
+function daysUntil(isoDate) {   // dias inteiros entre hoje e a data (negativo = já passou)
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  return Math.round((Date.parse(isoDate + "T00:00:00") - today) / DAY_MS);
+}
+const formatDate = iso => iso.split("-").reverse().join("/");
+function deadlineText(item) {
+  const text = formatDate(item.deadline);
+  return !CLOSED_STATUSES.has(item.status) && daysUntil(item.deadline) < 0 ? text + " (vencido)" : text;
+}
+
+const SITUATION_SEGMENTS = [
+  { css: "open", label: "Aberto ou em andamento", test: item => OPEN_STATUSES.has(item.status) },
+  { css: "closed", label: "Encerrado ou resolvido", test: item => CLOSED_STATUSES.has(item.status) },
+  { css: "none", label: NO_STATUS, test: item => item.status === NO_STATUS },
+];
+const ADHERENCE_SEGMENTS = [
+  { css: "alta", label: "Alta", test: item => item.adherence === "Alta" },
+  { css: "media", label: "Média", test: item => item.adherence === "Média" },
+  { css: "baixa", label: "Baixa", test: item => item.adherence === "Baixa" },
+  { css: "fora", label: "Fora do setor", test: item => item.adherence === "Fora do setor" },
+];
+
+function barChartHtml(title, segments, base, maxTotal) {
+  const legend = segments.map(seg => `<span><i class="seg ${seg.css}"></i>${seg.label}</span>`).join("");
+  const rows = hubs.map(hub => {
+    const inHub = base.filter(item => item.macro === hub.name);
+    const counts = segments.map(seg => inHub.filter(seg.test).length);
+    const description = `${hub.name}: ${inHub.length} problemas. `
+      + segments.map((seg, index) => `${seg.label}: ${counts[index]}`).join("; ");
+    const active = filters.macro === hub.name;
+    const bars = segments.map((seg, index) =>
+      `<span class="seg ${seg.css}" style="width:${maxTotal ? counts[index] / maxTotal * 100 : 0}%"></span>`).join("");
+    return `<button class="bar-row${active ? " active" : ""}" data-macro="${escapeHtml(hub.name)}" aria-pressed="${active}" aria-label="${escapeHtml(description)}">
+      <span class="bar-name" title="${escapeHtml(hub.name)}">${escapeHtml(hub.name)}</span>
+      <span class="bar-track">${bars}</span><span class="bar-total">${inHub.length}</span></button>`;
+  }).join("");
+  return `<section class="chart"><h3>${title}</h3><div class="legend">${legend}</div>${rows}</section>`;
+}
+
+function renderIndicators() {
+  if (!el.indicators || !hubs.length) return;
+  const scoped = items.filter(item => matchesFilters(item));
+  const base = items.filter(item => matchesFilters(item, "macro"));   // barras mostram todas as macroáreas
+  const maxTotal = Math.max(0, ...hubs.map(hub => base.filter(item => item.macro === hub.name).length));
+  const open = scoped.filter(item => OPEN_STATUSES.has(item.status)).length;
+  const high = scoped.filter(item => item.adherence === "Alta").length;
+  const soon = scoped.filter(item => item.deadline && !CLOSED_STATUSES.has(item.status)
+    && daysUntil(item.deadline) >= 0 && daysUntil(item.deadline) <= DEADLINE_WINDOW_DAYS).length;
+  const kpi = (value, label) => `<div class="kpi"><b>${value}</b><span>${label}</span></div>`;
+  el.indicators.innerHTML = `
+    <div class="kpis" aria-live="polite">${kpi(open, "abertos ou em andamento")}${kpi(high, "de alta aderência")}${kpi(soon, `com prazo em ${DEADLINE_WINDOW_DAYS} dias`)}</div>
+    <p class="scope">${scoped.length} de ${items.length} problemas nos filtros atuais. <button id="see-list" class="link">Ver a lista</button></p>
+    ${barChartHtml("Situação por macroárea", SITUATION_SEGMENTS, base, maxTotal)}
+    ${barChartHtml("Aderência à petroquímica por macroárea", ADHERENCE_SEGMENTS, base, maxTotal)}
+    <p class="note">Toque numa macroárea para filtrar; toque de novo para limpar. "Sem situação" são itens de demanda, ideia, solução de estudante ou pesquisa, que não têm chamada aberta ou encerrada.</p>`;
+  el.indicators.querySelectorAll(".bar-row").forEach(row => { row.onclick = () => toggleMacroFilter(row.dataset.macro); });
+  $("#see-list").onclick = () => el.tabList.click();
+}
+
 // ---------- Controles e abas ----------
 
 function showTab(name) {   // só tem efeito visual no celular (ver style.css)
   document.body.dataset.view = name;
+  el.tabIndicators.setAttribute("aria-selected", name === "indicators");
   el.tabGraph.setAttribute("aria-selected", name === "graph");
   el.tabList.setAttribute("aria-selected", name === "list");
+  if (name === "indicators") renderIndicators();
   if (name === "graph") { fitView(); drawGraph(); }
 }
 
@@ -445,6 +557,7 @@ function bindControls() {
   el.macro.onchange = event => { filters.macro = event.target.value; applyFilters(); };
   el.adherence.onchange = event => { filters.adherence = event.target.value; applyFilters(); };
   el.status.onchange = event => { filters.status = event.target.value; applyFilters(); };
+  el.tabIndicators.onclick = () => showTab("indicators");
   el.tabGraph.onclick = () => showTab("graph");
   el.tabList.onclick = () => showTab("list");
   bindGraphEvents();

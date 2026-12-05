@@ -1,0 +1,690 @@
+{
+  "generatedAt": "2026-12-05",
+  "methodology": "Triagem editorial de 25 oportunidades contra 273 desafios cadastrados. Correspondência direta exige identidade clara de escopo ou chamada; temática indica aderência possível, não elegibilidade; referência histórica não implica equivalência com novo edital.",
+  "counts": {
+    "opportunities": 25,
+    "challenges": 273,
+    "mappedOpportunities": 15,
+    "links": 71
+  },
+  "levels": {
+    "direct": "Correspondência direta",
+    "thematic": "Aderência temática a validar",
+    "historical_reference": "Referência histórica — não é desafio novo"
+  },
+  "matches": [
+    {
+      "opportunityId": "OP-001",
+      "level": "thematic",
+      "rationale": "Descarbonização, monitoramento de emissões, captura/valorização de CO₂ e emissões fugitivas são temas técnicos aderentes; confirmar foco setorial e requisitos de cada chamada.",
+      "challenges": [
+        {
+          "id": "P-029",
+          "title": "Bioconversão de gás carbônico em álcoois e outros produtos",
+          "theme": "Emissões e descarbonização",
+          "status": "Encerrada",
+          "origin": "ANP – NAVE (1ª edição)",
+          "source": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/arquivos/nave/nave-institucional-port.pdf"
+        },
+        {
+          "id": "P-030",
+          "title": "Monitoramento de emissões de gases do efeito estufa",
+          "theme": "Emissões e descarbonização",
+          "status": "Encerrada",
+          "origin": "ANP – NAVE (1ª edição)",
+          "source": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/arquivos/nave/nave-institucional-port.pdf"
+        },
+        {
+          "id": "P-056",
+          "title": "Detecção de emissões fugitivas de metano e hidrogênio",
+          "theme": "Emissões e descarbonização",
+          "status": "",
+          "origin": "Catálogo (proposta nossa)",
+          "source": null
+        },
+        {
+          "id": "P-057",
+          "title": "Valorização de CO2 em produtos químicos ou materiais",
+          "theme": "Emissões e descarbonização",
+          "status": "",
+          "origin": "Catálogo (proposta nossa)",
+          "source": null
+        }
+      ]
+    },
+    {
+      "opportunityId": "OP-002",
+      "level": "direct",
+      "rationale": "O desafio P-074 descreve a mesma chamada Petrobras–Embrapii de economia circular de materiais e equipamentos de petróleo e gás.",
+      "challenges": [
+        {
+          "id": "P-074",
+          "title": "Desenvolver tecnologias de economia circular para reaproveitar materiais e equipamentos da indústria de petróleo e gás (R$ 14,4 milhões, Petrobras + Embrapii)",
+          "theme": "Resíduos e circularidade",
+          "status": "Aberto",
+          "origin": "Petrobras + Embrapii (chamada pública)",
+          "source": "https://agenciainfra.com/blog/petrobras-e-embrapii-lancam-chamada-de-r-144-mi-para-economia-circular/"
+        }
+      ]
+    },
+    {
+      "opportunityId": "OP-003",
+      "level": "direct",
+      "rationale": "P-075 é a formulação de desafio industrial vinculada ao Grand Prix SENAI 2026.",
+      "challenges": [
+        {
+          "id": "P-075",
+          "title": "Desenvolver soluções para desafios reais da indústria em competição educacional (temas de 2026 incluem descarbonização e eficiência energética)",
+          "theme": "Mercado, política e educação",
+          "status": "Aberto",
+          "origin": "SENAI (Grand Prix de Inovação 2026)",
+          "source": "https://noticias.portaldaindustria.com.br/noticias/educacao/quer-criar-solucoes-para-a-industria-senai-abre-inscricoes-para-o-grand-prix-de-inovacao-2026/"
+        }
+      ]
+    },
+    {
+      "opportunityId": "OP-004",
+      "level": "direct",
+      "rationale": "P-006 registra a oportunidade de biorrefino e rotas biotecnológicas Petrobras–Finep correspondente à chamada histórica.",
+      "challenges": [
+        {
+          "id": "P-006",
+          "title": "Inovação em biorrefino e rotas biotecnológicas (edital de R$ 30 milhões com a Finep)",
+          "theme": "Hidrogênio, biomassa e combustíveis",
+          "status": "Em andamento",
+          "origin": "Petrobras – Conexões para Inovação + Finep",
+          "source": "https://cenarioenergia.com.br/2026/03/26/petrobras-e-finep-destinam-r-30-milhoes-para-inovacao-em-biorrefino-e-rotas-biotecnologicas/"
+        }
+      ]
+    },
+    {
+      "opportunityId": "OP-007",
+      "level": "thematic",
+      "rationale": "Automação, análise de dados e gêmeos digitais podem se enquadrar em projetos de digitalização industrial; a linha de crédito exige análise individual de elegibilidade.",
+      "challenges": [
+        {
+          "id": "P-005",
+          "title": "Evoluir o 3W: base aberta de dados para detectar anomalias em poços de petróleo e incorporar contribuições da comunidade",
+          "theme": "Digital, dados e automação",
+          "status": "Aberto",
+          "origin": "Petrobras – Conexões para Inovação (Open Lab)",
+          "source": "https://www.github.com/petrobras/3W"
+        },
+        {
+          "id": "P-103",
+          "title": "Levar gêmeo digital de processo a plantas médias, com retorno mensurável sem pacote de alto custo",
+          "theme": "Química, catálise e processos",
+          "status": "Em andamento",
+          "origin": "AVEVA (casos de fornecedor: Cosmo Oil, SCG Chemicals)",
+          "source": "https://noticias.portaldaindustria.com.br/noticias/inovacao-e-tecnologia/senai-e-bndes-disponibilizam-r-447-milhoes-para-empresas-de-tecnologia-industrial/"
+        },
+        {
+          "id": "P-268",
+          "title": "Automatização do controle de produção com IA em equipamentos",
+          "theme": "Digital, dados e automação",
+          "status": "Encerrada",
+          "origin": "ANP – NAVE (Anexo I do edital)",
+          "source": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/arquivos/nave/anexo-i-desafios.pdf"
+        }
+      ]
+    },
+    {
+      "opportunityId": "OP-014",
+      "level": "thematic",
+      "rationale": "Eficiência energética, otimização de processo e digitalização industrial são aplicações potenciais de Indústria 4.0 e bens de capital verde.",
+      "challenges": [
+        {
+          "id": "P-085",
+          "title": "Aumentar a eficiência energética de fornos de pirólise de nafta com ferramentas estatísticas",
+          "theme": "Química, catálise e processos",
+          "status": "Aberto",
+          "origin": "Academia (TCC PUCRS)",
+          "source": "https://repositorio.pucrs.br/dspace/bitstream/10923/27014/1/2024_2_LUANE_CRISTIANE_ANGELI_TCC.pdf"
+        },
+        {
+          "id": "P-102",
+          "title": "Otimizar em tempo real o consumo energético e as emissões de uma central petroquímica de primeira geração",
+          "theme": "Energia e utilidades",
+          "status": "Resolvido",
+          "origin": "USP (monografia, 2023)",
+          "source": "https://bdta.abcd.usp.br/directbitstream/90a1bbce-e809-4ab1-a1fa-12a6323ab802/MariaAlicePintoFerrazLuzAranha22.pdf"
+        },
+        {
+          "id": "P-103",
+          "title": "Levar gêmeo digital de processo a plantas médias, com retorno mensurável sem pacote de alto custo",
+          "theme": "Química, catálise e processos",
+          "status": "Em andamento",
+          "origin": "AVEVA (casos de fornecedor: Cosmo Oil, SCG Chemicals)",
+          "source": "https://noticias.portaldaindustria.com.br/noticias/inovacao-e-tecnologia/senai-e-bndes-disponibilizam-r-447-milhoes-para-empresas-de-tecnologia-industrial/"
+        },
+        {
+          "id": "P-216",
+          "title": "Otimizar a eficiência energética da eletrólise de cloro-soda com aprendizado de máquina",
+          "theme": "Química, catálise e processos",
+          "status": "Em andamento",
+          "origin": "UFCG (dissertação, 2023)",
+          "source": "https://bdtd.ufcg.edu.br/jspui/bitstream/riufcg/32624/1/PEDRO%20AUGUSTO%20SILVA%20DE%20FREITAS%20-%20DISSERTA%c3%87%c3%83O%20%28PPGEQ%29%202023.pdf"
+        }
+      ]
+    },
+    {
+      "opportunityId": "OP-016",
+      "level": "direct",
+      "rationale": "Correspondência direta: ambos descrevem estabilização e rotação automatizada de cargas suspensas acoplada a guindaste.",
+      "challenges": [
+        {
+          "id": "P-234",
+          "title": "Sistema automatizado, acoplado ao guindaste, que estabilize e gire cargas suspensas (rotação remota de 360°) com sensores e algoritmos, sem intervenção manual no convés",
+          "theme": "Segurança de processo",
+          "status": "Aberto",
+          "origin": "Petrobras – Conexões para Inovação (Aquisição de Soluções)",
+          "source": "https://conexoes-inovacao.petrobras.com.br/conexoesinovacao/s/desafios-chamada-publica?language=en_US"
+        }
+      ]
+    },
+    {
+      "opportunityId": "OP-017",
+      "level": "direct",
+      "rationale": "Correspondência direta: manufatura aditiva metálica para suprimento de peças críticas, incluindo ciclo digital, qualificação e rastreabilidade.",
+      "challenges": [
+        {
+          "id": "P-064",
+          "title": "Manufatura aditiva metálica para suprimento de peças críticas, com ciclo digital completo (desenho, material, impressão, pós-processamento, ensaio e rastreabilidade)",
+          "theme": "Integridade, corrosão e manutenção",
+          "status": "Aberto",
+          "origin": "Petrobras – Conexões para Inovação",
+          "source": "https://conexoes-inovacao.petrobras.com.br/s/desafio/a6zU40000000MRxIAM/manufatura-aditiva-metálica-para-suprimentos-de-peças-críticas?language=pt_BR"
+        }
+      ]
+    },
+    {
+      "opportunityId": "OP-018",
+      "level": "thematic",
+      "rationale": "Convergência com descomissionamento e intervenção offshore/submarina. Não há no cadastro um desafio com a mesma solução PIG/flexitubo; tratar como aderência de contexto, não equivalência técnica.",
+      "challenges": [
+        {
+          "id": "P-010",
+          "title": "Economia circular dos materiais do descomissionamento (inclui beneficiar NORM)",
+          "theme": "Resíduos e circularidade",
+          "status": "Encerrada",
+          "origin": "ANP – NAVE (1ª edição)",
+          "source": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/arquivos/nave/nave-institucional-port.pdf"
+        },
+        {
+          "id": "P-032",
+          "title": "Gerenciamento de resíduos desde a perfuração até a reutilização",
+          "theme": "Resíduos e circularidade",
+          "status": "Encerrada",
+          "origin": "ANP – NAVE (1ª edição)",
+          "source": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/arquivos/nave/nave-institucional-port.pdf"
+        },
+        {
+          "id": "P-065",
+          "title": "Remoção offshore de bend stiffener em plataformas: ferramentas para remover o enrijecedor de forma rápida e de baixo custo, sem mergulho",
+          "theme": "Offshore e submarino",
+          "status": "Aberto",
+          "origin": "Petrobras – Conexões para Inovação",
+          "source": "https://conexoes-inovacao.petrobras.com.br/s/desafio/a6zU40000000MTZIA2/remoção-offshore-de-bend-stiffener-em-plataformas?language=pt_BR"
+        },
+        {
+          "id": "P-237",
+          "title": "Inspeção de umbilicais (desafio do Conexões; a descrição completa do desafio não consta nos anexos)",
+          "theme": "Offshore e submarino",
+          "status": "Aberto",
+          "origin": "Petrobras – Conexões para Inovação",
+          "source": "https://conexoes-inovacao.petrobras.com.br"
+        }
+      ]
+    },
+    {
+      "opportunityId": "OP-019",
+      "level": "direct",
+      "rationale": "Correspondência direta: remoção offshore de bend stiffener com ferramentas específicas.",
+      "challenges": [
+        {
+          "id": "P-065",
+          "title": "Remoção offshore de bend stiffener em plataformas: ferramentas para remover o enrijecedor de forma rápida e de baixo custo, sem mergulho",
+          "theme": "Offshore e submarino",
+          "status": "Aberto",
+          "origin": "Petrobras – Conexões para Inovação",
+          "source": "https://conexoes-inovacao.petrobras.com.br/s/desafio/a6zU40000000MTZIA2/remoção-offshore-de-bend-stiffener-em-plataformas?language=pt_BR"
+        }
+      ]
+    },
+    {
+      "opportunityId": "OP-020",
+      "level": "thematic",
+      "rationale": "Os registros tratam de cargas suspensas e segurança no içamento; o desafio de IBC/FIBC tem escopo específico distinto.",
+      "challenges": [
+        {
+          "id": "P-048",
+          "title": "Detecção de pessoas sob cargas suspensas e protocolo aberto",
+          "theme": "Segurança de processo",
+          "status": "",
+          "origin": "PDFs-base (A01 e A02)",
+          "source": null
+        },
+        {
+          "id": "P-121",
+          "title": "Eliminar cargas suspensas e pancadas na cabeça em indústria (solução de segurança com cargas)",
+          "theme": "Segurança de processo",
+          "status": "",
+          "origin": "Indústria não identificada (Saga SENAI, Rondônia, demanda 10128)",
+          "source": "https://plataforma.gpinovacao.senai.br/plataforma/desafio/96?page=177"
+        },
+        {
+          "id": "P-234",
+          "title": "Sistema automatizado, acoplado ao guindaste, que estabilize e gire cargas suspensas (rotação remota de 360°) com sensores e algoritmos, sem intervenção manual no convés",
+          "theme": "Segurança de processo",
+          "status": "Aberto",
+          "origin": "Petrobras – Conexões para Inovação (Aquisição de Soluções)",
+          "source": "https://conexoes-inovacao.petrobras.com.br/conexoesinovacao/s/desafios-chamada-publica?language=en_US"
+        }
+      ]
+    },
+    {
+      "opportunityId": "OP-021",
+      "level": "direct",
+      "rationale": "P-278 é o registro do próprio Radar de Soluções Petrobras — Ciclo 4.",
+      "challenges": [
+        {
+          "id": "P-278",
+          "title": "Radar de Soluções – Ciclo 4 (4º trimestre de 2026): captar soluções de startups para conectar aos portfólios de PD&I da Petrobras",
+          "theme": "Digital, dados e automação",
+          "status": "Aberto",
+          "origin": "Petrobras – Conexões para Inovação",
+          "source": "https://conexoes-inovacao.petrobras.com.br"
+        }
+      ]
+    },
+    {
+      "opportunityId": "OP-023",
+      "level": "historical_reference",
+      "rationale": "São desafios da 1ª edição do NAVE que podem servir de referência temática para monitorar a 2ª edição. Não são os 20 desafios oficiais da nova edição; a ANP ainda não publicou a lista nominal no comunicado consultado.",
+      "challenges": [
+        {
+          "id": "P-010",
+          "title": "Economia circular dos materiais do descomissionamento (inclui beneficiar NORM)",
+          "theme": "Resíduos e circularidade",
+          "status": "Encerrada",
+          "origin": "ANP – NAVE (1ª edição)",
+          "source": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/arquivos/nave/nave-institucional-port.pdf"
+        },
+        {
+          "id": "P-011",
+          "title": "Prevenção de incrustações em tubulações e equipamentos",
+          "theme": "Integridade, corrosão e manutenção",
+          "status": "Encerrada",
+          "origin": "ANP – NAVE (1ª edição)",
+          "source": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/arquivos/nave/nave-institucional-port.pdf"
+        },
+        {
+          "id": "P-012",
+          "title": "Gerenciamento de resíduos para obter produtos de alto valor agregado",
+          "theme": "Resíduos e circularidade",
+          "status": "Encerrada",
+          "origin": "ANP – NAVE (1ª edição)",
+          "source": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/arquivos/nave/nave-institucional-port.pdf"
+        },
+        {
+          "id": "P-013",
+          "title": "Inovação em catalisadores",
+          "theme": "Química, catálise e processos",
+          "status": "Encerrada",
+          "origin": "ANP – NAVE (1ª edição)",
+          "source": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/arquivos/nave/nave-institucional-port.pdf"
+        },
+        {
+          "id": "P-014",
+          "title": "Prevenção contra corrosão (offshore)",
+          "theme": "Integridade, corrosão e manutenção",
+          "status": "Encerrada",
+          "origin": "ANP – NAVE (1ª edição)",
+          "source": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/arquivos/nave/nave-institucional-port.pdf"
+        },
+        {
+          "id": "P-015",
+          "title": "Previsão e controle inteligente para perfurar poços com segurança e eficiência",
+          "theme": "Offshore e submarino",
+          "status": "Encerrada",
+          "origin": "ANP – NAVE (1ª edição)",
+          "source": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/arquivos/nave/nave-institucional-port.pdf"
+        },
+        {
+          "id": "P-016",
+          "title": "Nanotecnologia e nanorobótica para problemas de garantia de escoamento (flow assurance)",
+          "theme": "Offshore e submarino",
+          "status": "Encerrada",
+          "origin": "ANP – NAVE (1ª edição)",
+          "source": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/arquivos/nave/nave-institucional-port.pdf"
+        },
+        {
+          "id": "P-017",
+          "title": "Hidrogênio: produção, armazenamento e transporte",
+          "theme": "Hidrogênio, biomassa e combustíveis",
+          "status": "Encerrada",
+          "origin": "ANP – NAVE (1ª edição)",
+          "source": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/arquivos/nave/nave-institucional-port.pdf"
+        },
+        {
+          "id": "P-018",
+          "title": "Aproveitamento de calor dos processos da indústria de energia",
+          "theme": "Energia e utilidades",
+          "status": "Encerrada",
+          "origin": "ANP – NAVE (1ª edição)",
+          "source": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/arquivos/nave/nave-institucional-port.pdf"
+        },
+        {
+          "id": "P-019",
+          "title": "Energia solar e eólica: aumentar a eficiência",
+          "theme": "Energia e utilidades",
+          "status": "Encerrada",
+          "origin": "ANP – NAVE (1ª edição)",
+          "source": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/arquivos/nave/nave-institucional-port.pdf"
+        },
+        {
+          "id": "P-020",
+          "title": "Tecnologias para aumentar a viabilidade e o uso de biomassas",
+          "theme": "Hidrogênio, biomassa e combustíveis",
+          "status": "Encerrada",
+          "origin": "ANP – NAVE (1ª edição)",
+          "source": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/arquivos/nave/nave-institucional-port.pdf"
+        },
+        {
+          "id": "P-021",
+          "title": "Energia submarina em estações offshore",
+          "theme": "Offshore e submarino",
+          "status": "Encerrada",
+          "origin": "ANP – NAVE (1ª edição)",
+          "source": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/arquivos/nave/nave-institucional-port.pdf"
+        },
+        {
+          "id": "P-022",
+          "title": "Armazenamento de energia (baterias, componentes, células de combustível)",
+          "theme": "Energia e utilidades",
+          "status": "Encerrada",
+          "origin": "ANP – NAVE (1ª edição)",
+          "source": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/arquivos/nave/nave-institucional-port.pdf"
+        },
+        {
+          "id": "P-023",
+          "title": "Tratamento de dados de análises físico-químicas",
+          "theme": "Digital, dados e automação",
+          "status": "Encerrada",
+          "origin": "ANP – NAVE (1ª edição)",
+          "source": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/arquivos/nave/nave-institucional-port.pdf"
+        },
+        {
+          "id": "P-024",
+          "title": "Monitoramento por drones ou sensores para manutenção preventiva de estruturas",
+          "theme": "Integridade, corrosão e manutenção",
+          "status": "Encerrada",
+          "origin": "ANP – NAVE (1ª edição)",
+          "source": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/arquivos/nave/nave-institucional-port.pdf"
+        },
+        {
+          "id": "P-025",
+          "title": "Monitoramento da qualidade de combustíveis",
+          "theme": "Hidrogênio, biomassa e combustíveis",
+          "status": "Encerrada",
+          "origin": "ANP – NAVE (1ª edição)",
+          "source": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/arquivos/nave/nave-institucional-port.pdf"
+        },
+        {
+          "id": "P-026",
+          "title": "Digitalização do processo de medição fiscal",
+          "theme": "Química, catálise e processos",
+          "status": "Encerrada",
+          "origin": "ANP – NAVE (1ª edição)",
+          "source": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/arquivos/nave/nave-institucional-port.pdf"
+        },
+        {
+          "id": "P-027",
+          "title": "Sistemas de conectividade submarina",
+          "theme": "Offshore e submarino",
+          "status": "Encerrada",
+          "origin": "ANP – NAVE (1ª edição)",
+          "source": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/arquivos/nave/nave-institucional-port.pdf"
+        },
+        {
+          "id": "P-028",
+          "title": "Eletrificação industrial: controle e monitoramento de processos",
+          "theme": "Energia e utilidades",
+          "status": "Encerrada",
+          "origin": "ANP – NAVE (1ª edição)",
+          "source": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/arquivos/nave/nave-institucional-port.pdf"
+        },
+        {
+          "id": "P-029",
+          "title": "Bioconversão de gás carbônico em álcoois e outros produtos",
+          "theme": "Emissões e descarbonização",
+          "status": "Encerrada",
+          "origin": "ANP – NAVE (1ª edição)",
+          "source": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/arquivos/nave/nave-institucional-port.pdf"
+        },
+        {
+          "id": "P-030",
+          "title": "Monitoramento de emissões de gases do efeito estufa",
+          "theme": "Emissões e descarbonização",
+          "status": "Encerrada",
+          "origin": "ANP – NAVE (1ª edição)",
+          "source": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/arquivos/nave/nave-institucional-port.pdf"
+        }
+      ]
+    },
+    {
+      "opportunityId": "OP-024",
+      "level": "thematic",
+      "rationale": "A chamada PIPE aceita desafios tecnológicos de todas as áreas. Estes são exemplos de temas do Radar com potencial de pesquisa empresarial; elegibilidade depende de empresa paulista, pesquisador sócio, equipe e regras do PIPE. Não é indicação de aprovação.",
+      "challenges": [
+        {
+          "id": "P-053",
+          "title": "Recuperação e reuso de solventes industriais",
+          "theme": "Resíduos e circularidade",
+          "status": "",
+          "origin": "Catálogo (proposta nossa)",
+          "source": null
+        },
+        {
+          "id": "P-054",
+          "title": "Recuperação de metais estratégicos de resíduos e correntes secundárias",
+          "theme": "Resíduos e circularidade",
+          "status": "",
+          "origin": "Catálogo (proposta nossa)",
+          "source": null
+        },
+        {
+          "id": "P-057",
+          "title": "Valorização de CO2 em produtos químicos ou materiais",
+          "theme": "Emissões e descarbonização",
+          "status": "",
+          "origin": "Catálogo (proposta nossa)",
+          "source": null
+        },
+        {
+          "id": "P-060",
+          "title": "Catalisadores regeneráveis para biocombustíveis e e-fuels",
+          "theme": "Hidrogênio, biomassa e combustíveis",
+          "status": "",
+          "origin": "Catálogo (proposta nossa)",
+          "source": null
+        },
+        {
+          "id": "P-061",
+          "title": "Detecção de contaminantes em matérias-primas recicladas",
+          "theme": "Resíduos e circularidade",
+          "status": "",
+          "origin": "Catálogo (proposta nossa)",
+          "source": null
+        },
+        {
+          "id": "P-084",
+          "title": "Reciclar quimicamente polietileno e polipropileno multicamada (com alumínio) em nafta ou monômeros com viabilidade econômica",
+          "theme": "Resíduos e circularidade",
+          "status": "Aberto",
+          "origin": "Academia (TCC UFPE)",
+          "source": "https://repositorio.ufpe.br/bitstream/123456789/66258/1/TCC%20Thaisa%20Maria%20Nascimento.pdf"
+        },
+        {
+          "id": "P-089",
+          "title": "Recuperar metais (Mo, Ni, Co, V) e alumina de catalisadores gastos de hidrotratamento de forma economicamente viável",
+          "theme": "Resíduos e circularidade",
+          "status": "Aberto",
+          "origin": "Patentes (ex.: US 4721606, US 6180072, US 8986634)",
+          "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4721606"
+        },
+        {
+          "id": "P-092",
+          "title": "Reciclar PVC contaminado (aditivos antigos, fibras, multicamadas) com viabilidade técnica e econômica",
+          "theme": "Resíduos e circularidade",
+          "status": "Aberto",
+          "origin": "UFSCar (trabalho 2024); INEOS (projeto Circle)",
+          "source": "https://saneamentobasico.com.br/wp-content/uploads/2024/07/Lais-Bertolino-de-Carvalho-Lanca-1.pdf"
+        },
+        {
+          "id": "P-093",
+          "title": "Ampliar a reciclagem mecânica de plásticos pós-consumo no Brasil",
+          "theme": "Resíduos e circularidade",
+          "status": "Aberto",
+          "origin": "Abiquim (documento ao Senado)",
+          "source": "https://www.abiplast.org.br/wp-content/uploads/2026/09/Indices_Reciclagem2025_PICPlast2026_Divulgacao.pdf"
+        },
+        {
+          "id": "P-102",
+          "title": "Otimizar em tempo real o consumo energético e as emissões de uma central petroquímica de primeira geração",
+          "theme": "Energia e utilidades",
+          "status": "Resolvido",
+          "origin": "USP (monografia, 2023)",
+          "source": "https://bdta.abcd.usp.br/directbitstream/90a1bbce-e809-4ab1-a1fa-12a6323ab802/MariaAlicePintoFerrazLuzAranha22.pdf"
+        },
+        {
+          "id": "P-105",
+          "title": "Usar resíduos agroindustriais (casca de banana, sementes de açaí) como matéria-prima de bioplástico em escala",
+          "theme": "Resíduos e circularidade",
+          "status": "Em andamento",
+          "origin": "FAPESP (Pesquisa, 2026); UFC (TCC, 2021)",
+          "source": "https://revistapesquisa.fapesp.br/madeiras-frutas-e-legumes-formam-os-novos-plasticos/"
+        },
+        {
+          "id": "P-216",
+          "title": "Otimizar a eficiência energética da eletrólise de cloro-soda com aprendizado de máquina",
+          "theme": "Química, catálise e processos",
+          "status": "Em andamento",
+          "origin": "UFCG (dissertação, 2023)",
+          "source": "https://bdtd.ufcg.edu.br/jspui/bitstream/riufcg/32624/1/PEDRO%20AUGUSTO%20SILVA%20DE%20FREITAS%20-%20DISSERTA%c3%87%c3%83O%20%28PPGEQ%29%202023.pdf"
+        },
+        {
+          "id": "P-225",
+          "title": "Reciclar quimicamente plásticos (pirólise, solvólise, gaseificação) com energia e custo sob controle",
+          "theme": "Resíduos e circularidade",
+          "status": "Em andamento",
+          "origin": "Embrapa Agroenergia (Circular Técnica 17, out/2024)",
+          "source": "https://ainfo.cnptia.embrapa.br/digital/bitstream/doc/1169274/1/Reciclagem-quimica.pdf"
+        },
+        {
+          "id": "P-257",
+          "title": "Reciclar plástico por pirólise em fluxo contínuo na planta-piloto da Coppe/UFRJ (Ilha do Fundão), com capacidade de até 1 tonelada por dia",
+          "theme": "Resíduos e circularidade",
+          "status": "Em andamento",
+          "origin": "Petrobras com Coppe/UFRJ e IMA/UFRJ (R$ 10 milhões da Petrobras)",
+          "source": "https://inspenet.com/en/noticias/petrobras-and-coppe-ufrj-inaugurate-plastics-chemical-recycling-plant-in-rio-de-janeiro"
+        }
+      ]
+    },
+    {
+      "opportunityId": "OP-025",
+      "level": "thematic",
+      "rationale": "Temas que podem ser convertidos em pesquisa aplicada com universidade e empresa. A parceria depende de instituição/programa de pós-graduação elegível e aceite da empresa.",
+      "challenges": [
+        {
+          "id": "P-013",
+          "title": "Inovação em catalisadores",
+          "theme": "Química, catálise e processos",
+          "status": "Encerrada",
+          "origin": "ANP – NAVE (1ª edição)",
+          "source": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/arquivos/nave/nave-institucional-port.pdf"
+        },
+        {
+          "id": "P-023",
+          "title": "Tratamento de dados de análises físico-químicas",
+          "theme": "Digital, dados e automação",
+          "status": "Encerrada",
+          "origin": "ANP – NAVE (1ª edição)",
+          "source": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/arquivos/nave/nave-institucional-port.pdf"
+        },
+        {
+          "id": "P-053",
+          "title": "Recuperação e reuso de solventes industriais",
+          "theme": "Resíduos e circularidade",
+          "status": "",
+          "origin": "Catálogo (proposta nossa)",
+          "source": null
+        },
+        {
+          "id": "P-054",
+          "title": "Recuperação de metais estratégicos de resíduos e correntes secundárias",
+          "theme": "Resíduos e circularidade",
+          "status": "",
+          "origin": "Catálogo (proposta nossa)",
+          "source": null
+        },
+        {
+          "id": "P-057",
+          "title": "Valorização de CO2 em produtos químicos ou materiais",
+          "theme": "Emissões e descarbonização",
+          "status": "",
+          "origin": "Catálogo (proposta nossa)",
+          "source": null
+        },
+        {
+          "id": "P-060",
+          "title": "Catalisadores regeneráveis para biocombustíveis e e-fuels",
+          "theme": "Hidrogênio, biomassa e combustíveis",
+          "status": "",
+          "origin": "Catálogo (proposta nossa)",
+          "source": null
+        },
+        {
+          "id": "P-084",
+          "title": "Reciclar quimicamente polietileno e polipropileno multicamada (com alumínio) em nafta ou monômeros com viabilidade econômica",
+          "theme": "Resíduos e circularidade",
+          "status": "Aberto",
+          "origin": "Academia (TCC UFPE)",
+          "source": "https://repositorio.ufpe.br/bitstream/123456789/66258/1/TCC%20Thaisa%20Maria%20Nascimento.pdf"
+        },
+        {
+          "id": "P-089",
+          "title": "Recuperar metais (Mo, Ni, Co, V) e alumina de catalisadores gastos de hidrotratamento de forma economicamente viável",
+          "theme": "Resíduos e circularidade",
+          "status": "Aberto",
+          "origin": "Patentes (ex.: US 4721606, US 6180072, US 8986634)",
+          "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4721606"
+        },
+        {
+          "id": "P-102",
+          "title": "Otimizar em tempo real o consumo energético e as emissões de uma central petroquímica de primeira geração",
+          "theme": "Energia e utilidades",
+          "status": "Resolvido",
+          "origin": "USP (monografia, 2023)",
+          "source": "https://bdta.abcd.usp.br/directbitstream/90a1bbce-e809-4ab1-a1fa-12a6323ab802/MariaAlicePintoFerrazLuzAranha22.pdf"
+        },
+        {
+          "id": "P-103",
+          "title": "Levar gêmeo digital de processo a plantas médias, com retorno mensurável sem pacote de alto custo",
+          "theme": "Química, catálise e processos",
+          "status": "Em andamento",
+          "origin": "AVEVA (casos de fornecedor: Cosmo Oil, SCG Chemicals)",
+          "source": "https://noticias.portaldaindustria.com.br/noticias/inovacao-e-tecnologia/senai-e-bndes-disponibilizam-r-447-milhoes-para-empresas-de-tecnologia-industrial/"
+        },
+        {
+          "id": "P-216",
+          "title": "Otimizar a eficiência energética da eletrólise de cloro-soda com aprendizado de máquina",
+          "theme": "Química, catálise e processos",
+          "status": "Em andamento",
+          "origin": "UFCG (dissertação, 2023)",
+          "source": "https://bdtd.ufcg.edu.br/jspui/bitstream/riufcg/32624/1/PEDRO%20AUGUSTO%20SILVA%20DE%20FREITAS%20-%20DISSERTA%c3%87%c3%83O%20%28PPGEQ%29%202023.pdf"
+        }
+      ]
+    }
+  ]
+}

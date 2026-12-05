@@ -10,7 +10,8 @@
  *   id, t=título, o=quem colocou, situacao (Aberto, Em andamento, Encerrada, Resolvido),
  *   origem (Demanda, Solução de estudante, Ideia nossa, Pesquisa ou método, Sem status),
  *   m=macroárea, g=tema, a=aderência, l=link da fonte, d=data da fonte (texto livre),
- *   prazo e verificado_em (AAAA-MM-DD, opcionais), p=ids relacionados, ds=fichas DS.
+ *   prazo e verificado_em (AAAA-MM-DD, opcionais), p=ids relacionados,
+ *   pt=tipo das relações que não são "similar" ({id: "depende" | "complementa"}), ds=fichas DS.
  *   Cada item tem situacao OU origem; sem situacao o app mostra "Sem situação" (ponto apagado).
  */
 
@@ -98,6 +99,7 @@ function normalize(raw) {
     link: /^https?:\/\//i.test(raw.l || "") ? raw.l : null,   // só http(s)
     date: raw.d || "",
     related: raw.p || [],
+    relationTypes: raw.pt || {},   // só os tipos diferentes de "similar"
     ds: raw.ds || [],
   };
 }
@@ -109,6 +111,7 @@ fetch("data.json")
     items.forEach(item => { itemsById[item.id] = item; });
     items.forEach(item => {   // descarta relações com ids que não existem
       item.related = item.related.filter(id => itemsById[id] && id !== item.id);
+      Object.keys(item.relationTypes).forEach(id => { if (!item.related.includes(id)) delete item.relationTypes[id]; });
     });
     start();
   })
@@ -447,8 +450,34 @@ function rowHtml(item) {
     <span>${escapeHtml(item.origin || item.status)}</span><span>${escapeHtml(item.id)}</span></div></button>`;
 }
 
+// Relações do item, agrupadas pelo rótulo que descreve o vínculo. "similar" e "complementa" valem nos
+// dois sentidos; "depende" tem sentido: A depende de B aparece em A como "Depende de" e em B como "É requisito de".
+const RELATION_LABELS = {
+  out: { similar: "Parecido com", complementa: "Complementa", depende: "Depende de" },
+  in:  { similar: "Parecido com", complementa: "Complementa", depende: "É requisito de" },
+};
+const RELATION_ORDER = ["Depende de", "É requisito de", "Complementa", "Parecido com"];
+function relatedByType(item) {
+  const groups = new Map(), seen = new Set();
+  const add = (label, id) => { seen.add(id); groups.set(label, [...(groups.get(label) || []), id]); };
+  item.related.forEach(id => add(RELATION_LABELS.out[item.relationTypes[id] || "similar"], id));
+  items.forEach(other => {
+    if (!seen.has(other.id) && other.related.includes(item.id)) {
+      add(RELATION_LABELS.in[other.relationTypes[item.id] || "similar"], other.id);
+    }
+  });
+  return groups;
+}
+function relatedHtml(groups) {
+  if (!groups.size) return "";
+  const onlySimilar = groups.size === 1 && groups.has("Parecido com");   // caso comum: mantém o título antigo
+  const section = label => `<div class="meta">${onlySimilar ? "Problemas relacionados" : label}</div>`
+    + groups.get(label).map(id => rowHtml(itemsById[id])).join("");
+  return `<div class="related">${RELATION_ORDER.filter(label => groups.has(label)).map(section).join("")}</div>`;
+}
+
 function detailHtml(item) {
-  const relatedIds = new Set([...item.related, ...items.filter(other => other.related.includes(item.id)).map(other => other.id)]);
+  const relatedGroups = relatedByType(item);
   const field = (label, value) => `<dt>${label}</dt><dd>${escapeHtml(value || "—")}</dd>`;
   return `<div class="detail"><button id="back">← Voltar à lista</button>
     <h2>${escapeHtml(item.title)}</h2>
@@ -458,7 +487,7 @@ function detailHtml(item) {
     ${item.link
       ? `<p><a href="${escapeHtml(item.link)}" target="_blank" rel="noopener noreferrer">Abrir a fonte original</a></p>`
       : '<p class="meta">Sem link de origem verificado.</p>'}
-    ${relatedIds.size ? `<div class="related"><div class="meta">Problemas relacionados</div>${[...relatedIds].map(id => rowHtml(itemsById[id])).join("")}</div>` : ""}
+    ${relatedHtml(relatedGroups)}
   </div>`;
 }
 

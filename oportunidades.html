@@ -23,7 +23,7 @@ h2{font-size:20px;margin:28px 0 12px}.cards{display:grid;grid-template-columns:r
 <div class="top"><div class="brand">Radar de inovação · nova camada</div><a class="back" href="./">← Voltar ao Radar</a></div>
 <h1>Desafios reais. Oportunidades que podem valer milhões.</h1>
 <p>Encontre recursos para desenvolver soluções, conheça competições e conecte desafios industriais a empresas, startups e centros de pesquisa.</p>
-<div class="stats"><div class="stat"><b id="total-volume">—</b><span>volume anunciado nas oportunidades em destaque*</span></div><div class="stat"><b id="open-count">—</b><span>chamadas com prazo futuro informado</span></div><div class="stat"><b id="award-count">—</b><span>competições com premiação cadastrada</span></div></div>
+<div class="stats"><div class="stat"><b id="total-volume">—</b><span>volume anunciado nas oportunidades em destaque*</span></div><div class="stat"><b id="open-count">—</b><span>oportunidades abertas com prazo futuro informado</span></div><div class="stat"><b id="award-count">—</b><span>competições com premiação cadastrada</span></div></div>
 </div></header>
 <main class="wrap">
 <div class="toolbar" role="group" aria-label="Filtrar oportunidades">
@@ -37,14 +37,14 @@ h2{font-size:20px;margin:28px 0 12px}.cards{display:grid;grid-template-columns:r
 <h2>Como usar esta vitrine</h2>
 <p style="color:var(--muted);max-width:780px">Escolha uma oportunidade, confira as regras na fonte oficial e identifique os desafios do Radar que se conectam ao tema. A próxima evolução é permitir que cada oportunidade seja vinculada a vários desafios e que interessados manifestem intenção de participar.</p>
 </main>
-<footer class="wrap foot">Radar de Oportunidades · Protótipo inicial · Conteúdo sujeito à verificação periódica nas fontes oficiais.<br>* Soma ilustrativa dos montantes anunciados para as duas chamadas em destaque; não significa verba disponível para qualquer proponente.</footer>
+<footer class="wrap foot">Radar de Oportunidades · Protótipo inicial · Conteúdo sujeito à verificação periódica nas fontes oficiais.<br>* Soma apenas os montantes explicitamente selecionados para o indicador; crédito, carteiras agregadas, prêmios e oportunidades sem orçamento divulgado ficam fora do total.</footer>
 <script>
 const buttons=[...document.querySelectorAll("[data-filter]")];
 const search=document.querySelector("#search");
 const cardsRoot=document.querySelector("#cards");
 const empty=document.querySelector("#empty");
 let filter="all";
-const typeNames={funding:"Financiamento",award:"Prêmio e competição",partner:"Parceria"};
+const typeNames={funding:"Financiamento",award:"Prêmio e competição",partner:"Parceria e desafio tecnológico"};
 const esc=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const money=value=>new Intl.NumberFormat("pt-BR",{style:"currency",currency:"BRL",maximumFractionDigits:1,notation:"compact"}).format(value);
 function renderCard(item){

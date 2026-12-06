@@ -1,5 +1,7 @@
 # Backlog do Radar de inovação (atualizado em 06/12/2026)
 
+> **Aviso:** as pendências deste projeto agora são mantidas no repositório central `projetoindustrial/backlog` (privado), no arquivo `projetos/radar-inovacao.md`. Atualize lá, não aqui. Este arquivo ficou como cópia de 06/12/2026.
+
 Checklist de conferência. Marque com [x] quando conferir. Nada aqui está publicado como verdade fechada.
 
 ## 1. Conferir no site publicado

@@ -1,5 +1,7 @@
 # Radar de inovação
 
+> **Aviso:** as pendências deste projeto agora são mantidas no repositório central `projetoindustrial/backlog` (privado), no arquivo `projetos/radar-inovacao.md`. Atualize lá, não aqui.
+
 Mapa interativo de problemas e desafios da indústria química e petroquímica: indicadores por macroárea, grafo e lista filtrável.
 
 - Cada item aponta para a fonte original; os textos das fontes não são reproduzidos aqui.

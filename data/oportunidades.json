@@ -977,8 +977,8 @@
       "type": [
         "partner"
       ],
-      "status": "open",
-      "statusLabel": "Propostas até 11/12/2026",
+      "status": "historical",
+      "statusLabel": "Submissão encerrada em 11/12/2026",
       "title": "CNPq/CAPES — Programa MAI/DAI 2026: mestrado e doutorado em parceria com empresas",
       "amountLabel": "Bolsas de mestrado e doutorado — sem orçamento global informado no resumo oficial",
       "amountValueBRL": null,
@@ -986,7 +986,7 @@
       "amountNote": "A chamada apoia formação e pesquisa acadêmica em parceria com empresas. Não é subvenção direta ou verba livre para a empresa; o orçamento total não foi incluído no indicador financeiro.",
       "summary": "Estimula pesquisas de mestrado e doutorado em universidades em parceria com empresas, aproximando problemas empresariais de projetos acadêmicos de inovação. Pode ser uma rota para estruturar pesquisa aplicada e formação de especialistas em temas da indústria química e petroquímica.",
       "deadline": "2026-12-11",
-      "deadlineLabel": "11/12/2026 — submissão de propostas pela instituição executora",
+      "deadlineLabel": "11/12/2026 — submissão pela instituição executora (encerrada)",
       "eligibility": "Instituições de ensino superior e programas de pós-graduação elegíveis submetem as propostas; empresas participam como parceiras institucionais, conforme chamada e anexos.",
       "institutions": "CNPq + CAPES",
       "relatedChallenges": [
@@ -1020,7 +1020,7 @@
           "url": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/formacao-de-recursos-humanos-em-areas-estrategicas/parceria-capes-cnpq/programa-de-mestrado-e-doutorado-academico-para-inovacao-mai-dai"
         }
       ],
-      "verifiedAt": "2026-12-05",
+      "verifiedAt": "2026-12-06",
       "featured": true
     },
     {

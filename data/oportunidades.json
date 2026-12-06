@@ -568,8 +568,8 @@
       "type": [
         "partner"
       ],
-      "status": "open",
-      "statusLabel": "Aberto — pré-propostas",
+      "status": "historical",
+      "statusLabel": "Prazo de pré-propostas encerrado em 10/12/2026",
       "title": "Petrobras — Sistema de Estabilização e Rotação de Cargas Suspensas",
       "amountLabel": "Apoio a teste em ambiente real — valor não divulgado",
       "amountValueBRL": null,
@@ -577,7 +577,7 @@
       "amountNote": "A Petrobras descreve o mecanismo de apoio, mas não divulga o orçamento desta oportunidade. Não estimar valor.",
       "summary": "Desenvolver sistema automatizado acoplado a guindaste, com sensores e algoritmos de controle para estabilizar cargas suspensas e permitir rotação remota de 360°, reduzindo intervenção manual e riscos operacionais.",
       "deadline": "2026-12-10",
-      "deadlineLabel": "10/12/2026 — pré-propostas",
+      "deadlineLabel": "10/12/2026 — pré-propostas encerradas",
       "eligibility": "Empresas, ICTs, startups e fornecedores de tecnologia, conforme requisitos do desafio.",
       "institutions": "Petrobras — Conexões para Inovação, módulo Aquisição de Soluções",
       "relatedChallenges": [

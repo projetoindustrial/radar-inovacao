@@ -1,20 +1,26 @@
 # Backlog do Radar de inovação (atualizado em 06/12/2026)
 
-Itens pendentes, com o motivo de cada um. Nada aqui está publicado como verdade fechada.
+Checklist de conferência. Marque com [x] quando conferir. Nada aqui está publicado como verdade fechada.
 
-## Validação humana (pendente do responsável)
-- Ligações temáticas de OP-027, OP-029 e OP-030 e de OP-028 (exceto P-239, que é correspondência direta). Ficam marcadas como "aderência temática a validar".
+## 1. Conferir no site publicado
+- [ ] `oportunidades.html`: OP-026 a OP-030 aparecem; "em preparação" = 3
+- [ ] `conexoes.html`: 273 desafios e 94 ligações
+- [ ] `funding-macroareas.html`: tabela por macroárea carrega; sem valores de payback ou ROI
+- [ ] Settings > Pages no GitHub: último build sem erro
 
-## Divergências de fonte
-- OP-026 Presiq: teto anual da modalidade investimento. EY e Eixos dizem R$ 500 mi por ano; a Folha cita R$ 2,5 bi, em outro escopo. O registro usa R$ 500 mi e a divergência segue marcada na observação.
+## 2. Conferir em fonte oficial
+- [ ] Eletrolisador Nacional (OP-028): habilitação até 05/10/2026 e resultado final até 30/12/2026, no portal da Finep (chamadas públicas, "eletrolisador nacional"). Hoje só a imprensa confirma.
+- [ ] Eletrolisador Nacional (OP-028): resultado final já publicado? Não localizado.
+- [ ] Presiq (OP-026): teto da modalidade investimento. Decreto 13.196 no Planalto e site do MDIC. Fontes divergem: R$ 500 mi por ano (EY, Eixos) x R$ 2,5 bi (Folha).
+- [ ] Presiq (OP-026): edital de seleção da modalidade investimento publicado no MDIC? Não localizado.
+- [ ] PHBC (OP-027): procedimento concorrencial do Ministério da Fazenda publicado? Não localizado.
 
-## Prazos a conferir no portal oficial
-- OP-028 Eletrolisador: envio até 21/09/2026 confirmado; habilitação até 05/10 e resultado final até 30/12/2026 vêm da imprensa. Resultado final não localizado.
-- OP-026 Presiq: edital de seleção da modalidade investimento não localizado. Vigência começa em 01/01/2027.
-- OP-027 PHBC: procedimento concorrencial do Ministério da Fazenda ainda não publicado.
+## 3. Decisões editoriais
+- [ ] Validar ligações temáticas de OP-027, OP-029 e OP-030, e de OP-028 exceto P-239 (correspondência direta). Ficam como "aderência temática a validar".
+- [ ] Decidir se OP-026 (Presiq) continua sem desafios ligados, por ser programa de modernização geral.
 
-## Fora do escopo por falta de fonte
-- Payback e ROI citados nos pacotes originais.
-- FIP Transição Energética (BNDES/Petrobras/Finep): não confirmei se está recebendo propostas.
-- CIF e BNDES/Banco Mundial: não verificados.
-- Planilhas .xlsx dos pacotes: contêm exemplos hipotéticos.
+## 4. Fora do escopo por falta de fonte
+- [ ] Payback e ROI citados nos pacotes originais (sem fonte primária).
+- [ ] FIP Transição Energética (BNDES/Petrobras/Finep): confirmar se recebe propostas.
+- [ ] CIF e BNDES/Banco Mundial: não verificados.
+- [ ] Planilhas .xlsx dos pacotes: contêm exemplos hipotéticos.

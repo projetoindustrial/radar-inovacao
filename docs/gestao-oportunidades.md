@@ -115,7 +115,7 @@ Foram incluídos cinco registros a partir dos pacotes de Emissões e descarboniz
 - OP-029 Finep Economia Circular e Cidades Sustentáveis (R$ 150 milhões): encerrada em 31/08/2026; já contida em OP-005.
 - OP-030 Centro de Competência Embrapii em Hidrogênio (UFPR): R$ 60 milhões do FNDCT para estruturar o centro, não para empresas; registrado como parceiro ICT.
 
-Os cinco registros ainda não têm desafios associados (`relatedChallenges` vazio) e não constam em `data/matriz-conexoes.json`; a associação deve ser validada por uma pessoa. Os intervalos de payback e ROI dos pacotes não foram publicados porque não trazem fonte primária.
+Ligações com desafios foram registradas em 05/12/2026 (ver subseção abaixo); continuam sujeitas à validação humana. Os intervalos de payback e ROI dos pacotes não foram publicados porque não trazem fonte primária.
 
 ### Ligações registradas em 05/12/2026
 - OP-028 com P-239 como correspondência direta (mesmo edital). Demais ligações de OP-027, OP-028, OP-029 e OP-030 são aderência temática a validar. OP-026 (Presiq) permanece sem desafios associados, por ser um programa de modernização geral.

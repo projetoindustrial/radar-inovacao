@@ -646,8 +646,8 @@
       "type": [
         "partner"
       ],
-      "status": "open",
-      "statusLabel": "Aberto — pré-propostas",
+      "status": "historical",
+      "statusLabel": "Prazo de pré-propostas encerrado em 18/12/2026",
       "title": "Petrobras — CTPP: limpeza de dutos submarinos com PIG propelido por flexitubo",
       "amountLabel": "Cooperação tecnológica — valor não divulgado",
       "amountValueBRL": null,
@@ -655,7 +655,7 @@
       "amountNote": "O desafio prevê desenvolvimento até protótipo, com testes em bancada e em ambiente real da Petrobras. Valor financeiro não publicado.",
       "summary": "Desenvolver PIG vazado propelido pneumaticamente por nitrogênio ou por motor hidráulico alimentado via flexitubo para limpar dutos submarinos em descomissionamento, reduzindo dependência de sondas e custo operacional.",
       "deadline": "2026-12-18",
-      "deadlineLabel": "18/12/2026 — pré-propostas",
+      "deadlineLabel": "18/12/2026 — pré-propostas encerradas",
       "eligibility": "Empresas e ICTs aptas a desenvolver e testar protótipos para aplicação offshore.",
       "institutions": "Petrobras — Conexões para Inovação, módulo Cooperações Tecnológicas",
       "relatedChallenges": [

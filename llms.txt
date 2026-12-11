@@ -1,0 +1,19 @@
+# Radar de inovação: problemas abertos da química e petroquímica
+
+> Mapa interativo de 273 problemas e desafios de inovação da indústria química e petroquímica, com links para as fontes.
+
+## Páginas
+- [Mapa interativo](https://projetoindustrial.github.io/radar-inovacao/)
+- [Conexões](https://projetoindustrial.github.io/radar-inovacao/conexoes.html)
+- [Oportunidades](https://projetoindustrial.github.io/radar-inovacao/oportunidades.html)
+- [Macroáreas de fomento](https://projetoindustrial.github.io/radar-inovacao/funding-macroareas.html)
+
+## Dados
+- [data.json](https://projetoindustrial.github.io/radar-inovacao/data.json)
+- [matriz-conexoes.json](https://projetoindustrial.github.io/radar-inovacao/data/matriz-conexoes.json)
+- [oportunidades.json](https://projetoindustrial.github.io/radar-inovacao/data/oportunidades.json)
+
+## Aviso
+Cada problema aponta para a sua fonte; confirme na fonte antes de usar.
+
+Índice geral: [Projeto Industrial](https://projetoindustrial.github.io/)

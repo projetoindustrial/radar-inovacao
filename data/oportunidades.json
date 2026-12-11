@@ -607,8 +607,8 @@
       "type": [
         "partner"
       ],
-      "status": "open",
-      "statusLabel": "Aberto — pré-propostas",
+      "status": "historical",
+      "statusLabel": "Prazo de pré-propostas encerrado em 17/12/2026",
       "title": "Petrobras — Manufatura Aditiva Metálica para Peças Críticas",
       "amountLabel": "Oportunidade de validação e fornecimento — valor não divulgado",
       "amountValueBRL": null,
@@ -616,7 +616,7 @@
       "amountNote": "Não há orçamento público informado para o desafio. A solução precisa cobrir o ciclo digital e industrial completo, não apenas imprimir a peça.",
       "summary": "Buscar soluções de manufatura aditiva metálica para suprimento de peças críticas em ativos offshore e industriais, incluindo qualificação, rastreabilidade e cadeia digital de fornecimento.",
       "deadline": "2026-12-17",
-      "deadlineLabel": "17/12/2026 — pré-propostas",
+      "deadlineLabel": "17/12/2026 — pré-propostas encerradas",
       "eligibility": "Empresas, startups e fornecedores de tecnologia com capacidade de fornecimento e qualificação de componentes críticos.",
       "institutions": "Petrobras — Conexões para Inovação, módulo Aquisição de Soluções",
       "relatedChallenges": [
@@ -689,8 +689,8 @@
       "type": [
         "partner"
       ],
-      "status": "open",
-      "statusLabel": "Aberto — pré-propostas",
+      "status": "historical",
+      "statusLabel": "Prazo de pré-propostas encerrado em 17/12/2026",
       "title": "Petrobras — Remoção offshore de Bend Stiffener em plataformas",
       "amountLabel": "Aquisição de solução — valor não divulgado",
       "amountValueBRL": null,
@@ -698,7 +698,7 @@
       "amountNote": "A chamada não informa valor de contratação ou apoio. Escopo divulgado: ferramentas específicas para remoção rápida e de baixo custo.",
       "summary": "Desenvolver ferramentas e métodos para remover Bend Stiffener em plataformas offshore com maior rapidez e menor custo, desafio de manutenção e intervenção em sistemas submarinos.",
       "deadline": "2026-12-17",
-      "deadlineLabel": "17/12/2026 — pré-propostas",
+      "deadlineLabel": "17/12/2026 — pré-propostas encerradas",
       "eligibility": "Empresas, startups e fornecedores de soluções tecnológicas, conforme regras da oportunidade.",
       "institutions": "Petrobras — Conexões para Inovação, módulo Aquisição de Soluções",
       "relatedChallenges": [

@@ -769,8 +769,8 @@
       "type": [
         "partner"
       ],
-      "status": "open",
-      "statusLabel": "Aberto — captação de soluções",
+      "status": "historical",
+      "statusLabel": "Captação de soluções do ciclo 4 encerrada em 31/12/2026",
       "title": "Petrobras — Radar de Soluções, Ciclo 4 (4º trimestre de 2026)",
       "amountLabel": "Conexão com portfólios de PD&I — sem valor fixo divulgado",
       "amountValueBRL": null,
@@ -778,7 +778,7 @@
       "amountNote": "Não é edital com orçamento garantido. É mecanismo de prospecção e conexão de startups com portfólios de pesquisa e desenvolvimento da Petrobras.",
       "summary": "Chamada contínua para startups e empresas apresentarem soluções que envolvam PD&I e possam se conectar aos portfólios tecnológicos da Petrobras. Produtos comerciais sem componente de pesquisa e desenvolvimento não se enquadram.",
       "deadline": "2026-12-31",
-      "deadlineLabel": "31/12/2026 — prazo informado para o ciclo 4",
+      "deadlineLabel": "31/12/2026 — prazo informado para o ciclo 4 (encerrado)",
       "eligibility": "Empresas e startups com solução que envolva PD&I e aderência aos portfólios tecnológicos da Petrobras.",
       "institutions": "Petrobras — Conexões para Inovação, módulo Startups",
       "relatedChallenges": [

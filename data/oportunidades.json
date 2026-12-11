@@ -728,8 +728,8 @@
       "type": [
         "partner"
       ],
-      "status": "open",
-      "statusLabel": "Aberto — pré-propostas",
+      "status": "historical",
+      "statusLabel": "Prazo de pré-propostas encerrado em 23/12/2026",
       "title": "Petrobras — Prevenção de quedas de IBC e FIBC",
       "amountLabel": "Aquisição de solução — valor não divulgado",
       "amountValueBRL": null,
@@ -737,7 +737,7 @@
       "amountNote": "O desafio não informa orçamento ou valor por projeto. A solução deve melhorar içamento, contenção secundária e distribuição de esforços.",
       "summary": "Soluções de dispositivos, sistemas ou interfaces de içamento para prevenir quedas de contentores IBC e FIBC, aumentar a segurança no manuseio e transporte e reduzir riscos de alta severidade.",
       "deadline": "2026-12-23",
-      "deadlineLabel": "23/12/2026 — pré-propostas",
+      "deadlineLabel": "23/12/2026 — pré-propostas encerradas",
       "eligibility": "Empresas, startups e fornecedores de tecnologia com soluções de movimentação de cargas e segurança industrial.",
       "institutions": "Petrobras — Conexões para Inovação, módulo Aquisição de Soluções",
       "relatedChallenges": [

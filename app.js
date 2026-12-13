@@ -582,8 +582,30 @@ function showTab(name) {   // só tem efeito visual no celular (ver style.css)
   el.tabIndicators.setAttribute("aria-selected", name === "indicators");
   el.tabGraph.setAttribute("aria-selected", name === "graph");
   el.tabList.setAttribute("aria-selected", name === "list");
+  [["indicators", el.tabIndicators], ["graph", el.tabGraph], ["list", el.tabList]]
+    .forEach(([nome, tab]) => { tab.tabIndex = nome === name ? 0 : -1; });   // só a aba ativa entra na ordem do Tab; as setas movem entre as abas
   if (name === "indicators") renderIndicators();
   if (name === "graph") { fitView(); drawGraph(); }
+}
+
+// Padrão WAI-ARIA de abas: setas esquerda/direita, Home e End movem e ativam a aba.
+function bindTabKeys() {
+  const tabs = [el.tabIndicators, el.tabGraph, el.tabList];
+  const names = ["indicators", "graph", "list"];
+  tabs.forEach((tab, i) => {
+    tab.onkeydown = event => {
+      const last = tabs.length - 1;
+      let next = null;
+      if (event.key === "ArrowRight") next = i === last ? 0 : i + 1;
+      else if (event.key === "ArrowLeft") next = i === 0 ? last : i - 1;
+      else if (event.key === "Home") next = 0;
+      else if (event.key === "End") next = last;
+      if (next === null) return;
+      event.preventDefault();
+      showTab(names[next]);
+      tabs[next].focus();
+    };
+  });
 }
 
 function bindControls() {
@@ -594,6 +616,7 @@ function bindControls() {
   el.tabIndicators.onclick = () => showTab("indicators");
   el.tabGraph.onclick = () => showTab("graph");
   el.tabList.onclick = () => showTab("list");
+  bindTabKeys();
   bindGraphEvents();
 
   new ResizeObserver(() => {

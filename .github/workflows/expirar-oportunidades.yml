@@ -1,0 +1,50 @@
+# Encerra sozinho, pelo prazo, as oportunidades abertas de data/oportunidades.json (backlog #399).
+# Todo dia às 03:30 em Brasília (06:30 UTC). O GitHub pode atrasar execuções agendadas por várias horas.
+# Só toca em data/oportunidades.json; falha => e-mail do GitHub para quem editou este agendamento
+# (este repositório tem Issues desligadas de propósito) e mensagem no resumo da execução.
+name: Encerrar oportunidades vencidas
+
+on:
+  schedule:
+    - cron: "30 6 * * *"
+  workflow_dispatch:
+    inputs:
+      simular:
+        description: "Só mostrar o que seria encerrado, sem gravar"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write   # só para gravar data/oportunidades.json
+
+concurrency:
+  group: expirar-oportunidades
+
+jobs:
+  expirar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Testes (sem rede)
+        run: python3 scripts/teste_expirar_oportunidades.py
+
+      - name: Encerrar o que venceu
+        run: python3 scripts/expirar_oportunidades.py ${{ inputs.simular && '--simular' || '' }}
+
+      - name: Gravar no repositório (só se mudou)
+        run: |
+          if git diff --quiet -- data/oportunidades.json; then echo "Nada a gravar."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/oportunidades.json
+          git commit -m "oportunidades: encerra por prazo ($(TZ=America/Sao_Paulo date +%F))"
+          git pull --rebase -q
+          git push
+
+      - name: Avisar falha no resumo da execução
+        if: failure()
+        run: |
+          echo "### A rotina de encerramento por prazo falhou" >> "$GITHUB_STEP_SUMMARY"
+          echo "Veja o passo que falhou acima. Até corrigir, oportunidades vencidas continuam como abertas no site; encerre à mão (status, statusLabel, deadlineLabel) e registre no backlog #399." >> "$GITHUB_STEP_SUMMARY"

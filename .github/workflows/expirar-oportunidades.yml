@@ -1,8 +1,9 @@
-# Encerra sozinho, pelo prazo, as oportunidades abertas de data/oportunidades.json (backlog #399).
+# Encerra sozinho, pelo prazo, as oportunidades abertas (data/oportunidades.json) e os problemas Aberto
+# (data.json + lista estática do index.html) (backlog #399).
 # Todo dia às 03:30 em Brasília (06:30 UTC). O GitHub pode atrasar execuções agendadas por várias horas.
-# Só toca em data/oportunidades.json; falha => e-mail do GitHub para quem editou este agendamento
+# Só toca em data/oportunidades.json, data.json e index.html; falha => e-mail do GitHub para quem editou este agendamento
 # (este repositório tem Issues desligadas de propósito) e mensagem no resumo da execução.
-name: Encerrar oportunidades vencidas
+name: Encerrar vencidos (oportunidades e problemas)
 
 on:
   schedule:
@@ -28,18 +29,23 @@ jobs:
       - uses: actions/checkout@v7
 
       - name: Testes (sem rede)
-        run: python3 scripts/teste_expirar_oportunidades.py
+        run: |
+          python3 scripts/teste_expirar_oportunidades.py
+          python3 scripts/teste_expirar_problemas.py
 
-      - name: Encerrar o que venceu
+      - name: Encerrar oportunidades vencidas
         run: python3 scripts/expirar_oportunidades.py ${{ inputs.simular && '--simular' || '' }}
+
+      - name: Encerrar problemas vencidos e refazer a lista estática
+        run: python3 scripts/expirar_problemas.py ${{ inputs.simular && '--simular' || '' }}
 
       - name: Gravar no repositório (só se mudou)
         run: |
-          if git diff --quiet -- data/oportunidades.json; then echo "Nada a gravar."; exit 0; fi
+          if git diff --quiet -- data/oportunidades.json data.json index.html; then echo "Nada a gravar."; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/oportunidades.json
-          git commit -m "oportunidades: encerra por prazo ($(TZ=America/Sao_Paulo date +%F))"
+          git add data/oportunidades.json data.json index.html
+          git commit -m "vencidos: encerra por prazo ($(TZ=America/Sao_Paulo date +%F))"
           git pull --rebase -q
           git push
 
@@ -47,4 +53,4 @@ jobs:
         if: failure()
         run: |
           echo "### A rotina de encerramento por prazo falhou" >> "$GITHUB_STEP_SUMMARY"
-          echo "Veja o passo que falhou acima. Até corrigir, oportunidades vencidas continuam como abertas no site; encerre à mão (status, statusLabel, deadlineLabel) e registre no backlog #399." >> "$GITHUB_STEP_SUMMARY"
+          echo "Veja o passo que falhou acima. Até corrigir, itens vencidos continuam como abertos no site; encerre à mão (oportunidades: status, statusLabel, deadlineLabel; problemas: pela planilha e pelo build do repositório privado) e registre no backlog #399." >> "$GITHUB_STEP_SUMMARY"

@@ -23,6 +23,7 @@ class H(http.server.BaseHTTPRequestHandler):
         elif p == "/head405": self._r(405 if self.command == "HEAD" else 200)
         elif p == "/head404": self._r(404 if self.command == "HEAD" else 200)
         elif p == "/gone": self._r(404)
+        elif p == "/remo%C3%A7%C3%A3o-met%C3%A1lica?language=pt_BR": self._r(200)      # o que o servidor recebe do link com acento
         elif p == "/gone410": self._r(410)
         elif p == "/redir": self._r(301, "/ok")
         elif p == "/sembarra": self._r(301, "/sembarra/")
@@ -50,6 +51,19 @@ try:
     r = c("/lento", timeout=0.5, tentativas=1); ok(r["estado"] == "incerto" and "tempo" in r["detalhe"], "tempo esgotado: incerto")
     FLAKY["n"] = 0; r = c("/flaky", tentativas=2);  ok(r["estado"] == "ok", "falha passageira some na segunda tentativa")
     FLAKY["n"] = 0; r = c("/flaky", tentativas=1);  ok(r["estado"] == "incerto", "com uma tentativa só, a falha passageira fica incerta")
+    # links com acento (IRI): normalizados antes de pedir; o que já está como %XX não é codificado de novo
+    ok(vl.normalizar("http://h.com/remoção-offshore?language=pt_BR") == "http://h.com/remo%C3%A7%C3%A3o-offshore?language=pt_BR", "acentos viram %XX")
+    ok(vl.normalizar("http://h.com/piloto-cont%C3%ADnuo?x=a%20b") == "http://h.com/piloto-cont%C3%ADnuo?x=a%20b", "%XX existente não é codificado de novo")
+    ok(vl.normalizar("http://bücher.example:8080/a b") == "http://xn--bcher-kva.example:8080/a%20b", "host internacional vira punycode e a porta é mantida")
+    r = c("/remoção-metálica?language=pt_BR"); ok(r["estado"] == "ok", "link com acento é conferido (antes estourava UnicodeEncodeError e ficava incerto)")
+    # TLS: certificado não verificável vira incerto com explicação
+    import ssl, urllib.request
+    abrir = urllib.request.urlopen
+    def falha_tls(*a, **k): raise urllib.error.URLError(ssl.SSLCertVerificationError("certificate verify failed: unable to get local issuer certificate"))
+    urllib.request.urlopen = falha_tls
+    r = vl.checar("https://servidor-sem-intermediario.example/", tentativas=1, pausa=0)
+    urllib.request.urlopen = abrir
+    ok(r["estado"] == "incerto" and r["detalhe"].startswith("TLS: certificado"), "erro de certificado: incerto, com explicação (não quebrado)")
     # DNS: simulado, para o teste não depender da rede do ambiente
     original = vl._pedir
     vl._pedir = lambda *a, **k: (None, a[0], "dns")

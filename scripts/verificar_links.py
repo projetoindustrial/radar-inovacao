@@ -12,7 +12,7 @@ Estados:
   quebrado  404 ou 410 confirmados com GET, ou o domínio não resolve, nas duas tentativas. Só estes fazem o script sair com código 1
   incerto   403/429/5xx, tempo esgotado, erro de TLS ou de conexão: muitos sites bloqueiam robôs ou oscilam; vira aviso, não falha
 Roda de segunda no GitHub Actions (.github/workflows/verificar-links.yml); sem rede para o teste (scripts/teste_verificar_links.py)."""
-import argparse, concurrent.futures, datetime, json, os, re, socket, sys, threading, time, urllib.error, urllib.parse, urllib.request
+import argparse, concurrent.futures, datetime, json, os, re, socket, ssl, sys, threading, time, urllib.error, urllib.parse, urllib.request
 
 UA = "Mozilla/5.0 (compatible; RadarInovacao-VerificadorDeLinks/1.0; +https://projetoindustrial.github.io/radar-inovacao/)"
 CAMPOS_URL = {"l", "url"}
@@ -49,8 +49,22 @@ def coletar(raiz):
     return achados
 
 
+def normalizar(url):
+    """URL com acentos (IRI) vira ASCII percent-encoded, sem codificar de novo o que já está como %XX; host internacional vira punycode.
+    Sem isso o urllib estoura UnicodeEncodeError em links como .../remoção-offshore-de-bend-stiffener."""
+    p = urllib.parse.urlsplit(url)
+    seguros = "/%:@&=+$,;!~*'()-._"
+    host = p.hostname or ""
+    try:
+        host = host.encode("idna").decode("ascii")
+    except UnicodeError:
+        pass
+    netloc = host + (":%d" % p.port if p.port else "")
+    return urllib.parse.urlunsplit((p.scheme, netloc, urllib.parse.quote(p.path, safe=seguros), urllib.parse.quote(p.query, safe=seguros + "?"), ""))
+
+
 def _pedir(url, metodo, timeout):
-    req = urllib.request.Request(url, method=metodo, headers={"User-Agent": UA, "Accept": "*/*"})
+    req = urllib.request.Request(normalizar(url), method=metodo, headers={"User-Agent": UA, "Accept": "*/*"})
     try:
         with urllib.request.urlopen(req, timeout=timeout) as r:
             return r.status, r.geturl(), ""
@@ -58,6 +72,8 @@ def _pedir(url, metodo, timeout):
         return e.code, url, ""
     except urllib.error.URLError as e:
         motivo = e.reason
+        if isinstance(motivo, ssl.SSLCertVerificationError):
+            return None, url, "TLS: certificado não verificável (comum quando o servidor não envia o certificado intermediário; o navegador costuma abrir)"
         return None, url, ("dns" if isinstance(motivo, socket.gaierror) else "rede: %s" % str(motivo)[:80])
     except (socket.timeout, TimeoutError):
         return None, url, "tempo esgotado"

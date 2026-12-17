@@ -1,0 +1,51 @@
+# Confere toda segunda se os links de data.json (campo l) e data/oportunidades.json (campos url) ainda abrem (backlog #376).
+# Cada URL é conferida uma vez, e o relatório ordena pelo número de itens afetados (dois PDFs da ANP sustentam dezenas de problemas).
+# Só LÊ o repositório (contents: read): não grava nada. Link quebrado (404/410 confirmados ou domínio que não resolve) deixa a execução vermelha
+# => e-mail do GitHub para quem editou este agendamento (este repositório tem Issues desligadas de propósito). Bloqueio a robôs, 5xx e tempo
+# esgotado ficam só como aviso, porque muitos sites oficiais barram robôs. Segunda 03:45 em Brasília; o GitHub pode atrasar execuções agendadas.
+name: Verificar links
+on:
+  schedule:
+    - cron: "45 6 * * 1"
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - scripts/verificar_links.py
+      - scripts/teste_verificar_links.py
+      - .github/workflows/verificar-links.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verificar-links
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Testes (servidor local, sem internet)
+        run: python3 scripts/teste_verificar_links.py
+
+      - name: Conferir os links
+        if: github.event_name != 'pull_request'
+        run: python3 scripts/verificar_links.py --saida links_relatorio.md --json links_relatorio.json
+
+      - name: Relatório no resumo da execução
+        if: always() && github.event_name != 'pull_request'
+        run: |
+          if [ -f links_relatorio.md ]; then cat links_relatorio.md >> "$GITHUB_STEP_SUMMARY"; fi
+
+      - name: Guardar o relatório
+        if: always() && github.event_name != 'pull_request'
+        uses: actions/upload-artifact@v7
+        with:
+          name: links-relatorio
+          path: |
+            links_relatorio.md
+            links_relatorio.json
+          if-no-files-found: ignore
+          retention-days: 30

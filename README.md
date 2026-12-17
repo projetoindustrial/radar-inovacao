@@ -1,5 +1,14 @@
 # Radar de inovação
 
+## Verificação semanal de links
+
+A rotina `.github/workflows/verificar-links.yml` roda toda segunda (03:45 em Brasília) e confere se os links de `data.json` (campo `l`) e de `data/oportunidades.json` (campos `url`) ainda abrem. Só lê o repositório; não grava nada.
+
+- **Cada link é conferido uma vez**, e o relatório ordena pelo número de itens afetados: dois PDFs da ANP sustentam dezenas de problemas, então um deles quebrado aparece no topo com a lista dos itens.
+- **Quebrado** (404 ou 410 confirmados com GET, ou domínio que não resolve) deixa a execução vermelha e o GitHub avisa por e-mail quem editou o agendamento. **Incerto** (403, 429, 5xx, tempo esgotado) é só aviso, porque muitos sites oficiais barram robôs. **Movido** (responde, mas em outro endereço) aparece para você atualizar o link.
+- O relatório fica no resumo da execução e no artefato `links-relatorio` (30 dias). Para rodar na hora: aba Actions, "Verificar links", Run workflow.
+- Código em `scripts/verificar_links.py`; testes em `scripts/teste_verificar_links.py` (servidor local, sem internet; rodam também nos PRs que mexem nesses arquivos).
+
 ## Vencimento automático (oportunidades e problemas)
 
 A rotina `.github/workflows/expirar-oportunidades.yml` roda todo dia às 03:30 (Brasília) e encerra, pelo prazo, o que venceu. Ela só mexe em `data/oportunidades.json`, `data.json` e `index.html`.

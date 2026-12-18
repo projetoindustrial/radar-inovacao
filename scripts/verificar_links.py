@@ -15,6 +15,7 @@ Roda de segunda no GitHub Actions (.github/workflows/verificar-links.yml); sem r
 import argparse, concurrent.futures, datetime, json, os, re, socket, ssl, sys, threading, time, urllib.error, urllib.parse, urllib.request
 
 UA = "Mozilla/5.0 (compatible; RadarInovacao-VerificadorDeLinks/1.0; +https://projetoindustrial.github.io/radar-inovacao/)"
+UA_NAVEGADOR = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 CAMPOS_URL = {"l", "url"}
 POR_SERVIDOR = 2          # no máximo 2 requisições simultâneas por servidor (a plataforma do SENAI concentra dezenas de links)
 
@@ -63,8 +64,11 @@ def normalizar(url):
     return urllib.parse.urlunsplit((p.scheme, netloc, urllib.parse.quote(p.path, safe=seguros), urllib.parse.quote(p.query, safe=seguros + "?"), ""))
 
 
-def _pedir(url, metodo, timeout):
-    req = urllib.request.Request(normalizar(url), method=metodo, headers={"User-Agent": UA, "Accept": "*/*"})
+def _pedir(url, metodo, timeout, navegador=False):
+    cab = {"User-Agent": UA, "Accept": "*/*"}
+    if navegador:                                   # alguns portais (ex.: gov.br) respondem diferente a robôs, até com 404
+        cab = {"User-Agent": UA_NAVEGADOR, "Accept": "text/html,application/pdf,application/xhtml+xml,*/*;q=0.8", "Accept-Language": "pt-BR,pt;q=0.9,en;q=0.5"}
+    req = urllib.request.Request(normalizar(url), method=metodo, headers=cab)
     try:
         with urllib.request.urlopen(req, timeout=timeout) as r:
             return r.status, r.geturl(), ""
@@ -99,7 +103,10 @@ def checar(url, timeout=25, tentativas=2, pausa=3):
             return {"estado": "ok", "codigo": cod, "final": final, "detalhe": "" if _igual(url, final) else "movido"}
         ultimo = (cod, final, erro)
         if cod in (404, 410):
-            return {"estado": "quebrado", "codigo": cod, "final": url, "detalhe": "HTTP %d" % cod}
+            c2, f2, _ = _pedir(url, "GET", timeout, navegador=True)           # só vale como quebrado se o navegador também não achar
+            if c2 is not None and 200 <= c2 < 300:
+                return {"estado": "incerto", "codigo": cod, "final": url, "detalhe": "HTTP %d para o robô, mas abre com User-Agent de navegador (portal barra robôs?): conferir à mão" % cod}
+            return {"estado": "quebrado", "codigo": cod, "final": url, "detalhe": "HTTP %d (também com User-Agent de navegador)" % cod}
         if t + 1 < tentativas:
             time.sleep(pausa)
     cod, final, erro = ultimo

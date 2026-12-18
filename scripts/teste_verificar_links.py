@@ -23,6 +23,7 @@ class H(http.server.BaseHTTPRequestHandler):
         elif p == "/head405": self._r(405 if self.command == "HEAD" else 200)
         elif p == "/head404": self._r(404 if self.command == "HEAD" else 200)
         elif p == "/gone": self._r(404)
+        elif p == "/soparabot": self._r(200 if "Chrome" in (self.headers.get("User-Agent") or "") else 404)      # 404 só para robô
         elif p == "/remo%C3%A7%C3%A3o-met%C3%A1lica?language=pt_BR": self._r(200)      # o que o servidor recebe do link com acento
         elif p == "/gone410": self._r(410)
         elif p == "/redir": self._r(301, "/ok")
@@ -42,7 +43,8 @@ try:
     r = c("/ok");        ok(r["estado"] == "ok" and r["detalhe"] == "", "200 é ok")
     r = c("/head405");   ok(r["estado"] == "ok", "HEAD 405 e GET 200: ok (cai para GET)")
     r = c("/head404");   ok(r["estado"] == "ok", "HEAD 404 e GET 200: ok (404 só vale se o GET confirmar)")
-    r = c("/gone");      ok(r["estado"] == "quebrado" and r["codigo"] == 404, "404 confirmado: quebrado")
+    r = c("/gone");      ok(r["estado"] == "quebrado" and r["codigo"] == 404 and "também com User-Agent de navegador" in r["detalhe"], "404 que o navegador também recebe: quebrado")
+    r = c("/soparabot"); ok(r["estado"] == "incerto" and r["codigo"] == 404 and "navegador" in r["detalhe"], "404 só para robô (abre com UA de navegador): incerto, não quebrado")
     r = c("/gone410");   ok(r["estado"] == "quebrado" and r["codigo"] == 410, "410: quebrado")
     r = c("/redir");     ok(r["estado"] == "ok" and r["detalhe"] == "movido" and r["final"].endswith("/ok"), "301 para outro caminho: ok mas movido")
     r = c("/sembarra");  ok(r["estado"] == "ok" and r["detalhe"] == "", "só uma barra final a mais não conta como movido")
@@ -84,7 +86,7 @@ try:
     with contextlib.redirect_stdout(buf):
         cod = vl.main(["--raiz", raiz, "--saida", saida, "--json", js, "--timeout", "3", "--tentativas", "1", "--pausa", "0"])
     ok(cod == 1, "link quebrado: código de saída 1")
-    ok(sum(1 for m, p in HITS if p == "/gone") <= 2 and sum(1 for m, p in HITS if p == "/ok") <= 2, "cada URL é conferida uma vez, mesmo com vários itens (HEAD, e GET só se preciso)")
+    ok(sum(1 for m, p in HITS if p == "/gone") == 3 and sum(1 for m, p in HITS if p == "/ok") == 2, "cada URL é conferida uma vez, mesmo com 4 itens: /gone faz HEAD, GET e GET de navegador (3, não 12); /ok leva 1 HEAD direto + 1 do redirecionamento de /redir")
     rel = open(saida, encoding="utf-8").read()
     ok("quebrados: 1 | incertos: 1 | movidos: 1 | ok: 1" in rel, "contagens por estado no cabeçalho")
     ok(rel.index("Quebrados") < rel.index("Incertos") < rel.index("Movidos"), "seções na ordem de gravidade")

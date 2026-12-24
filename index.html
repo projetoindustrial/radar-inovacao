@@ -21,6 +21,8 @@
 </style>
 </head>
 <body data-view="graph">
+<style>.pular{position:absolute;left:8px;top:-99px;z-index:100;background:#fff;color:#0b3d4f;padding:10px 14px;border:2px solid #0b3d4f;border-radius:6px}.pular:focus{top:8px}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #c77700;outline-offset:2px}</style>
+<a class="pular" href="#conteudo" onclick="var m=document.getElementById('conteudo');m.tabIndex=-1;m.focus();m.scrollIntoView();return false">Pular para o conteúdo</a>
 <header>
  <div>
   <h1>Radar de inovação</h1>
@@ -40,7 +42,7 @@
  <a href="oportunidades.html">Explorar oportunidades <span aria-hidden="true">→</span></a>
 </section>
 <div class="tabs" role="tablist" aria-label="Visões do Radar"><button role="tab" id="tab-indicators" aria-selected="false" aria-controls="indicators" tabindex="-1">Indicadores</button><button role="tab" id="tab-graph" aria-selected="true" aria-controls="graph" tabindex="0">Grafo</button><button role="tab" id="tab-list" aria-selected="false" aria-controls="panel" tabindex="-1">Lista</button></div>
-<main>
+<main id="conteudo">
  <div class="graph-box"><div id="indicators" class="indicators" aria-label="Indicadores por macroárea"></div><canvas id="graph" role="img" aria-label="Grafo de problemas agrupados por macroárea. Para navegar pelo teclado, use a busca, os filtros e a lista ao lado."></canvas>
   <div id="legend">Toque num ponto ou núcleo. Cheio: aberto ou em andamento. Anel: encerrado ou resolvido. Apagado: sem situação definida.</div>
   <div class="zoom-buttons"><button id="zoom-in" aria-label="Aproximar">+</button><button id="zoom-out" aria-label="Afastar">−</button><button id="zoom-reset" aria-label="Recentralizar">⌂</button></div>

@@ -23,7 +23,7 @@ def invariantes(dados, html):
     assert sorted(re.findall(r'<article class="row">.*?<span>(P-\d+|[A-Z]+-\d+)</span>', html)) == sorted(ids)
     assert f'<div class="counter">{len(ids)} problemas</div>' in html
     ab = sum(i["situacao"] in E.SITUACOES_ABERTAS for i in dados["itens"])
-    assert f"{len(ids)} problemas: {ab} abertos ou em andamento" in html
+    assert f"{len(ids)} problemas mapeados: {ab} abertos ou em andamento" in html
 
 
 def main():

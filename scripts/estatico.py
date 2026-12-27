@@ -39,8 +39,9 @@ def expirar_problemas(itens, hoje):
 def resumo(itens, rev, gerado_em):
     ab = sum(i["situacao"] in SITUACOES_ABERTAS for i in itens)
     alta = sum(i["a"] == "Alta" for i in itens)
-    return (f"{len(itens)} problemas: {ab} abertos ou em andamento e {alta} de alta aderência à petroquímica. "
-            f"Dados da {rev}, gerados em {gerado_em}.")
+    enc = sum(i["situacao"] == "Encerrada" for i in itens)
+    return (f"{len(itens)} problemas mapeados: {ab} abertos ou em andamento, {enc} encerrados e {alta} com alta aderência à petroquímica. "
+            f"Atualizado em {gerado_em}.")
 
 
 def renderizar(index_html, itens, rev, gerado_em):

@@ -23,7 +23,7 @@ def invariantes(dados, html):
     assert sorted(re.findall(r'<article class="row">.*?<span>(P-\d+|[A-Z]+-\d+)</span>', html)) == sorted(ids)
     assert f'<div class="counter">{len(ids)} problemas</div>' in html
     ab = sum(i["situacao"] in E.SITUACOES_ABERTAS for i in dados["itens"])
-    assert f"{len(ids)} problemas: {ab} abertos ou em andamento" in html
+    assert f"{len(ids)} problemas mapeados: {ab} abertos ou em andamento" in html
 
 
 def main():
@@ -66,7 +66,7 @@ def main():
             assert (b["situacao"] == "Encerrada") == (a["situacao"] == "Encerrada" or bool(deve)), a["id"]
             assert {k: v for k, v in a.items() if k != "situacao"} == {k: v for k, v in b.items() if k != "situacao"}
         invariantes(novo, h)
-        assert "Dados da rev8.9, gerados em 01/01/2099." in h
+        assert "Atualizado em 01/01/2099." in h
         antes_ab = sum(i["situacao"] in E.SITUACOES_ABERTAS for i in real_d["itens"])
         depois_ab = sum(i["situacao"] in E.SITUACOES_ABERTAS for i in novo["itens"])
         assert depois_ab < antes_ab, (antes_ab, depois_ab)

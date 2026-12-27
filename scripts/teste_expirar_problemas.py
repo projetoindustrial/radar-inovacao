@@ -66,7 +66,7 @@ def main():
             assert (b["situacao"] == "Encerrada") == (a["situacao"] == "Encerrada" or bool(deve)), a["id"]
             assert {k: v for k, v in a.items() if k != "situacao"} == {k: v for k, v in b.items() if k != "situacao"}
         invariantes(novo, h)
-        assert "Dados da rev8.9, gerados em 01/01/2099." in h
+        assert "Atualizado em 01/01/2099." in h
         antes_ab = sum(i["situacao"] in E.SITUACOES_ABERTAS for i in real_d["itens"])
         depois_ab = sum(i["situacao"] in E.SITUACOES_ABERTAS for i in novo["itens"])
         assert depois_ab < antes_ab, (antes_ab, depois_ab)

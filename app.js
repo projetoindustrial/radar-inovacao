@@ -477,6 +477,9 @@ function relatedHtml(groups) {
   return `<div class="related">${RELATION_ORDER.filter(label => groups.has(label)).map(section).join("")}</div>`;
 }
 
+/* Jornada Radar -> Playbooks (ligações aprovadas em 28/12/2026). */
+const PLAYBOOKS = {"P-001":[["29_playbook_emissoes_fugitivas","Emissões fugitivas"]],"P-003":[["14_playbook_bateria","Bateria de íon-lítio"]],"P-011":[["08_playbook_tubulacao","Tubulação"],["03_playbook_trocador","Trocador de calor"]],"P-014":[["16_playbook_corrosao","Corrosão"]],"P-019":[["27_playbook_eolica","Turbinas eólicas"]],"P-022":[["14_playbook_bateria","Bateria de íon-lítio"]],"P-043":[["16_playbook_corrosao","Corrosão"]],"P-049":[["08_playbook_tubulacao","Tubulação"],["03_playbook_trocador","Trocador de calor"]],"P-050":[["16_playbook_corrosao","Corrosão"]],"P-056":[["29_playbook_emissoes_fugitivas","Emissões fugitivas"]],"P-080":[["18_playbook_ciberseguranca_ot","Cibersegurança OT"]],"P-081":[["31_playbook_forno_aquecedor","Forno e aquecedor"]],"P-082":[["31_playbook_forno_aquecedor","Forno e aquecedor"]],"P-085":[["12_playbook_pirolise","Pirólise de plástico"],["31_playbook_forno_aquecedor","Forno e aquecedor"]],"P-086":[["16_playbook_corrosao","Corrosão"],["09_playbook_destilacao","Coluna de destilação"]],"P-090":[["29_playbook_emissoes_fugitivas","Emissões fugitivas"],["10_playbook_tanque","Tanque de armazenamento"]],"P-091":[["29_playbook_emissoes_fugitivas","Emissões fugitivas"]],"P-094":[["12_playbook_pirolise","Pirólise de plástico"]],"P-095":[["13_playbook_torre_resfriamento","Torre de resfriamento"]],"P-099":[["04_playbook_valvula","Válvula de controle e PSV"]],"P-103":[["19_playbook_gemeo_digital_aas","Gêmeo digital"]],"P-118":[["29_playbook_emissoes_fugitivas","Emissões fugitivas"]],"P-120":[["18_playbook_ciberseguranca_ot","Cibersegurança OT"]],"P-225":[["12_playbook_pirolise","Pirólise de plástico"]],"P-231":[["12_playbook_pirolise","Pirólise de plástico"]],"P-232":[["10_playbook_tanque","Tanque de armazenamento"]],"P-242":[["29_playbook_emissoes_fugitivas","Emissões fugitivas"],["04_playbook_valvula","Válvula de controle e PSV"]],"P-244":[["08_playbook_tubulacao","Tubulação"]],"P-245":[["10_playbook_tanque","Tanque de armazenamento"]],"P-246":[["16_playbook_corrosao","Corrosão"]],"P-251":[["12_playbook_pirolise","Pirólise de plástico"]],"P-257":[["12_playbook_pirolise","Pirólise de plástico"]],"P-261":[["12_playbook_pirolise","Pirólise de plástico"]],"P-277":[["27_playbook_eolica","Turbinas eólicas"]]};
+
 function detailHtml(item) {
   const relatedGroups = relatedByType(item);
   const field = (label, value) => `<dt>${label}</dt><dd>${escapeHtml(value || "—")}</dd>`;
@@ -488,6 +491,7 @@ function detailHtml(item) {
     ${item.link
       ? `<p><a href="${escapeHtml(item.link)}" target="_blank" rel="noopener noreferrer">Abrir a fonte original</a></p>`
       : '<p class="meta">Sem link de origem verificado.</p>'}
+    ${PLAYBOOKS[item.id] ? `<p>Playbook do equipamento ou tema: ${PLAYBOOKS[item.id].map(([id, nome]) => `<a href="/playbooks-de-ativo/#${id}">${nome}</a>`).join(" · ")}</p>` : ""}
     ${relatedHtml(relatedGroups)}
   </div>`;
 }

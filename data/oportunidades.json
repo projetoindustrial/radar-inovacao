@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastReviewed": "2026-12-05",
+  "lastReviewed": "2026-12-31",
   "opportunities": [
     {
       "id": "OP-001",
@@ -492,10 +492,10 @@
       "amountLabel": "R$ 10 bilhões em linhas de crédito",
       "amountValueBRL": 10000000000,
       "includeInHeadlineTotal": false,
-      "amountNote": "R$ 7 bilhões para Indústria 4.0 e R$ 3 bilhões para bens de capital verde. Crédito reembolsável; não é subvenção nem prêmio. Pleitos com taxa TR devem ser aprovados até 31/12/2026 e há alerta de elevada demanda.",
+      "amountNote": "R$ 7 bilhões para Indústria 4.0 e R$ 3 bilhões para bens de capital verde. Crédito reembolsável; não é subvenção nem prêmio. Lei publicada em 29/12/2026 estende até 2030 as aprovações com taxa TR, limitadas a 2,5% do saldo do FAT repassado ao BNDES.",
       "summary": "Financiamento para difusão de máquinas e equipamentos da Indústria 4.0 e aquisição de bens de capital voltados a projetos de economia verde.",
-      "deadline": "2026-12-31",
-      "deadlineLabel": "Atenção: aprovação de pleitos com recursos TR até 31/12/2026; consultar agente financeiro e disponibilidade",
+      "deadline": "2030-12-31",
+      "deadlineLabel": "Aprovações com recursos TR estendidas até 2030; consultar agente financeiro e disponibilidade",
       "eligibility": "Empresas e grupos econômicos elegíveis conforme subprograma, porte, finalidade, valor mínimo e regras do BNDES e agentes financeiros.",
       "institutions": "BNDES + FAT + Fundo Clima",
       "relatedChallenges": [
@@ -513,6 +513,10 @@
       ],
       "links": [
         {
+          "label": "Senado Notícias: aprovação da prorrogação até 2030",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/15/aprovada-prorrogacao-de-regra-que-facilita-financiamentos-a-inovacao-pelo-bndes"
+        },
+        {
           "label": "Anúncio oficial dos R$ 10 bilhões",
           "url": "https://agenciadenoticias.bndes.gov.br/noticia/BNDES-anuncia-R%24-10-bi-em-linhas-de-credito-para-industria-4.0-e-para-bens-de-capital-verde"
         },
@@ -521,10 +525,10 @@
           "url": "https://www.bndes.gov.br/wps/portal/site/home/financiamento/produto"
         }
       ],
-      "verifiedAt": "2026-12-05",
+      "verifiedAt": "2026-12-31",
       "featured": true,
       "autoEncerrar": false,
-      "autoEncerrarNota": "O prazo de 31/12/2026 é o de aprovação de pleitos com recursos TR, não o fim das inscrições; o programa já foi renovado de um ano para o outro. Não encerrar sozinho: revisar em 01/01/2027 (backlog #387)."
+      "autoEncerrarNota": "A data é o limite de aprovação de pleitos com recursos TR, não o fim das inscrições. Não encerrar sozinho (backlog #387)."
     },
     {
       "id": "OP-015",
